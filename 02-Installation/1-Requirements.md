@@ -9,7 +9,7 @@
 | Requirement | Purpose |
 |---|---|
 | Compatible computer | Run and boot Tails |
-| USB flash drive | Store and boot Tails |
+| USB flash drive v2.0+ (min 16GB)| Store and boot Tails |
 | Keyboard & display | Interact with Tails |
 | Internet connection | Download Tails and connect to Tor |
 
