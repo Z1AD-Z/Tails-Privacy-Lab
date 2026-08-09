@@ -38,11 +38,11 @@ Shutdown Safely
 | 04 | Files and Folders | Understand basic file management |
 | 05 | Shutdown | End the Tails session correctly |
 
-[Welcome Screen →](./Welcome-Screen.md)
-[Connect to Tor →](./Connect-to-Tor.md)
-[Tor Browser →](./Tor-Browser.md)
-[Files and Folders →](./Files-and-Folders.md)
-[Shutdown →](./Shutdown.md)
+[Welcome Screen →](./1-Welcome-Screen.md)
+[Connect to Tor →](./2-Connect-to-Tor.md)
+[Tor Browser →](./3-Tor-Browser.md)
+[Files and Folders →](./4-Files-and-Folders.md)
+[Shutdown →](./5-Shutdown.md)
 
 ---
 
@@ -102,6 +102,6 @@ Shutdown Safely
 
 Start with the Welcome Screen to understand the environment before connecting to the network.
 
-[Next → Welcome Screen](./Welcome-Screen.md)
+[Next → Welcome Screen](./1-Welcome-Screen.md)
 
-[← Installation](../02-Installation/README.md)
+[← Installation](../02-Installation/0-README.md)

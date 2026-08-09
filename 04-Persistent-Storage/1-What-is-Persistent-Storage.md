@@ -7,28 +7,13 @@ Tails normally operates as a live system; Persistent Storage allows selected dat
 ## The Basic Concept
 
 ```text
-Normal Tails Session
-
-Start Tails
-    ↓
-Use files/settings
-    ↓
-Shutdown
-    ↓
-Session data normally disappears
-
-
+Tails Session
+     ↓
 Persistent Storage
-
-Start Tails
-    ↓
-Use selected persistent data
-    ↓
-Shutdown
-    ↓
-Start Tails again
-    ↓
-Selected data remains available
+     ↓
+Selected Data
+     ↓
+Available in Future Sessions
 ```
 
 Persistent Storage does **not** make the entire Tails system persistent.
@@ -69,7 +54,7 @@ Tails supports persistence for specific categories, not arbitrary system data. E
 - Certain application data
 - Some configuration settings
 
-> Available persistence features can change between Tails releases. Check the current official Tails documentation before configuring Persistent Storage.
+> Available persistence features can change between Tails releases. Check the current official Tails documentation before using Persistent Storage.
 
 ---
 
@@ -85,7 +70,7 @@ Persistent Storage does **not** mean:
 
 ---
 
-## Security Model
+## The Role of Encryption
 
 ```text
 Tails USB
@@ -99,7 +84,7 @@ Tails USB
              └── Selected persistent data
 ```
 
-The persistent area is protected by encryption and a passphrase, but the passphrase and physical control of the USB remain important.
+The persistent area is protected by encryption and a passphrase, but the passphrase and physical control of the USB remain important. This concept is covered in more depth in [Encrypted Data](./3-Encrypted-Data.md).
 
 ---
 
@@ -136,6 +121,6 @@ More Data Remaining
 
 ## Navigation
 
-[← Persistent Storage](./README.md)
+[← Persistent Storage](./0-README.md)
 
-[Next → Create Persistent Storage](./Create-Persistent-Storage.md)
+[Next → Create Persistent Storage](./2-Create-Persistent-Storage.md)

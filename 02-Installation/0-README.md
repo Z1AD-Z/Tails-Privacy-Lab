@@ -94,7 +94,7 @@ Before starting, you will need:
 > Download Tails only from official sources and verify the download before
 > installation. Do not blindly install an unverified operating-system image.
 
-The detailed verification procedure is covered in [`Verify-Tails.md`](./Verify-Tails.md).
+The detailed verification procedure is covered in [`Verify-Tails.md`](./3-Verify-Tails.md).
 
 ---
 
@@ -123,4 +123,4 @@ By the end of this chapter, you should be able to:
 
 [← Introduction](../01-Introduction/README.md)
 
-[Next → Requirements](./Requirements.md)
+[Next → Requirements](./1-Requirements.md)

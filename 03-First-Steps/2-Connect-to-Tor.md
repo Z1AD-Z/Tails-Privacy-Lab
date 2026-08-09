@@ -106,6 +106,6 @@ Internet
 
 ## Navigation
 
-[← Welcome Screen](./Welcome-Screen.md)
+[← Welcome Screen](./1-Welcome-Screen.md)
 
-[Next → Tor Browser](./Tor-Browser.md)
+[Next → Tor Browser](./3-Tor-Browser.md)

@@ -30,7 +30,7 @@ Tor Network
 Website
 ```
 
-The browser's network traffic is handled through Tails' Tor connection, established as covered in [Connect to Tor](./Connect-to-Tor.md).
+The browser's network traffic is handled through Tails' Tor connection, established as covered in [Connect to Tor](./2-Connect-to-Tor.md).
 
 ---
 
@@ -122,6 +122,6 @@ Downloading a file does not automatically make it safe to open or share.
 
 ## Navigation
 
-[← Connect to Tor](./Connect-to-Tor.md)
+[← Connect to Tor](./2-Connect-to-Tor.md)
 
-[Next → Files and Folders](./Files-and-Folders.md)
+[Next → Files and Folders](./4-Files-and-Folders.md)

@@ -10,7 +10,7 @@
 
 > Before installing Tails, it is important to understand what it is designed to do, how it works, and what its limitations are.
 
-This chapter builds the conceptual foundation for the rest of **Tails-Privacy-Lab**. It does not cover installation — that begins in [`02-Installation/`](../02-Installation/README.md). Instead, it establishes the ideas that make the installation and daily use of Tails meaningful rather than mechanical: what Tails actually is, why it exists, and what it can and cannot protect you from.
+This chapter builds the conceptual foundation for the rest of **Tails-Privacy-Lab**. It does not cover installation — that begins in [`02-Installation/`](../02-Installation/0-README.md). Instead, it establishes the ideas that make the installation and daily use of Tails meaningful rather than mechanical: what Tails actually is, why it exists, and what it can and cannot protect you from.
 
 ---
 
@@ -131,7 +131,7 @@ Live Operating System
 Temporary Session
 ```
 
-This concept underlies most of what makes Tails useful for privacy-sensitive work: the computer's internal storage is not used as the primary operating environment, and by default the session does not persist once the computer is shut down. The technical details of how Tails implements this are covered in [`What-is-Tails.md`](./What-is-Tails.md) and [`How-Tails-Works.md`](./How-Tails-Works.md).
+This concept underlies most of what makes Tails useful for privacy-sensitive work: the computer's internal storage is not used as the primary operating environment, and by default the session does not persist once the computer is shut down. The technical details of how Tails implements this are covered in [`What-is-Tails.md`](./1-What-is-Tails.md) and [`How-Tails-Works.md`](./2-How-Tails-Works.md).
 
 ---
 
@@ -146,7 +146,7 @@ At a conceptual level, Tails is:
 - Bundled with a curated set of privacy-oriented applications
 - Designed to route supported network traffic through the Tor network
 
-This is intentionally a summary, not a complete technical description. It is also important to be precise about what this does *not* mean: routing "supported network traffic" through Tor does not mean every possible form of traffic, every application, or every configuration is automatically anonymous. Application-level behavior, network conditions, and user actions all affect the actual protection achieved in practice. This distinction is developed further in [`How-Tails-Works.md`](./How-Tails-Works.md).
+This is intentionally a summary, not a complete technical description. It is also important to be precise about what this does *not* mean: routing "supported network traffic" through Tor does not mean every possible form of traffic, every application, or every configuration is automatically anonymous. Application-level behavior, network conditions, and user actions all affect the actual protection achieved in practice. This distinction is developed further in [`How-Tails-Works.md`](./2-How-Tails-Works.md).
 
 ---
 
@@ -173,7 +173,7 @@ Operational Security — managing your behavior and the information you reveal s
 | Security | Can someone compromise or access it? |
 | OPSEC | What am I revealing through my behavior? |
 
-A tool can strengthen one of these while leaving the others unaddressed. Tails is designed to support all four, but none of them is guaranteed by the software alone. [`Privacy-vs-Anonymity.md`](./Privacy-vs-Anonymity.md) covers this distinction in depth.
+A tool can strengthen one of these while leaving the others unaddressed. Tails is designed to support all four, but none of them is guaranteed by the software alone. [`Privacy-vs-Anonymity.md`](./3-Privacy-vs-Anonymity.md) covers this distinction in depth.
 
 ---
 
@@ -204,7 +204,7 @@ Some safe, illustrative examples of threat modeling in everyday use:
 
 > This repository does not provide instructions for evading law enforcement, concealing criminal activity, or conducting unauthorized operations. Threat modeling here is taught as a defensive, analytical skill applicable to legitimate privacy and security needs.
 
-A complete introduction to building your own threat model is provided in [`Threat-Modeling.md`](./Threat-Modeling.md).
+A complete introduction to building your own threat model is provided in [`Threat-Modeling.md`](./4-Threat-Modeling.md).
 
 ---
 
@@ -241,7 +241,7 @@ Once you understand the concepts in this chapter, continue to `02-Installation/`
 
 [Next Chapter → Installation](../02-Installation/README.md)
 
-[← Back to Tails Privacy Lab](../README.md)
+[← Back to Tails Privacy Lab](../0-README.md)
 
 ---
 
@@ -294,4 +294,4 @@ Planned diagrams include:
 
 ---
 
-[← Back to Tails Privacy Lab](../README.md) · [Start Module → What is Tails?](./What-is-Tails.md)
+[← Back to Tails Privacy Lab](../README.md) · [Start Module → What is Tails?](./1-What-is-Tails.md)

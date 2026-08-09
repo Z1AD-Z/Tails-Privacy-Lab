@@ -7,13 +7,13 @@ Persistent Storage protects the data you choose to keep by storing it inside an 
 ## Why Encryption Matters
 
 ```text
-Persistent Storage
-       ↓
-Contains selected data
-       ↓
-Data must be protected
-       ↓
-Encryption
+Persistent Data
+      ↓
+Encrypted Storage
+      ↓
+Passphrase Required
+      ↓
+Authorized Access
 ```
 
 Without encryption, anyone with access to the USB drive could potentially read whatever data had been made persistent. Encryption ensures that the contents of Persistent Storage cannot be read without the correct passphrase.
@@ -34,19 +34,23 @@ Tails USB
                    └── Readable only with the correct passphrase
 ```
 
-The encrypted area is separate from the rest of the Tails system. Access to it requires the passphrase set when Persistent Storage was created.
+The encrypted area is separate from the rest of the Tails system. Access to it requires the passphrase set when Persistent Storage was created, as covered in [Create Persistent Storage](./2-Create-Persistent-Storage.md).
 
 ---
 
-## What Encryption Protects Against
-
-Encryption is designed to protect persistent data if the USB drive is lost, stolen, or accessed by someone without the passphrase.
+## What the Passphrase Protects
 
 | Situation | Encryption's role |
 |---|---|
 | USB is lost or stolen | Data remains unreadable without the passphrase |
 | USB is examined without authorization | Data remains unreadable without the passphrase |
 | Passphrase is known to an attacker | Encryption no longer protects the data |
+
+---
+
+## Encryption vs Anonymity
+
+Encryption and anonymity solve different problems. Encryption protects the *contents* of Persistent Storage from being read without authorization. It says nothing about whether your activity while using Tails can be linked to your identity — that depends on network routing, account use, and behavior, not on how the USB stores data at rest.
 
 ---
 
@@ -58,22 +62,29 @@ Encryption protects the data at rest on the USB. It does not:
 - Protect against a weak or compromised passphrase.
 - Protect files after they have been copied elsewhere unencrypted.
 - Make every application or file inside a session automatically safe.
+- Provide anonymity for your online activity.
 
 ---
 
-## The Passphrase Is the Key
+## Losing the Passphrase
 
 ```text
-Strong passphrase
+Correct Passphrase
         ↓
-Effective protection
+Access to Persistent Storage
 
-Weak or exposed passphrase
+Lost or Forgotten Passphrase
         ↓
-Reduced protection
+Persistent Storage cannot be accessed
 ```
 
-The strength of the encryption in practice depends heavily on the strength and secrecy of the passphrase. A strong, unique passphrase that is not written down insecurely or shared is essential to the protection Persistent Storage provides.
+There is no general way to recover Persistent Storage data without the passphrase. This is a direct consequence of how the encryption is designed to work: the same protection that keeps others out also keeps you out if the passphrase is lost.
+
+---
+
+## Store Only What Is Necessary
+
+Because Persistent Storage retains data across sessions, it is worth periodically reviewing what has been stored and removing anything that is no longer needed. Encryption protects the data that exists — it does not reduce the risk that comes simply from having more sensitive data stored in one place.
 
 ---
 
@@ -82,7 +93,8 @@ The strength of the encryption in practice depends heavily on the strength and s
 > [!WARNING]
 > Encryption protects Persistent Storage only if the passphrase remains
 > strong and confidential. Encryption cannot compensate for a weak or
-> exposed passphrase.
+> exposed passphrase, and it does not make Persistent Storage a complete
+> security solution on its own.
 
 ---
 
@@ -91,12 +103,15 @@ The strength of the encryption in practice depends heavily on the strength and s
 1. What does encryption protect within Persistent Storage?
 2. What role does the passphrase play in that protection?
 3. Does encryption protect data once Tails is unlocked and running?
-4. What happens to the protection if the passphrase is exposed?
+4. What happens if the Persistent Storage passphrase is lost?
+5. Why is encryption not the same as anonymity?
 
 ---
 
 ## Navigation
 
-[← Create Persistent Storage](./Create-Persistent-Storage.md)
+[← Create Persistent Storage](./2-Create-Persistent-Storage.md)
 
-[Next → Configure Persistence](./Configure-Persistence.md)
+[← Persistent Storage](./0-README.md)
+
+[Next Chapter → Privacy Research](../05-Privacy-Research/1-Privacy-Basics.md)

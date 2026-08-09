@@ -137,6 +137,6 @@ Always check the current official Tails instructions, since supported installati
 
 ## Navigation
 
-[← Verify Tails](./Verify-Tails.md)
+[← Verify Tails](./3-Verify-Tails.md)
 
-[Next → Boot from USB](./Boot-from-USB.md)
+[Next → Boot from USB](./5-Boot-from-USB.md)

@@ -51,7 +51,7 @@ Persistent Storage
 
 Tails provides an optional encrypted Persistent Storage feature for selected files and settings. Configuration is covered later in this repository.
 
-[Learn more → Persistent Storage](../04-Persistent-Storage/README.md)
+[Learn more → Persistent Storage](../04-Persistent-Storage/0-README.md)
 
 ---
 
@@ -124,6 +124,6 @@ This is a simplified model.
 
 ## Navigation
 
-[← Tor Browser](./Tor-Browser.md)
+[← Tor Browser](./3-Tor-Browser.md)
 
-[Next → Shutdown](./Shutdown.md)
+[Next → Shutdown](./5-Shutdown.md)

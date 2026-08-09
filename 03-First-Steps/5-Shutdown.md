@@ -58,7 +58,7 @@ This does not mean that everything is deleted, that no traces remain, that the c
 
 Persistent Storage is covered in detail in the next chapter.
 
-[Learn more → Persistent Storage](../04-Persistent-Storage/README.md)
+[Learn more → Persistent Storage](../04-Persistent-Storage/0-README.md)
 
 ---
 
@@ -83,7 +83,7 @@ Boot from USB
 Start a new Tails session
 ```
 
-[Boot from USB →](../02-Installation/Boot-from-USB.md)
+[Boot from USB →](../02-Installation/5-Boot-from-USB.md)
 
 ---
 
@@ -103,8 +103,8 @@ The next chapter explores Persistent Storage and how selected data can safely pe
 
 ## Navigation
 
-[← Files and Folders](./Files-and-Folders.md)
+[← Files and Folders](./4-Files-and-Folders.md)
 
-[← First Steps](./README.md)
+[← First Steps](./0-README.md)
 
-[Next Chapter → Persistent Storage](../04-Persistent-Storage/README.md)
+[Next Chapter → Persistent Storage](../04-Persistent-Storage/0-README.md)

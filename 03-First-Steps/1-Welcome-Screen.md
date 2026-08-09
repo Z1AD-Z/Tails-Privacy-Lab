@@ -54,7 +54,7 @@ Tails Desktop
 
 After continuing from the Welcome Screen, you reach the Tails desktop, where you can establish the network and Tor connection.
 
-[Next → Connect to Tor](./Connect-to-Tor.md)
+[Next → Connect to Tor](./2-Connect-to-Tor.md)
 
 ---
 
@@ -68,6 +68,6 @@ After continuing from the Welcome Screen, you reach the Tails desktop, where you
 
 ## Navigation
 
-[← First Steps](./README.md)
+[← First Steps](./0-README.md)
 
-[Next → Connect to Tor](./Connect-to-Tor.md)
+[Next → Connect to Tor](./2-Connect-to-Tor.md)

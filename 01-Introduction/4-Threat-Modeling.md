@@ -142,8 +142,8 @@ The next step is learning how to safely obtain, verify, install, and boot Tails.
 
 ## Navigation
 
-[← Privacy vs Anonymity](./Privacy-vs-Anonymity.md)
+[← Privacy vs Anonymity](./3-Privacy-vs-Anonymity.md)
 
-[← Introduction](./README.md)
+[← Introduction](./0-README.md)
 
-[Next Chapter → Installation](../02-Installation/README.md)
+[Next Chapter → Installation](../02-Installation/0-README.md)

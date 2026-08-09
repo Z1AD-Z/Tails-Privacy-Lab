@@ -29,7 +29,7 @@ The passphrase protects access to the persistent data. A strong passphrase reduc
 
 ---
 
-## Open the Persistent Storage Configuration
+## Opening Persistent Storage
 
 Tails provides a dedicated Persistent Storage configuration interface.
 
@@ -39,19 +39,33 @@ Tails Desktop
 Persistent Storage
      ↓
 Create Persistent Storage
-     ↓
-Choose passphrase
-     ↓
-Confirm passphrase
-     ↓
-Create
 ```
 
-Exact menu locations and button labels can change between Tails releases. Follow the current official Tails interface.
+The exact interface and labels may change between Tails releases. Consult the current official Tails documentation if your interface differs.
 
 ---
 
-## Create the Passphrase
+## Creating the Persistent Storage
+
+```text
+Start Tails
+    ↓
+Open Persistent Storage
+    ↓
+Choose Create
+    ↓
+Set Passphrase
+    ↓
+Confirm Passphrase
+    ↓
+Creation Complete
+    ↓
+Persistent Storage Available
+```
+
+---
+
+## Choosing a Passphrase
 
 - Use a strong passphrase.
 - Make it difficult for others to guess.
@@ -70,41 +84,7 @@ Persistent Storage
 
 ## Creation Process
 
-```text
-Start Tails
-    ↓
-Open Persistent Storage
-    ↓
-Choose Create
-    ↓
-Set a passphrase
-    ↓
-Confirm the passphrase
-    ↓
-Wait for creation to finish
-    ↓
-Persistent Storage available
-```
-
-The exact interface and steps can change between Tails releases.
-
----
-
-## After Creation
-
-Creating the encrypted persistent area is not the same as enabling every persistence feature.
-
-```text
-Create Persistent Storage
-          ↓
-Configure Persistence
-          ↓
-Choose supported features
-          ↓
-Use Persistent Storage
-```
-
-[Next → Configure Persistence](./Configure-Persistence.md)
+The steps above walk through the full creation process. Once creation completes, Persistent Storage is ready to use for supported data — there is no separate setup stage required beyond this point.
 
 ---
 
@@ -115,7 +95,7 @@ Use Persistent Storage
 [ ] Passphrase was accepted
 [ ] Persistent Storage is available
 [ ] No unexpected error appeared
-[ ] Ready to configure persistence features
+[ ] Ready to use Persistent Storage
 ```
 
 > If creation fails, stop and consult the current official Tails documentation rather than repeatedly modifying the USB without understanding the problem.
@@ -127,7 +107,6 @@ Use Persistent Storage
 - Forgetting the Persistent Storage passphrase
 - Using a weak or reused passphrase
 - Assuming all Tails data becomes persistent
-- Skipping the configuration step
 - Following outdated tutorials
 - Modifying the Tails USB with unrelated tools
 
@@ -152,6 +131,6 @@ The current official Tails documentation is the source of truth for the exact Pe
 
 ## Navigation
 
-[← What Is Persistent Storage](./What-is-Persistent-Storage.md)
+[← What Is Persistent Storage](./1-What-is-Persistent-Storage.md)
 
-[Next → Configure Persistence](./Configure-Persistence.md)
+[Next → Encrypted Data](./3-Encrypted-Data.md)

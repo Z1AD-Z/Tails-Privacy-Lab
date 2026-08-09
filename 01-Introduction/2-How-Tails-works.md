@@ -115,6 +115,6 @@ This is a simplified model intended to build intuition, not a complete represent
 
 ## Navigation
 
-[← What is Tails](./What-is-Tails.md)
+[← What is Tails](./1-What-is-Tails.md)
 
-[Next → Privacy vs Anonymity](./Privacy-vs-Anonymity.md)
+[Next → Privacy vs Anonymity](./3-Privacy-vs-Anonymity.md)

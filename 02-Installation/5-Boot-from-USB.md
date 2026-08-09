@@ -150,8 +150,8 @@ The next chapter focuses on the first steps inside Tails.
 
 ## Navigation
 
-[← Install on USB](./Install-on-USB.md)
+[← Install on USB](./4-Install-on-USB.md)
 
-[← Installation](./README.md)
+[← Installation](./0-README.md)
 
-[Next Chapter → First Steps](../03-First-Steps/README.md)
+[Next Chapter → First Steps](../03-First-Steps/0-README.md)

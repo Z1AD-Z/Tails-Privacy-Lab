@@ -84,5 +84,5 @@ You avoid revealing information that could connect separate activities to you.
 
 ## Navigation
 
-[← How Tails Works](./How-Tails-Works.md)
-[Next → Threat Modeling](./Threat-Modeling.md)
+[← How Tails Works](./2-How-Tails-Works.md)
+[Next → Threat Modeling](./4-Threat-Modeling.md)

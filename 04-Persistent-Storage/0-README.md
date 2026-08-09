@@ -35,61 +35,33 @@ Persistent Storage is **optional** and should only be enabled when you actually 
 
 ---
 
+## Chapter Workflow
+
+```text
+Understand Persistent Storage
+          ↓
+Create Persistent Storage
+          ↓
+Understand Encrypted Data
+          ↓
+Use Persistent Storage
+```
+
+---
+
 ## Chapter Modules
 
 | Module | Topic | Purpose |
 |---|---|---|
 | 01 | What Is Persistent Storage? | Understand the concept |
 | 02 | Create Persistent Storage | Learn how to create it |
-| 03 | Configure Persistence | Choose supported features |
-| 04 | Use Persistent Storage | Work with persistent files/data |
-| 05 | Security & Limitations | Understand risks and limitations |
-| 06 | Disable / Delete Persistence | Understand how to remove it |
+| 03 | Encrypted Data | Understand how encryption protects persistent data |
 
-[What Is Persistent Storage →](./What-Is-Persistent-Storage.md)
+[What Is Persistent Storage →](./1-What-is-Persistent-Storage.md)
 
-[Create Persistent Storage →](./Create-Persistent-Storage.md)
+[Create Persistent Storage →](./2-Create-Persistent-Storage.md)
 
-[Configure Persistence →](./Configure-Persistence.md)
-
-[Use Persistent Storage →](./Use-Persistent-Storage.md)
-
-[Security & Limitations →](./Security-and-Limitations.md)
-
-[Disable / Delete Persistence →](./Disable-or-Delete-Persistence.md)
-
----
-
-## Persistence Workflow
-
-```text
-┌──────────────────────┐
-│    Tails USB         │
-└──────────┬───────────┘
-           ↓
-┌──────────────────────┐
-│ Create Persistent    │
-│ Storage              │
-└──────────┬───────────┘
-           ↓
-┌──────────────────────┐
-│ Configure Supported  │
-│ Persistence Features │
-└──────────┬───────────┘
-           ↓
-┌──────────────────────┐
-│ Use Persistent Data  │
-└──────────┬───────────┘
-           ↓
-┌──────────────────────┐
-│ Shutdown Tails       │
-└──────────┬───────────┘
-           ↓
-┌──────────────────────┐
-│ Data Available in    │
-│ Future Sessions      │
-└──────────────────────┘
-```
+[Encrypted Data →](./3-Encrypted-Data.md)
 
 ---
 
@@ -137,7 +109,7 @@ Check the current official Tails documentation for the exact supported features.
 
 **https://tails.net/**
 
-Persistent Storage features and procedures may change between Tails releases, so the current official documentation should always be treated as the source of truth.
+The exact interface and labels may change between Tails releases. Consult the current official Tails documentation if your interface differs.
 
 ---
 
@@ -148,16 +120,13 @@ By the end of this chapter, you should be able to:
 - Explain what Persistent Storage is
 - Understand why it is optional
 - Create Persistent Storage
-- Configure supported persistence features
-- Store and access persistent data
-- Understand the security implications
+- Understand how encryption protects persistent data
 - Understand the limitations of persistence
-- Remove Persistent Storage when appropriate
 
 ---
 
 ## Navigation
 
-[← First Steps](../03-First-Steps/README.md)
+[← First Steps](../03-First-Steps/0-README.md)
 
-[Next → What Is Persistent Storage](./What-Is-Persistent-Storage.md)
+[Next → What Is Persistent Storage](./1-What-is-Persistent-Storage.md)

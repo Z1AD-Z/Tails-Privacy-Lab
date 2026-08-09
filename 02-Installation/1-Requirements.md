@@ -86,5 +86,5 @@ Hardware requirements and supported configurations may change between Tails rele
 
 ## Navigation
 
-[← Installation](./README.md)
-[Next → Download Tails](./Download-Tails.md)
+[← Installation](./0-README.md)
+[Next → Download Tails](./2-Download-Tails.md)

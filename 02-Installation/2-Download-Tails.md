@@ -57,7 +57,7 @@ You will obtain the files required to create a Tails USB installation, as descri
 > because the download completed successfully. Always verify Tails before
 > installing it.
 
-[Verify Tails →](./Verify-Tails.md)
+[Verify Tails →](./3-Verify-Tails.md)
 
 ---
 
@@ -84,6 +84,6 @@ Always use the official documentation for the current release and installation r
 
 ## Navigation
 
-[← Requirements](./Requirements.md)
+[← Requirements](./1-Requirements.md)
 
-[Next → Verify Tails](./Verify-Tails.md)
+[Next → Verify Tails](./3-Verify-Tails.md)

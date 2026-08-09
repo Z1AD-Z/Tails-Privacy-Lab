@@ -102,6 +102,6 @@ Verification is part of the installation process itself, not an optional extra s
 
 ## Navigation
 
-[← Download Tails](./Download-Tails.md)
+[← Download Tails](./2-Download-Tails.md)
 
-[Next → Install on USB](./Install-on-USB.md)
+[Next → Install on USB](./4-Install-on-USB.md)
