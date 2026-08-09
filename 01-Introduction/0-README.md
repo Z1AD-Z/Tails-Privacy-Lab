@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Tails Privacy Lab Banner">
+  <img src="../assets/banner.png" alt="Tails Privacy Lab Banner">
 </p>
 
 # 01 — Introduction
