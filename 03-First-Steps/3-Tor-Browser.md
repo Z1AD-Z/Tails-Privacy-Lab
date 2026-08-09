@@ -2,6 +2,7 @@
 
 Tor Browser is the main web browser used in Tails for accessing websites through the Tor network.
 
+![Tor Browser in Tails](../assets/tor-browser.png)
 ---
 
 ## What Is Tor Browser?

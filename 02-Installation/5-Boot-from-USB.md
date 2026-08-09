@@ -53,6 +53,7 @@ Esc
 
 The exact key depends on the computer manufacturer and model. If you're unsure which key to press, check your manufacturer's documentation.
 
+![Tails Boot Screen](../assets/boot-screen.png)
 ---
 
 ## Windows / UEFI Systems

@@ -2,6 +2,7 @@
 
 The Welcome Screen is the first configuration point you see after Tails boots, before the desktop session begins.
 
+![Tails Desktop](../assets/tails-desktop.png)
 ---
 
 ## What Is the Welcome Screen?
