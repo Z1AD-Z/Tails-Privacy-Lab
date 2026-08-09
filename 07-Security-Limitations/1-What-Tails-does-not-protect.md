@@ -193,6 +193,6 @@ This is the foundation of threat modeling.
 
 ## Navigation
 
-[← Security Limitations](./README.md)
+[← Security Limitations](./0-README.md)
 
-[Next → Common Mistakes](./Common-Mistakes.md)
+[Next → Common Mistakes](./2-Common-Mistakes.md)

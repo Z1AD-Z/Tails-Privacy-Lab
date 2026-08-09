@@ -63,9 +63,9 @@ Confirm Required Applications
 
 Start from the trusted Tails USB and establish the Tor connection before performing network-based tasks.
 
-[Boot from USB](../02-Installation/Boot-from-USB.md)
+[Boot from USB](../02-Installation/5-Boot-from-USB.md)
 
-[Connect to Tor](../03-First-Steps/Connect-to-Tor.md)
+[Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
 
 ---
 
@@ -124,7 +124,7 @@ Session     Persistent
 
 Persistent Storage should only be used when there is a legitimate reason to retain data between sessions.
 
-[What is Persistent Storage?](../04-Persistent-Storage/What-is-Persistent-Storage.md)
+[What is Persistent Storage?](../04-Persistent-Storage/2-What-is-Persistent-Storage.md)
 
 ---
 
@@ -142,7 +142,7 @@ Close Applications
 Shutdown Tails
 ```
 
-[Shutdown](../03-First-Steps/Shutdown.md)
+[Shutdown](../03-First-Steps/5-Shutdown.md)
 
 ---
 
@@ -191,6 +191,6 @@ Shutdown Tails
 
 ## Navigation
 
-[← Secure File Handling](./Secure-File-Handling.md)
+[← Secure File Handling](./Lab-03-Secure-File-Handling.md)
 
-[Next → Session Cleanup](./Session-Cleanup.md)
+[Next → Session Cleanup](./Lab-05-Session-Cleanup.md)

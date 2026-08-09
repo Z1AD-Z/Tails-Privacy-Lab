@@ -95,7 +95,7 @@ Treat as Untrusted
 Handle Carefully
 ```
 
-Files can contain metadata or potentially harmful content, as covered in [Downloads & Metadata](./Downloads-and-Metadata.md).
+Files can contain metadata or potentially harmful content, as covered in [Downloads & Metadata](./6-Downloads-and-Metadata.md).
 
 ---
 
@@ -209,8 +209,8 @@ The next chapter will move from privacy concepts into practical Tails usage and 
 
 ## Navigation
 
-[← Downloads & Metadata](./Downloads-and-Metadata.md)
+[← Downloads & Metadata](./6-Downloads-and-Metadata.md)
 
-[← Privacy Research](./README.md)
+[← Privacy Research](./0-README.md)
 
-[Next Chapter → Practical Workflows](../06-Practical-Workflows/README.md)
+[Next Chapter → Practical Workflows](../06-Practical-Workflows/0-README.md)

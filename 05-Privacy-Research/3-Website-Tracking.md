@@ -162,6 +162,6 @@ Different sources of information can sometimes be combined.
 
 ## Navigation
 
-[← Search Engines](./Search-Engines.md)
+[← Search Engines](./3-Search-Engines.md)
 
-[Next → Browser Fingerprinting](./Browser-Fingerprinting.md)
+[Next → Browser Fingerprinting](./4-Browser-Fingerprinting.md)

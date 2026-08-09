@@ -79,7 +79,7 @@ For example, researching a public technology topic requires no personal or sensi
 
 Boot Tails from the trusted USB and wait for the desktop to load.
 
-[Boot from USB](../02-Installation/Boot-from-USB.md)
+[Boot from USB](../02-Installation/5-Boot-from-USB.md)
 
 ---
 
@@ -87,7 +87,7 @@ Boot Tails from the trusted USB and wait for the desktop to load.
 
 Establish the Tor connection before beginning the research session.
 
-[Connect to Tor](../03-First-Steps/Connect-to-Tor.md)
+[Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
 
 ---
 
@@ -157,7 +157,7 @@ If files are downloaded:
 - Avoid unnecessary files.
 - Store sensitive data carefully.
 
-[Downloads and Metadata](../05-Privacy-Research/Downloads-and-Metadata.md)
+[Downloads and Metadata](../05-Privacy-Research/6-Downloads-and-Metadata.md)
 
 ---
 
@@ -177,7 +177,7 @@ Shutdown Tails
 
 Avoid keeping unnecessary information after the task is complete.
 
-[Shutdown](../03-First-Steps/Shutdown.md)
+[Shutdown](../03-First-Steps/5-Shutdown.md)
 
 ---
 
@@ -226,6 +226,6 @@ Avoid keeping unnecessary information after the task is complete.
 
 ## Navigation
 
-[← Anonymous Web Browsing](./Anonymous-Web-Browsing.md)
+[← Anonymous Web Browsing](./Lab-01-Anonymous-Web-Browsing.md)
 
-[Next → Secure File Handling](./Secure-File-Handling.md)
+[Next → Secure File Handling](./Lab-03-Secure-File-Handling.md)

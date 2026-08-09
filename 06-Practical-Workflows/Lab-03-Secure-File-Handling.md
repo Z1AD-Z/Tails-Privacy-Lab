@@ -206,6 +206,6 @@ Shutdown Tails
 
 ## Navigation
 
-[← Privacy Research Session](./Privacy-Research-Session.md)
+[← Privacy Research Session](./Lab-02-Privacy-Research-Session.md)
 
-[Next → Temporary Work Session](./Temporary-Work-Session.md)
+[Next → Temporary Work Session](./Lab-04-Temporary-Work-Session.md)

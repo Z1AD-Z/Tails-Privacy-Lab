@@ -174,8 +174,8 @@ Taking a few seconds to consider what information is being revealed can prevent 
 
 ## Navigation
 
-[← What Tails Does Not Protect](./What-Tails-does-not-protect.md)
+[← What Tails Does Not Protect](./1-What-Tails-does-not-protect.md)
 
-[← Security Limitations](./README.md)
+[← Security Limitations](./0-README.md)
 
-[Next → Threat Scenarios](./Threat-Scenarios.md)
+[Next → Threat Scenarios](./3-Operational-Security.md)

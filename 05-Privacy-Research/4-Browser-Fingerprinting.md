@@ -139,6 +139,6 @@ Both can contribute to tracking.
 
 ## Navigation
 
-[← Website Tracking](./Website-Tracking.md)
+[← Website Tracking](./3-Website-Tracking.md)
 
-[Next → Cookies & Sessions](./Cookies-and-Sessions.md)
+[Next → Cookies & Sessions](./5-Cookies-and-Sessions.md)

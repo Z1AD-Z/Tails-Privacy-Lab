@@ -157,7 +157,7 @@ Add:
 Link back to:
 
 ```markdown
-[Privacy vs Anonymity](../01-Introduction/Privacy-vs-Anonymity.md)
+[Privacy vs Anonymity](../01-Introduction/3-Privacy-vs-Anonymity.md)
 ```
 
 ---
@@ -235,9 +235,9 @@ Explain that Tails documentation should be used as the source of truth for Tails
 Finish with:
 
 ```markdown
-[← Persistent Storage](../04-Persistent-Storage/README.md)
+[← Persistent Storage](../04-Persistent-Storage/0-README.md)
 
-[Next → Privacy Basics](./Privacy-Basics.md)
+[Next → Privacy Basics](./1-Privacy-Basics.md)
 ```
 
 ## Style Requirements
@@ -260,5 +260,5 @@ Finish with:
 Return only the final Markdown content, ready to save as:
 
 ```text
-05-Privacy-Research/README.md
+05-Privacy-Research/0-README.md
 ```

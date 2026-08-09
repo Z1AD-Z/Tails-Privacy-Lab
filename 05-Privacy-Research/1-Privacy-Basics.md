@@ -58,7 +58,7 @@ Anonymity
 "Can this activity be linked to my identity?"
 ```
 
-These concepts are related but not identical. See [Privacy vs Anonymity](../01-Introduction/Privacy-vs-Anonymity.md) for a fuller comparison.
+These concepts are related but not identical. See [Privacy vs Anonymity](../01-Introduction/P1-rivacy-vs-Anonymity.md) for a fuller comparison.
 
 ---
 
@@ -151,6 +151,6 @@ This connects privacy directly with the threat-modeling concepts introduced earl
 
 ## Navigation
 
-[← Privacy Research](./README.md)
+[← Privacy Research](./0-README.md)
 
-[Next → Search Engines](./Search-Engines.md)
+[Next → Search Engines](./2-Search-Engines.md)

@@ -96,7 +96,7 @@ What protections are appropriate?
 
 Tails may be appropriate for some threats but insufficient for others.
 
-[Threat Modeling](../01-Introduction/Threat-Modeling.md)
+[Threat Modeling](../01-Introduction/4-Threat-Modeling.md)
 
 ---
 
@@ -217,6 +217,6 @@ remains the primary risk.
 
 ## Navigation
 
-[← Practical Workflows](../06-Practical-Workflows/README.md)
+[← Practical Workflows](../06-Practical-Workflows/0-README.md)
 
-[Next → Threats & Limitations](./Threats-and-Limitations.md)
+[Next → Threats & Limitations](./1-What-Tails-does-not-protect.md)

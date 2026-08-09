@@ -168,6 +168,6 @@ Websites can potentially use multiple techniques together.
 
 ## Navigation
 
-[← Browser Fingerprinting](./Browser-Fingerprinting.md)
+[← Browser Fingerprinting](./4-Browser-Fingerprinting.md)
 
-[Next → Downloads & Metadata](./Downloads-and-Metadata.md)
+[Next → Downloads & Metadata](./6-Downloads-and-Metadata.md)

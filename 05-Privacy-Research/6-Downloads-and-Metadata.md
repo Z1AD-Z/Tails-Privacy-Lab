@@ -150,6 +150,6 @@ File
 
 ## Navigation
 
-[← Cookies & Sessions](./Cookies-and-Sessions.md)
+[← Cookies & Sessions](./5-Cookies-and-Sessions.md)
 
-[Next → Safe Research Practices](./Safe-Research-Practices.md)
+[Next → Safe Research Practices](./7-Safe-Research-Practices.md)

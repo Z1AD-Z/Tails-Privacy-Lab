@@ -155,6 +155,6 @@ Privacy considerations continue after the search result is displayed.
 
 ## Navigation
 
-[← Privacy Basics](./Privacy-Basics.md)
+[← Privacy Basics](./1-Privacy-Basics.md)
 
-[Next → Website Tracking](./Website-Tracking.md)
+[Next → Website Tracking](./3-Website-Tracking.md)

@@ -54,7 +54,7 @@ Shutdown Tails
 
 Boot the computer from the Tails USB and wait for the Tails desktop to load.
 
-[← Install and Boot Tails](../02-Installation/Boot-from-USB.md)
+[← Install and Boot Tails](../02-Installation/5-Boot-from-USB.md)
 
 ---
 
@@ -62,7 +62,7 @@ Boot the computer from the Tails USB and wait for the Tails desktop to load.
 
 Tails normally routes network traffic through Tor. Use the Tails connection interface and wait until the Tor connection is established.
 
-[Connect to Tor](../03-First-Steps/Connect-to-Tor.md)
+[Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
 
 ---
 
@@ -70,7 +70,7 @@ Tails normally routes network traffic through Tor. Use the Tails connection inte
 
 Tails includes Tor Browser for web browsing. Open Tor Browser and wait for it to become ready.
 
-[Tor Browser](../03-First-Steps/Tor-Browser.md)
+[Tor Browser](../03-First-Steps/3-Tor-Browser.md)
 
 ---
 
@@ -172,6 +172,6 @@ Shutdown Tails
 
 ## Navigation
 
-[← Practical Workflows](./README.md)
+[← Practical Workflows](./0-README.md)
 
-[Next → Privacy Research Session](./Privacy-Research-Session.md)
+[Next → Privacy Research Session](./Lab-01-Privacy-Research-Session.md)

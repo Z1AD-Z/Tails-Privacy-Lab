@@ -224,8 +224,8 @@ Review
 
 ## Navigation
 
-[← Common Mistakes](./Common-Mistakes.md)
+[← Common Mistakes](./2-Common-Mistakes.md)
 
-[← Security Limitations](./README.md)
+[← Security Limitations](./1-What-Tails-does-not-protect.md)
 
-[Next → Threat Scenarios](./Threat-Scenarios.md)
+[Next → Threat Scenarios](./0-README.md)
