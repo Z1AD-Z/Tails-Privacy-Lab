@@ -107,10 +107,10 @@ If you are comfortable using a computer and a web browser, you are ready to cont
 | 03 | Privacy vs Anonymity | Privacy, anonymity, security, and OPSEC |
 | 04 | Threat Modeling | Assets, threats, adversaries, risks, and controls |
 
-- [Start Module → What is Tails?](./What-is-Tails.md)
-- [Continue → How Tails Works](./How-Tails-Works.md)
-- [Continue → Privacy vs Anonymity](./Privacy-vs-Anonymity.md)
-- [Continue → Threat Modeling](./Threat-Modeling.md)
+- [Start Module → What is Tails?](./1-What-is-Tails.md)
+- [Continue → How Tails Works](./2-How-Tails-Works.md)
+- [Continue → Privacy vs Anonymity](./3-Privacy-vs-Anonymity.md)
+- [Continue → Threat Modeling](./4-Threat-Modeling.md)
 
 ---
 
