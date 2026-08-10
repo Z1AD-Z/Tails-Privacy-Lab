@@ -1,22 +1,13 @@
 <div align="center">
 
-<!-- TODO: Add project banner to assets/banner.png -->
-<!-- <img src="assets/banner.png" alt="Tails Privacy Lab banner" width="100%"> -->
+<img src="./assets/banner.png" alt="Tails Privacy Lab" width="900">
 
 # Tails Privacy Lab
 
 **A practical, security-focused learning path for understanding, installing, and using Tails OS from a USB for privacy-oriented computing and research.**
 
-[![License](https://img.shields.io/github/license/USERNAME/Tails-Privacy-Lab)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/USERNAME/Tails-Privacy-Lab)](https://github.com/USERNAME/Tails-Privacy-Lab/stargazers)
-[![GitHub issues](https://img.shields.io/github/issues/USERNAME/Tails-Privacy-Lab)](https://github.com/USERNAME/Tails-Privacy-Lab/issues)
-[![GitHub last commit](https://img.shields.io/github/last-commit/USERNAME/Tails-Privacy-Lab)](https://github.com/USERNAME/Tails-Privacy-Lab/commits/main)
-[![Educational Project](https://img.shields.io/badge/purpose-educational-blue)](#responsible-use)
-[![Privacy](https://img.shields.io/badge/focus-privacy-informational)](#privacy-model)
-[![Linux](https://img.shields.io/badge/platform-linux-lightgrey)](#what-is-tails)
-[![Tor](https://img.shields.io/badge/network-tor-7d4698)](#tor--network-privacy)
+[Official Tails Website](https://tails.net/) • [Installation Guide](https://tails.net/install/) • [Official Documentation](https://tails.net/doc/)
 
-[Official Tails Website](https://tails.net/) • [Official Installation Docs](https://tails.net/install/) • [Tor Project](https://www.torproject.org/)
 
 </div>
 
