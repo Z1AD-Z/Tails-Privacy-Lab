@@ -1,198 +1,199 @@
+
 # What Tails Does Not Protect
 
-> Tails provides important privacy protections, but it cannot protect against every threat. Understanding its limitations is essential for using it correctly.
+## 1. Introduction
 
----
+Tails is designed to help users preserve their privacy and anonymity online.
 
-## Tails Is Not a Magic Shield
+It routes supported Internet connections through the Tor network and provides an amnesic operating environment.
 
-```text
-Tails
-  ↓
-Provides specific protections
-  ↓
-Does NOT eliminate every risk
-```
+However, Tails is not a complete security solution.
 
-Tails is designed to address specific privacy and security risks, not every possible attack or mistake.
+Understanding its limitations is essential to using it responsibly.
 
----
+This chapter explains common situations in which Tails cannot fully protect users.
 
-## Personal Information You Reveal
+## 2. Information You Voluntarily Share
 
-Tails cannot prevent a website from receiving information that the user voluntarily provides, such as a real name, email address, phone number, home address, personal account, or identifying documents.
+Tails cannot prevent you from revealing personal information voluntarily.
 
-```text
-Tails + Tor
-      ↓
-Website
-      ↓
-User provides real identity
-      ↓
-Identity becomes known
-```
+For example:
 
----
+- Logging into a personal email account.
+- Using personal social media accounts.
+- Providing your real name.
+- Sharing your phone number.
+- Uploading personal photographs.
+- Providing identifying information in online forms.
 
-## Personal Accounts
+Even when using Tor, a website can identify you through information you provide.
 
-> Tor can protect the network path, but logging into an account can associate activity with that account.
-
-This applies to email accounts, social media accounts, cloud services, and personal websites.
-
-> [!WARNING]
-> Using a personal account can directly identify the account holder,
-> regardless of the network path used to access the service.
-
----
-
-## Malicious or Compromised Websites
-
-Tails does not make every website trustworthy. A website can still contain malicious content, attempt browser exploitation, request sensitive information, trick users into downloading files, or use tracking technologies.
-
----
-
-## Malicious Files
-
-> Tails does not make downloaded files automatically safe.
+**Example:**
 
 ```text
-Website
-   ↓
-Downloaded File
-   ↓
-Potentially Untrusted
-   ↓
-Tails does NOT guarantee safety
+User connects through Tor
+          |
+          v
+Website receives Tor exit IP
+          |
+          v
+User logs into personal account
+          |
+          v
+Website identifies the account
 ```
 
-This includes malicious documents, suspicious archives, untrusted applications, and files containing sensitive metadata.
+Using Tor does not make personal account activity anonymous.
 
-[Secure File Handling](../06-Practical-Workflows/Secure-File-Handling.md)
+## 3. Malware and Software Vulnerabilities
 
----
+Tails includes security protections, but it cannot guarantee protection against every malicious file or software vulnerability.
 
-## Compromised Hardware
+Potential risks include:
 
-Tails cannot completely protect against a computer that is already compromised at a deeper level — malicious firmware, compromised hardware, hardware tampering, unsafe peripherals, and physical attacks are all outside its scope.
+- Malicious documents.
+- Compromised applications.
+- Browser vulnerabilities.
+- Exploitation of the operating system.
+- Hardware or firmware vulnerabilities.
 
----
+Opening an untrusted file may expose the system to risks.
 
-## Network and Traffic Analysis
+For this reason:
 
-```text
-User
- ↓
-Local Network
- ↓
-Tor Network
- ↓
-Website
-```
+- Download files only from trusted sources.
+- Avoid opening suspicious attachments.
+- Keep Tails updated.
+- Avoid unnecessary software installation.
+- Treat unexpected files with caution.
 
-Tails and Tor change how network traffic is routed, but they do not mean that no network-level observation is possible.
+## 4. Activities Outside Tor
 
----
+Tails routes supported Internet traffic through Tor, but not every activity performed on a computer is necessarily protected in the same way.
 
-## User Behavior
+For example:
 
-```text
-Strong Privacy Tool
-        +
-Poor User Decision
-        ↓
-Privacy Risk
-```
+- Activities performed in another operating system.
+- Data saved to an external storage device.
+- Information entered into applications that are not routed through Tor.
+- Actions performed using another device.
 
-```text
-Tails + personal login
-Tails + real identity
-Tails + suspicious download
-Tails + unnecessary information
-```
+The user must understand which applications and network connections are covered by Tails.
 
-User behavior remains a major part of the security model.
+Do not assume that simply running Tails makes every device or application anonymous.
 
----
+## 5. Network-Level Observation
 
-## Physical Access
+Tor helps protect the relationship between a user's original IP address and the destination website.
 
-Tails cannot protect against every situation where someone has physical access to the computer, the USB drive, hardware peripherals, saved information, or Persistent Storage.
+However, an observer monitoring the local network may still be able to detect that a connection to the Tor network is being established.
 
----
+For example, an Internet service provider may observe connections to Tor infrastructure.
 
-## Availability and Reliability
+Tor does not automatically hide the fact that Tor is being used.
 
-Tails cannot guarantee internet availability, Tor availability, website availability, hardware compatibility, or application availability. Privacy tools still depend on the surrounding technical environment.
+## 6. Traffic Correlation
 
----
+Tor uses multiple relays to separate knowledge of the user's original IP address from the destination website.
 
-## Quick Comparison
+However, Tor does not eliminate every traffic-analysis risk.
 
-| Threat / Situation | Does Tails Fully Protect You? |
+A sufficiently capable observer monitoring both ends of a connection may attempt to correlate traffic patterns and timing.
+
+This is one reason Tor should not be considered a guarantee of complete anonymity.
+
+## 7. Physical Access to the Computer
+
+Tails provides protections for temporary session data, but it cannot protect against every physical attack.
+
+Potential risks include:
+
+- Someone observing your screen.
+- Someone recording your activity with a camera.
+- Hardware keyloggers.
+- Compromised firmware.
+- Physical access to an unlocked session.
+- Theft of an unlocked Persistent Storage session.
+
+Always consider the physical security of the computer and surrounding environment.
+
+## 8. Persistent Storage
+
+Persistent Storage allows selected information to remain available between Tails sessions.
+
+It is encrypted, but it introduces additional considerations.
+
+For example:
+
+- The encryption passphrase must remain private.
+- Data is accessible while Persistent Storage is unlocked.
+- Files intentionally saved there remain after shutdown.
+- An unlocked session may expose stored information to someone with access to the computer.
+
+Persistent Storage is useful, but it does not provide protection against every threat.
+
+For more information:
+
+- [Persistent Storage](../04-Persistent-Storage/0-README.md)
+- [Encrypted Data](../04-Persistent-Storage/3-Encrypted-Data.md)
+
+## 9. Unsafe Browser
+
+Tails includes an Unsafe Browser for specific purposes, such as accessing captive portals on certain networks.
+
+Its traffic is not routed through Tor.
+
+Using it for ordinary browsing can expose your real network IP address to websites.
+
+Use it only when necessary and follow the official Tails documentation.
+
+## 10. User Behavior and Operational Security
+
+Technical protections cannot compensate for every unsafe decision.
+
+Examples of risky behavior include:
+
+- Reusing personal accounts.
+- Sharing identifying information.
+- Downloading files from unknown websites.
+- Disabling privacy protections without understanding the consequences.
+- Leaving Persistent Storage unlocked.
+- Saving sensitive files to unencrypted external devices.
+
+Operational security requires consistent and careful behavior.
+
+For additional information:
+
+- [Operational Security](./3-Operational-Security.md)
+
+## 11. What Tails Helps Protect Against
+
+Tails provides several important protections:
+
+| Protection | How Tails Helps |
 |---|---|
-| Direct IP exposure to websites | No direct guarantee, but Tor helps |
-| Personal information voluntarily provided | ❌ No |
-| Personal account login | ❌ No |
-| Malicious website | ❌ No |
-| Malicious downloaded file | ❌ No |
-| Compromised hardware | ❌ No |
-| Physical access | ❌ No |
-| Every form of tracking | ❌ No |
-| Every network-level threat | ❌ No |
+| Local traces from temporary sessions | Uses an amnesic environment by default |
+| Original IP exposure to destination websites | Routes supported Internet traffic through Tor |
+| Persistent data exposure when locked | Encrypts Persistent Storage |
+| Some forms of browser tracking | Includes Tor Browser privacy protections |
+| Network traffic interception | Uses Tor and HTTPS where supported |
 
----
+These protections have limitations and depend on correct use.
 
-##  Ask the Right Question
+## 12. Key Takeaways
 
-Don't ask:
+- Tails does not prevent users from revealing their identities.
+- It does not guarantee protection against malware or every vulnerability.
+- Not every application or network activity is necessarily routed through Tor.
+- Network observers may detect Tor usage.
+- Traffic correlation remains a potential threat.
+- Physical access and compromised hardware can undermine security.
+- Persistent Storage retains selected information intentionally.
+- User behavior remains an important part of operational security.
 
-> "Does Tails protect me?"
+## 13. Navigation
 
-Ask:
-
-> "What threat am I trying to protect against, and does Tails address it?"
-
-```text
-Threat
-  ↓
-Risk
-  ↓
-Tails Protection
-  ↓
-Remaining Risk
-```
-
-This is the foundation of threat modeling.
-
----
-
-## Quick Checklist
-
-```text
-[ ] I know what Tails protects against
-[ ] I know what Tails does not protect against
-[ ] I understand that Tor does not hide information I voluntarily provide
-[ ] I understand that downloaded files can be dangerous
-[ ] I understand that hardware can introduce risks
-[ ] I understand that user behavior affects privacy
-[ ] I understand the importance of threat modeling
-```
-
----
-
-## Quick Knowledge Check
-
-1. Can Tails prevent you from revealing your real name?
-2. Does Tor make a personal account anonymous?
-3. Does Tails automatically make downloaded files safe?
-4. Can Tails protect against every hardware-level threat?
-5. Why is user behavior part of the security model?
-
----
-
-## Navigation
-
-[← Security Limitations](./0-README.md)
-
-[Next → Common Mistakes](./2-Common-Mistakes.md)
+- [Back to Security Limitations](./0-README.md)
+- [Next → Common Mistakes](./2-Common-Mistakes.md)
+- [Practical Workflows](../06-Practical-Workflows/0-README.md)
+- [Back to Main README](../README.md)

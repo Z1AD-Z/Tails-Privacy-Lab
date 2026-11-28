@@ -1,144 +1,180 @@
+
 # Browser Fingerprinting
 
-Websites can sometimes distinguish browsers by combining multiple technical characteristics, even when traditional cookies are not used.
+## 1. Introduction
 
----
+Browser fingerprinting is a tracking technique that uses information about a browser and its device to help distinguish one visitor from another.
 
-## What Is Browser Fingerprinting?
+Unlike traditional cookies, fingerprinting does not necessarily require storing an identifier on the device.
 
-> Browser fingerprinting is a technique that combines information about a browser and its environment to create a potentially identifying or distinguishing profile.
+Websites can collect technical characteristics exposed by the browser and combine them to create a browser fingerprint.
 
-A fingerprint is not necessarily a person's identity by itself. Its privacy significance comes from the ability to distinguish or recognize a browser across interactions.
+Understanding this technique is important when studying online privacy and anonymity.
 
----
+## 2. How Browser Fingerprinting Works
 
-## What Information Can Contribute?
+When a user visits a website, the browser communicates certain technical information to display the requested content correctly.
 
-| Signal | Example |
-|---|---|
-| Browser | Browser type/version |
-| Operating system | Platform information |
-| Screen | Resolution or display characteristics |
-| Language | Browser language settings |
-| Time zone | Local time-zone configuration |
-| Fonts | Available font information |
-| Graphics | Rendering characteristics |
-| Hardware | Certain exposed capabilities |
+Depending on the browser and website, this information may include:
 
-Browsers restrict access to many properties, and the exact available signals depend on the browser and current web standards.
+- Browser type and version.
+- Operating system.
+- Screen resolution.
+- Language preferences.
+- Time zone.
+- Installed fonts.
+- Graphics capabilities.
+- Hardware-related information exposed by the browser.
 
----
+A website can combine several of these characteristics to create a fingerprint.
 
-## How Fingerprinting Works
+### Simplified Process
 
 ```text
-Website
-   ↓
-Collects browser signals
-   ↓
-Combines signals
-   ↓
-Creates a fingerprint
-   ↓
-Attempts to distinguish the browser
+             User visits a website
+                      |
+                      v
+              Browser information
+                      |
+          +-----------+-----------+
+          |           |           |
+          v           v           v
+       Browser     Screen       Language
+       details    resolution    settings
+          |           |           |
+          +-----------+-----------+
+                      |
+                      v
+             Combined characteristics
+                      |
+                      v
+               Browser fingerprint
+                      |
+                      v
+          Possible visitor recognition
 ```
 
-A single characteristic is usually not enough on its own; multiple characteristics can be combined to increase distinctiveness.
+This is a simplified representation. The actual techniques and collected characteristics vary between websites.
 
----
+## 3. Why Is Fingerprinting a Privacy Risk?
 
-## Why Fingerprinting Matters
+Browser fingerprinting can help websites distinguish visitors, even when traditional tracking methods are restricted.
 
-Fingerprinting can potentially be used to:
+For example:
 
-- Distinguish visitors
-- Support tracking
-- Detect returning browsers
-- Combine information with other identifiers
+1. A visitor opens a website.
+2. The website collects available browser characteristics.
+3. These characteristics are combined into a fingerprint.
+4. The fingerprint may be compared with previously observed fingerprints.
+5. The website may recognize a returning browser or distinguish it from other visitors.
 
-> Fingerprinting does not automatically reveal a person's real-world identity.
+Fingerprinting does not automatically reveal a person's real-world identity.
 
----
+However, it can contribute to tracking and profiling, especially when combined with account information, cookies, or other identifiers.
 
-## Tor Browser and Fingerprinting
+## 4. Common Fingerprinting Techniques
 
-> Tor Browser is designed to make users' browsers look more similar to one another, reducing the uniqueness of individual browser configurations.
+### 4.1 User-Agent Information
 
-```text
-Many Users
-   ↓
-Similar Browser Configuration
-   ↓
-Harder to distinguish individual browsers
-```
+The User-Agent historically provides information about the browser, its version, and the operating system.
 
-This is different from simply changing every browser setting to something unusual.
+Websites can use this information as one characteristic of a browser fingerprint.
 
----
+Modern browsers may reduce or standardize some User-Agent information.
 
-## Why Customization Can Be a Problem
+### 4.2 Screen Resolution
 
-> [!WARNING]
-> Changing browser settings, installing unusual extensions, or creating a
-> highly customized browser configuration can make a browser more distinctive
-> and may reduce the privacy benefits of a standardized configuration.
+A website can access information about the browser's screen dimensions.
 
----
+Unusual combinations of screen dimensions and other characteristics may help distinguish a visitor.
 
-## Tails + Tor Browser
+### 4.3 Canvas Fingerprinting
 
-```text
-Tails
-  ↓
-Tor Network
-  +
-Tor Browser
-  ↓
-Privacy-oriented browsing environment
-```
+Canvas fingerprinting uses the browser's graphics-rendering capabilities.
 
-Tails and Tor Browser address different parts of the privacy problem: Tails provides the operating-system environment, Tor provides the network routing, and Tor Browser provides browser-level privacy protections. This combination does not eliminate fingerprinting completely.
+A website draws specific content using the HTML Canvas API and analyzes the resulting output.
 
----
+Differences in operating systems, graphics hardware, drivers, and rendering implementations can produce different results.
 
-## Fingerprinting vs Cookies
+### 4.4 WebGL Fingerprinting
 
-| Cookies | Fingerprinting |
-|---|---|
-| Stores information in the browser | Uses observable browser characteristics |
-| Can be deleted | Can be harder to reset |
-| Often uses explicit identifiers | Can work through combinations of signals |
-| Browser storage is involved | Browser/device characteristics are involved |
+WebGL allows websites to access graphics-rendering capabilities through the browser.
 
-Both can contribute to tracking.
+Some characteristics of the graphics environment may contribute to identifying a browser configuration.
 
----
+### 4.5 Font Enumeration
 
-## Practical Rules
+Differences in available fonts can contribute to a browser fingerprint.
 
-```text
-[ ] Use the Tor Browser included with Tails
-[ ] Avoid unnecessary extensions
-[ ] Avoid unnecessary customization
-[ ] Keep Tails updated
-[ ] Do not assume fingerprinting is completely prevented
-[ ] Understand that websites can use multiple tracking methods
-```
+The fonts installed on a system may vary depending on its operating system, software, and configuration.
 
----
+## 5. How Tor Browser Reduces Fingerprinting
 
-## Quick Knowledge Check
+Tor Browser includes protections designed to reduce the uniqueness of its users' browser configurations.
 
-1. What is browser fingerprinting?
-2. What types of information can contribute to a fingerprint?
-3. Why can combining multiple signals be useful for tracking?
-4. Why does Tor Browser aim for browser uniformity?
-5. Why can excessive browser customization reduce privacy?
+Its approach includes:
 
----
+- Standardizing or limiting certain browser information.
+- Reducing access to some potentially identifying characteristics.
+- Applying protections to graphics-related APIs.
+- Encouraging a more consistent browser configuration across users.
 
-## Navigation
+The objective is to make individual users harder to distinguish based on their browser characteristics.
 
-[← Website Tracking](./3-Website-Tracking.md)
+### Important: Avoid Unnecessary Customization
 
-[Next → Cookies & Sessions](./5-Cookies-and-Sessions.md)
+Installing additional extensions, modifying advanced settings, or changing browser characteristics may make your configuration more distinctive.
+
+For privacy-conscious browsing, keep Tor Browser's default configuration unless a specific requirement justifies a change.
+
+## 6. Fingerprinting and Cookies: What Is the Difference?
+
+| Feature | Cookies | Browser Fingerprinting |
+|---|---|---|
+| Storage | Stored by the browser | Does not necessarily require local storage |
+| Identification | Can use stored identifiers | Uses browser and device characteristics |
+| User control | Can be managed or deleted | More difficult to manage directly |
+| Tracking method | Reads stored data | Collects and combines technical information |
+
+Both techniques can be used together.
+
+Deleting cookies does not necessarily prevent fingerprinting.
+
+## 7. Practical Exercise
+
+### Exercise: Explore Browser Fingerprinting
+
+1. Start Tails.
+2. Connect to the Tor network.
+3. Open Tor Browser.
+4. Visit a browser fingerprint testing website.
+5. Review the information the website reports about your browser.
+6. Identify which characteristics are visible.
+7. Read the website's explanation of its fingerprinting results.
+
+You can use the following resource:
+
+- [Cover Your Tracks – Electronic Frontier Foundation](https://coveryourtracks.eff.org/)
+
+The purpose of this exercise is to understand what browser fingerprinting tests measure.
+
+**Important:** A fingerprinting test is not proof of complete anonymity or a guarantee that a browser cannot be tracked.
+
+Do not change Tor Browser's configuration simply to obtain a different test result.
+
+## 8. Key Takeaways
+
+- Browser fingerprinting combines technical characteristics to distinguish browsers.
+- It does not necessarily depend on cookies or local storage.
+- Canvas, WebGL, screen information, and fonts can contribute to fingerprinting.
+- Fingerprinting can support tracking even when cookies are restricted.
+- Tor Browser includes protections designed to reduce browser uniqueness.
+- Unnecessary customization may make a browser configuration more distinctive.
+- No browser can guarantee complete protection against every tracking technique.
+
+## 9. Navigation
+
+- [← Previous: Website Tracking](./3-Website-Tracking.md)
+- [Next → Cookies and Sessions](./5-Cookies-and-Sessions.md)
+- [Back to Privacy Research](./0-README.md)
+- [Back to Main README](../README.md)

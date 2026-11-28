@@ -1,231 +1,233 @@
-# Operational Security
 
-> Understanding how behavior, procedures, and consistency affect privacy.
+# Operational Security (OPSEC)
 
-> Operational Security (OPSEC) is the practice of identifying sensitive information, understanding how it could be exposed, and reducing unnecessary risks through consistent procedures.
+## 1. Introduction
 
-OPSEC is not a tool. It is a way of thinking and working.
+Operational Security (OPSEC) is the practice of identifying, protecting, and managing information that could expose sensitive details about an individual, organization, or activity.
 
----
+Using privacy tools such as Tails and Tor is only one part of maintaining good operational security.
 
-## OPSEC Is More Than Technology
+User behavior, account usage, file handling, physical security, and information sharing also play important roles.
 
-```text
-Technology
-     +
-Configuration
-     +
-User Behavior
-     +
-Procedures
-     +
-Threat Model
-     ↓
-Security Outcome
-```
+This chapter explains fundamental OPSEC principles and how they apply to privacy-conscious computing.
 
-Tails can provide privacy protections, but those protections are only one part of the overall security model.
+## 2. What Is OPSEC?
 
----
+OPSEC is a systematic approach to protecting sensitive information.
 
-## Know What You Are Protecting
+It involves identifying what needs protection, understanding potential threats, and applying appropriate safeguards.
 
-```text
-What am I protecting?
-        ↓
-Who could access it?
-        ↓
-What happens if it is exposed?
-```
+For example, a person conducting online research may want to protect:
 
-This might include identity, personal information, research data, documents, credentials, or communication metadata.
+- Their real identity.
+- Their original IP address.
+- Their browsing activity.
+- Their personal documents.
+- Their online accounts.
+- Their location information.
 
----
+OPSEC helps users understand how these elements could be exposed.
 
-## Consistency Matters
+## 3. The Five Fundamental OPSEC Steps
 
-> A privacy practice is more useful when it is applied consistently.
+### Step 1 — Identify Critical Information
 
-```text
-Normal Behavior
-      +
-Privacy Workflow
-      +
-Consistent Procedures
-      ↓
-Reduced Risk
-```
+Determine which information must be protected.
 
-- Use the same careful approach to file handling.
-- Review information before sharing it.
-- Avoid unnecessary personal accounts.
-- Follow the same shutdown and cleanup procedure.
-- Regularly review what is stored.
+Examples:
 
----
+- Personal identity.
+- Login credentials.
+- Private documents.
+- Research activities.
+- Location information.
 
-## Separate Identities and Contexts
+Not all information has the same level of sensitivity.
 
-> Different activities can reveal different types of information. Mixing identities, accounts, or contexts can make privacy harder to maintain.
+### Step 2 — Identify Potential Threats
 
-```text
-Context A
-   ↓
-Different information
-   ↓
-Context B
-```
+Consider who might want to obtain the information.
 
----
+Potential threats include:
 
-## Minimize Information
+- Cybercriminals.
+- Malicious websites.
+- Advertisers and tracking services.
+- Unauthorized individuals.
+- Network observers.
 
-> If information is not necessary for the task, consider not collecting, storing, or sharing it.
+The relevant threats depend on the user's situation and objectives.
 
-```text
-Need it?
-  ↓
- ┌───┴───┐
-Yes      No
- ↓        ↓
-Use      Avoid
-```
+### Step 3 — Identify Vulnerabilities
 
-- Do not provide unnecessary personal details.
-- Do not download unnecessary files.
-- Do not store unnecessary research data.
-- Do not keep unnecessary accounts logged in.
+A vulnerability is a weakness that could allow information to be exposed.
 
----
+Examples include:
 
-## Think Before You Act
+- Reusing personal accounts.
+- Downloading untrusted files.
+- Weak passwords.
+- Leaving a computer unattended.
+- Saving sensitive information in inappropriate locations.
+- Using outdated software.
 
-```text
-LOGIN
-DOWNLOAD
-UPLOAD
-SHARE
-SAVE
-     ↓
-STOP
-     ↓
-THINK
-     ↓
-ACT
-```
+### Step 4 — Assess Risks
 
-```text
-What information am I revealing?
-Who receives it?
-Do I actually need to do this?
-What could happen if it becomes public?
-```
+Consider the likelihood and potential consequences of information exposure.
 
----
+For example:
 
-## OPSEC and Threat Modeling
-
-```text
-Threat Model
-     ↓
-Identify Sensitive Information
-     ↓
-Identify Possible Exposure
-     ↓
-Choose Appropriate Controls
-     ↓
-Review Remaining Risk
-```
-
-[Threat Modeling](../01-Introduction/Threat-Modeling.md)
-
----
-
-## Common OPSEC Failures
-
-| Mistake | Risk |
+| Risk | Potential Consequence |
 |---|---|
-| Mixing personal and privacy-sensitive activities | Contexts may become associated |
-| Revealing unnecessary information | Identity or activity may become easier to associate |
-| Keeping unnecessary files | More information remains available |
-| Changing procedures constantly | Mistakes become easier |
-| Ignoring the threat model | Wrong protections may be chosen |
-| Assuming Tails solves everything | Important risks may be overlooked |
+| Personal account usage | Research activity becomes identifiable |
+| Untrusted downloads | Malware infection |
+| Exposed document metadata | Disclosure of personal information |
+| Unlocked Persistent Storage | Unauthorized access to retained files |
+| Physical observation | Exposure of on-screen activity |
 
----
+Risk assessment helps determine which protections should receive priority.
 
-## OPSEC Checklist
+### Step 5 — Apply Countermeasures
 
-```text
-### Before
+Choose appropriate measures to reduce identified risks.
 
-[ ] What am I protecting?
-[ ] Who could access it?
-[ ] What information is necessary?
+Examples:
 
-### During
+- Use Tails and Tor Browser when appropriate.
+- Avoid unnecessary personal account usage.
+- Keep software updated.
+- Verify downloaded files.
+- Protect encryption passphrases.
+- Secure physical access to the computer.
+- Shut down Tails properly.
 
-[ ] Am I revealing unnecessary information?
-[ ] Am I mixing identities or contexts?
-[ ] Am I downloading or storing unnecessary data?
+Countermeasures should be selected according to the threat model rather than applied blindly.
 
-### After
+## 4. OPSEC and Tails
 
-[ ] Did I keep only necessary information?
-[ ] Did I follow the cleanup procedure?
-[ ] Did anything unexpected happen?
-[ ] Should I change my workflow next time?
-```
+Tails provides several useful protections that support an OPSEC strategy.
 
----
+| Tails Feature | OPSEC Benefit |
+|---|---|
+| Amnesic environment | Reduces locally retained temporary data |
+| Tor network | Helps conceal the original IP address from destination websites |
+| Tor Browser | Provides protections against several tracking techniques |
+| Persistent Storage encryption | Protects retained data while locked |
+| Secure default configuration | Reduces the need for manual security configuration |
 
-## Important Reminder
+These features support operational security but do not replace responsible user behavior.
 
-> [!WARNING]
-> OPSEC is not a guarantee of anonymity or security. Poor decisions,
-> compromised systems, vulnerable applications, physical access, and
-> information voluntarily disclosed can still create risks.
+## 5. Common OPSEC Mistakes
 
----
+### 5.1 Reusing Personal Accounts
 
-##  The OPSEC Mindset
+Using the same personal account during a privacy-sensitive session can reveal identity.
 
-Don't ask:
+**Recommended practice:** Avoid linking research activity to personal accounts when identity protection is important.
 
-> "What tool makes me anonymous?"
+### 5.2 Sharing Sensitive Information
 
-Ask:
+Publishing personal information, screenshots, or documents can expose details that were not intended to be public.
 
-> "What information could be exposed, and what can I reasonably do to reduce that risk?"
+**Recommended practice:** Review information before sharing it.
 
-```text
-Understand
-    ↓
-Minimize
-    ↓
-Separate
-    ↓
-Verify
-    ↓
-Review
-```
+### 5.3 Ignoring Metadata
 
----
+Documents and images may contain information that is not visible in their main content.
 
-## Quick Knowledge Check
+**Recommended practice:** Inspect metadata before distributing sensitive files.
 
-1. What does OPSEC mean?
-2. Why is user behavior part of OPSEC?
-3. Why is information minimization important?
-4. How does threat modeling influence OPSEC decisions?
-5. Why does using Tails alone not guarantee anonymity?
+### 5.4 Trusting Every Download
 
----
+A file downloaded through Tor is not automatically safe.
 
-## Navigation
+**Recommended practice:** Verify the source and inspect files before opening them.
 
-[← Common Mistakes](./2-Common-Mistakes.md)
+### 5.5 Leaving an Active Session Unattended
 
-[← Security Limitations](./1-What-Tails-does-not-protect.md)
+Someone with physical access may observe or interact with an unlocked session.
 
-[Next → Threat Scenarios](./0-README.md)
+**Recommended practice:** Maintain physical control of the computer and shut down Tails when finished.
+
+## 6. Building an OPSEC Routine
+
+A simple routine can help reduce common mistakes.
+
+### Before Starting
+
+- Define the purpose of the session.
+- Identify the information that needs protection.
+- Consider potential threats.
+- Start Tails from the USB drive.
+- Connect to the Tor network.
+
+### During the Session
+
+- Use Tor Browser for ordinary web browsing.
+- Avoid personal accounts when necessary.
+- Do not share unnecessary personal information.
+- Verify download sources.
+- Handle sensitive files carefully.
+- Protect physical access to the computer.
+
+### After the Session
+
+- Review downloaded files.
+- Remove unnecessary temporary information.
+- Check Persistent Storage.
+- Close applications.
+- Shut down Tails properly.
+
+## 7. Practical OPSEC Exercise
+
+### Scenario
+
+You need to research a cybersecurity topic without unnecessarily associating your research activity with your personal identity.
+
+### Task
+
+1. Identify the information you want to protect.
+2. List potential threats.
+3. Identify possible vulnerabilities.
+4. Select appropriate countermeasures.
+5. Start Tails.
+6. Connect to Tor.
+7. Conduct research using public sources.
+8. Avoid personal accounts and unnecessary information disclosure.
+9. Review downloaded files.
+10. Shut down Tails properly.
+
+### Example Risk Assessment
+
+| Asset | Threat | Vulnerability | Countermeasure |
+|---|---|---|---|
+| Original IP address | Destination website | Direct Internet connection | Use Tor |
+| Personal identity | Website | Personal account usage | Avoid personal accounts |
+| Private documents | Unauthorized access | Inappropriate storage | Use encrypted storage |
+| Temporary activity | Local access | Unlocked active session | Shut down Tails |
+| Downloaded files | Malware | Untrusted source | Verify and inspect files |
+
+## 8. Key Takeaways
+
+- OPSEC focuses on protecting sensitive information.
+- Identify critical information before choosing security measures.
+- Understand threats and vulnerabilities.
+- Assess risks according to their potential impact.
+- Apply countermeasures that match your threat model.
+- Tails and Tor support OPSEC but cannot guarantee complete anonymity.
+- Consistent user behavior is essential to maintaining privacy.
+
+## 9. Conclusion
+
+Operational Security is not a single tool or configuration.
+
+It is an ongoing process that combines threat identification, risk assessment, technical protections, and responsible user behavior.
+
+Tails provides a useful environment for privacy-conscious computing, but effective OPSEC requires users to understand its limitations and apply appropriate security practices.
+
+## 10. Navigation
+
+- [← Previous: Common Mistakes](./2-Common-Mistakes.md)
+- [Back to Security Limitations](./0-README.md)
+- [Back to Introduction: Threat Modeling](../01-Introduction/4-Threat-Modeling.md)
+- [Back to Main README](../README.md)

@@ -1,126 +1,82 @@
-# 02 — Installation
 
-> Learn how to safely download, verify, install, and boot Tails from a USB drive.
+# 02 - Installation
 
----
+This section covers the process of downloading, verifying, installing, and booting Tails from a USB stick.
 
-## Chapter Objective
+Following the official installation procedure is important to ensure that the downloaded image is authentic and that the USB installation is performed correctly.
 
-This chapter covers the complete installation workflow, from checking requirements to starting your first Tails session:
+## Learning Objectives
+
+By the end of this section, you should be able to:
+
+- Identify the hardware requirements for running Tails.
+- Download Tails from its official website.
+- Understand why image verification is important.
+- Prepare a USB stick for Tails.
+- Install Tails using a supported installation method.
+- Configure the computer to boot from the USB stick.
+
+## Installation Process
+
+The installation process is divided into five stages:
 
 ```text
-Requirements
-     ↓
+Check Requirements
+       |
+       v
 Download Tails
-     ↓
-Verify Download
-     ↓
-Install to USB
-     ↓
+       |
+       v
+Verify the Download
+       |
+       v
+Install on USB
+       |
+       v
 Boot from USB
-     ↓
-Start Tails
 ```
 
-Verification is one of the most important steps in this chapter. Installing an unverified operating system image undermines the privacy and security goals covered in [`01-Introduction/`](../01-Introduction/README.md).
+## Chapters
 
----
-
-## Requirements
-
-Before starting, you will need:
-
-- A compatible computer
-- A USB flash drive
-- An internet connection
-- The ability to boot the computer from USB
-- Sufficient USB storage, according to current Tails requirements
-
-> Requirements may change between Tails releases. Always check the current official documentation.
-
----
-
-## Installation Modules
-
-| Module | Topic | Purpose |
+| Chapter | Topic | Description |
 |---|---|---|
-| 01 | Requirements | Check hardware and preparation |
-| 02 | Download Tails | Obtain Tails from official sources |
-| 03 | Verify Tails | Verify authenticity and integrity |
-| 04 | Install on USB | Create a bootable Tails USB |
-| 05 | Boot from USB | Start Tails on a computer |
+| 01 | [Requirements](./1-Requirements.md) | Hardware and preparation requirements |
+| 02 | [Download Tails](./2-Download-Tails.md) | Obtaining the official Tails image |
+| 03 | [Verify Tails](./3-Verify-Tails.md) | Checking the authenticity and integrity of the download |
+| 04 | [Install on USB](./4-Install-on-USB.md) | Preparing the USB stick and installing Tails |
+| 05 | [Boot from USB](./5-Boot-from-USB.md) | Starting the computer from the Tails USB stick |
 
-[Requirements →](./Requirements.md)
-[Download Tails →](./Download-Tails.md)
-[Verify Tails →](./Verify-Tails.md)
-[Install on USB →](./Install-on-USB.md)
-[Boot from USB →](./Boot-from-USB.md)
+## Recommended Learning Order
 
----
+Complete the chapters in the following order:
 
-## Installation Workflow
+1. Review the hardware and preparation requirements.
+2. Download Tails from the official website.
+3. Verify the downloaded image before installation.
+4. Follow the official instructions to install Tails on a USB stick.
+5. Configure the computer to boot from the USB stick.
 
-```text
-┌───────────────┐
-│  Requirements │
-└───────┬───────┘
-        ↓
-┌───────────────┐
-│ Download Tails│
-└───────┬───────┘
-        ↓
-┌───────────────┐
-│ Verify Tails  │
-└───────┬───────┘
-        ↓
-┌───────────────┐
-│ Install USB   │
-└───────┬───────┘
-        ↓
-┌───────────────┐
-│ Boot from USB │
-└───────┬───────┘
-        ↓
-┌───────────────┐
-│ Start Tails   │
-└───────────────┘
-```
+## Important Installation Notes
 
----
+- Always obtain Tails from the official website.
+- Verify the downloaded image before using it.
+- Follow the installation instructions for your operating system.
+- Be aware that installation procedures can change between Tails releases.
+- Never assume that every USB-writing utility is compatible with Tails.
+- Back up important data before performing operations that may erase a USB stick.
 
-## Important Security Principle
+For the latest requirements and supported installation procedures, consult the [official Tails installation guide](https://tails.net/install/).
 
-> [!WARNING]
-> Download Tails only from official sources and verify the download before
-> installation. Do not blindly install an unverified operating-system image.
+## Expected Result
 
-The detailed verification procedure is covered in [`Verify-Tails.md`](./3-Verify-Tails.md).
+After completing this section, you should have a USB stick prepared with Tails and understand how to start the operating system on compatible hardware.
 
----
-
-##  Official Tails Documentation
-
-**https://tails.net/**
-
-Tails installation procedures and system requirements can change between releases. Always consult the official documentation alongside this repository before proceeding.
-
----
-
-##  Chapter Goal
-
-By the end of this chapter, you should be able to:
-
-- Prepare a computer and USB drive for Tails
-- Obtain Tails from an official source
-- Verify the downloaded Tails image
-- Create a bootable Tails USB
-- Boot a computer from the USB
-- Start a Tails session
-
----
+The next section covers the initial desktop experience and basic configuration.
 
 ## Navigation
 
-[← Introduction](../01-Introduction/README.md)
+[Previous: Introduction](../01-Introduction/0-README.md)
 
-[Next → Requirements](./1-Requirements.md)
+[Back to Main Repository](../README.md)
+
+[Next: First Steps](../03-First-Steps/0-README.md)

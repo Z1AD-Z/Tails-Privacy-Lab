@@ -1,222 +1,82 @@
-# 07 — Security Limitations
 
-> Understanding what Tails can protect against — and what it cannot.
+# 07 - Security Limitations
 
----
+Tails provides a privacy-focused operating environment, but it does not guarantee complete anonymity, prevent every security threat, or protect users from all forms of surveillance.
 
-## Chapter Objective
+Understanding its limitations is essential for using it responsibly.
 
-Security depends on more than the operating system.
+This section examines what Tails cannot protect against, common mistakes that may compromise privacy, and the importance of operational security.
 
-```text
-Tails
- +
-Tor
- +
-Browser
- +
-Hardware
- +
-Network
- +
-Applications
- +
-User Behavior
- +
-Threat Model
-        ↓
-Overall Security & Privacy
-```
+## Learning Objectives
 
-A weakness in any one component can affect the overall result.
+By completing this section, you should be able to:
 
----
+- Identify situations where Tails cannot provide protection.
+- Understand the difference between technical protections and user behavior.
+- Recognize common mistakes that may expose personal information.
+- Apply basic operational security principles.
+- Evaluate security decisions according to a defined threat model.
 
-## What Tails Does Well
+## Section Contents
 
-- Privacy-oriented operating environment
-- Tor-based network connectivity
-- Reduced persistence by default
-- Privacy-focused applications
-- Protection against some local traces
-- Safer separation from the normal operating system
+| Chapter | Topic | Description |
+|---|---|---|
+| 01 | [What Tails Does Not Protect Against](./1-What-Tails-does-not-protect.md) | Understanding the limitations of Tails and Tor |
+| 02 | [Common Mistakes](./2-Common-Mistakes.md) | Identifying behaviors that can compromise privacy |
+| 03 | [Operational Security](./3-Operational-Security.md) | Applying practical security habits and managing risks |
 
-Tails does not completely prevent tracking or identification in every case.
+## Key Concepts
 
----
+### 1. Technical Limitations
 
-## What Tails Cannot Guarantee
+Tails cannot protect against every threat. Examples include:
 
-```text
-Tails cannot guarantee:
+- Malware or compromised hardware.
+- Physical access to an unlocked device.
+- Weak or compromised passwords.
+- Identification through personal accounts.
+- Information voluntarily disclosed online.
+- Attacks outside the protection provided by Tails and Tor.
 
-✗ Complete anonymity
-✗ Complete protection from malware
-✗ Protection from every hardware attack
-✗ Protection from compromised websites
-✗ Protection from information voluntarily disclosed
-✗ Protection from compromised accounts
-✗ Protection from every network-level threat
-✗ Complete removal of all possible traces
-```
+### 2. User Behavior
 
-Each of these depends on factors outside Tails itself: the websites visited, the accounts used, the hardware running Tails, and the choices made during a session.
+Privacy tools cannot compensate for every unsafe decision.
 
----
+Examples of risky behavior include:
 
-## The User Is Part of the Security Model
+- Logging into personal accounts during sensitive activities.
+- Opening untrusted files without appropriate precautions.
+- Sharing identifying information.
+- Installing or using untrusted software.
+- Ignoring security warnings.
 
-```text
-Technology
-     +
-User Decisions
-     ↓
-Security Outcome
-```
+### 3. Operational Security
 
-Actions such as logging into personal accounts, revealing identifying information, opening suspicious files, using unsafe external devices, ignoring security warnings, or saving unnecessary information can reduce privacy regardless of using Tails.
+Operational security (OPSEC) involves identifying sensitive information, understanding potential threats, and adopting procedures to reduce unnecessary exposure.
 
----
+Good OPSEC requires more than using privacy software. It also depends on planning, consistent habits, and awareness of the environment.
 
-## Threat Model
+## Recommended Approach
 
-> A threat model defines what you are trying to protect, from whom, and under what circumstances.
+When using Tails:
 
-```text
-What am I protecting?
-        ↓
-Who could access it?
-        ↓
-What capabilities do they have?
-        ↓
-What consequences could occur?
-        ↓
-What protections are appropriate?
-```
+1. Define what you want to protect.
+2. Identify who or what could threaten that information.
+3. Understand which protections Tails provides.
+4. Identify the risks that remain.
+5. Adopt appropriate precautions.
+6. Review your actions and improve your procedures.
 
-Tails may be appropriate for some threats but insufficient for others.
+## Important Reminder
 
-[Threat Modeling](../01-Introduction/4-Threat-Modeling.md)
+Tails is a useful privacy tool, but it is not a complete security solution.
 
----
+Its effectiveness depends on its correct use, the surrounding environment, the user's behavior, and the capabilities of potential attackers.
 
-## Network Limitations
-
-```text
-User
- ↓
-Local Network
- ↓
-Tor
- ↓
-Internet
- ↓
-Website
-```
-
-Tor changes the network path, but different parties may still observe different parts of the connection.
-
----
-
-## Application Limitations
-
-Applications running inside Tails can still have vulnerabilities: browser vulnerabilities, document vulnerabilities, malicious websites, malicious files, and outdated software all remain possible.
-
-> Tails reduces some risks but does not make applications automatically secure.
-
----
-
-## Hardware Limitations
-
-Compromised computers, malicious peripherals, firmware risks, physical access, and hardware-level attacks are outside what software privacy protections can solve.
-
----
-
-## Human Error
-
-```text
-Strong Tool
-     ↓
-Poor Decision
-     ↓
-Privacy Failure
-```
-
-```text
-Tails + personal login
-Tails + identifying information
-Tails + suspicious download
-Tails + unsafe external device
-```
-
-Privacy tools cannot prevent information that the user intentionally reveals.
-
----
-
-## Security vs Privacy vs Anonymity
-
-| Concept | Meaning |
-|---|---|
-| Privacy | Controlling who can access information about you |
-| Security | Protecting systems and information from unauthorized access |
-| Anonymity | Reducing the ability to associate activity with a specific identity |
-
-These concepts overlap but are not identical.
-
----
-
-## Practical Security Mindset
-
-```text
-Don't ask:
-"Is Tails secure?"
-
-Ask:
-"Secure against what?"
-```
-
-```text
-Threat
-  ↓
-Risk
-  ↓
-Protection
-  ↓
-Residual Risk
-```
-
-Professional security is based on understanding and managing risk rather than assuming perfect protection.
-
----
-
-## Chapter Checklist
-
-```text
-[ ] Understand Tails' main protections
-[ ] Understand Tails' limitations
-[ ] Understand the role of user behavior
-[ ] Understand threat modeling
-[ ] Understand network limitations
-[ ] Understand application limitations
-[ ] Understand hardware limitations
-[ ] Distinguish privacy, security, and anonymity
-```
-
----
-
-##  Chapter Goal
-
-By the end of this chapter, you should understand that Tails is a privacy
-tool, not a guarantee of perfect anonymity or security.
-
-You should be able to identify situations where Tails helps, situations where
-additional protections may be required, and situations where user behavior
-remains the primary risk.
-
----
+Do not treat this project as a guarantee of anonymity or protection against every form of surveillance.
 
 ## Navigation
 
-[← Practical Workflows](../06-Practical-Workflows/0-README.md)
+[Previous: Practical Workflows](../06-Practical-Workflows/0-README.md)
 
-[Next → Threats & Limitations](./1-What-Tails-does-not-protect.md)
+[Back to Main Repository](../README.md)

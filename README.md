@@ -1,493 +1,173 @@
-<div align="center">
-
-<img src="./assets/banner.png" alt="Tails Privacy Lab" width="900">
 
 # Tails Privacy Lab
 
-**A practical, security-focused learning path for understanding, installing, and using Tails OS from a USB for privacy-oriented computing and research.**
+A hands-on learning repository focused on understanding, installing, configuring, and using [Tails](https://tails.net/) for privacy-conscious computing.
 
-[Official Tails Website](https://tails.net/) • [Installation Guide](https://tails.net/install/) • [Official Documentation](https://tails.net/doc/)
+This project documents practical exercises and research on Tails, the Tor network, online privacy, data handling, and operational security. It is intended as a personal learning resource and a technical reference for students interested in Linux, networking, and cybersecurity.
 
+## Project Overview
 
-</div>
+[Tails](https://tails.net/) is a portable operating system designed to help protect users against surveillance and censorship. It runs from a USB stick and routes Internet connections through the Tor network.
 
----
+This repository explores the main concepts behind Tails and documents practical workflows for using it responsibly.
 
-## Table of Contents
+The material is organized into seven sections:
 
-- [Overview](#overview)
-- [Learning Objectives](#learning-objectives)
-- [What is Tails?](#what-is-tails)
-- [How Tails Works](#how-tails-works)
-- [Learning Path](#learning-path)
-- [Repository Structure](#repository-structure)
-- [Installation](#installation)
-- [Practical Labs](#practical-labs)
-- [Privacy Concepts](#privacy-concepts)
-- [Persistent Storage](#persistent-storage)
-- [Tor & Network Privacy](#tor--network-privacy)
-- [Security & Operational Security](#security--operational-security)
-- [Limitations](#limitations)
-- [Safety & Responsible Use](#safety--responsible-use)
-- [Requirements](#requirements)
-- [Official Resources](#official-resources)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
-## Overview
-
-**Tails Privacy Lab** is an educational, open-source repository for learning how to install, boot, understand, and use **Tails OS** — a live operating system built around privacy-preserving workflows — from a USB drive.
-
-The project is aimed at beginners and intermediate IT/cybersecurity students who want a structured, honest, and technically grounded introduction to privacy-focused computing. It favors clear explanations over shortcuts, and accuracy over marketing claims.
-
-```text
-Computer
-   │
-   ├── USB
-   │
-   ▼
-Tails OS
-   │
-   ├── Privacy tools
-   ├── Tor
-   ├── Secure applications
-   └── Optional Persistent Storage
-```
-
-Tails is designed to run from removable media rather than being installed on a computer's internal storage, and its default workflows are built around Tor for network privacy. This repository does not replace or override the [official Tails website](https://tails.net/), which remains the primary and authoritative source for installation and usage instructions.
-
----
+| Section | Description |
+|---|---|
+| 01 - Introduction | Tails architecture, privacy, anonymity, and threat modeling |
+| 02 - Installation | Requirements, downloading, verification, USB installation, and booting |
+| 03 - First Steps | Initial configuration, Tor connectivity, Tor Browser, and shutdown |
+| 04 - Persistent Storage | Encrypted storage and data persistence |
+| 05 - Privacy Research | Search engines, tracking, fingerprinting, cookies, and metadata |
+| 06 - Practical Workflows | Hands-on exercises for browsing, research, and file handling |
+| 07 - Security Limitations | Threats, common mistakes, and operational security |
 
 ## Learning Objectives
 
-By working through this repository, a learner should be able to:
+Through this project, I aim to develop a practical understanding of:
 
-- Explain what Tails OS is and how it differs from a traditional installed OS
-- Explain the concept of a live operating system
-- Understand the process of booting a computer from USB
-- Understand the relationship between Tails and Tor
-- Install Tails onto a USB drive
-- Verify the authenticity of a Tails download
-- Boot a computer using a Tails USB
-- Navigate the Tails desktop environment
-- Use Tor Browser appropriately and understand its defaults
-- Understand what Persistent Storage is and how it works
-- Understand the basics of threat modeling
-- Understand browser tracking and fingerprinting concepts
-- Understand metadata and digital footprints
-- Perform privacy-oriented research in a structured way
-- Recognize the practical limitations of Tails
-- Apply basic operational security (OPSEC) principles
-- Shut down a Tails session correctly
+- Tails architecture and its privacy-focused design.
+- The role of the Tor network in protecting network-level privacy.
+- The differences between privacy, anonymity, and security.
+- Downloading and verifying operating system images.
+- Booting and working with a live Linux environment.
+- Encrypted Persistent Storage and data retention.
+- Browser tracking, cookies, and fingerprinting.
+- File metadata and responsible file handling.
+- Threat modeling and operational security principles.
+- The limitations of privacy-focused tools.
 
----
-
-## Learning Path
-
-The repository follows a progressive, level-based structure:
+## Repository Structure
 
 ```text
-LEVEL 01 — FOUNDATION
-        ↓
-LEVEL 02 — INSTALLATION
-        ↓
-LEVEL 03 — DAILY USE
-        ↓
-LEVEL 04 — PRIVACY
-        ↓
-LEVEL 05 — PRACTICAL LABS
-        ↓
-LEVEL 06 — OPSEC & LIMITATIONS
+Tails-Privacy-Lab/
+│
+├── README.md
+├── LICENSE
+│
+├── 01-Introduction/
+│   ├── 0-README.md
+│   ├── 1-What-is-Tails.md
+│   ├── 2-How-Tails-works.md
+│   ├── 3-Privacy-vs-Anonymity.md
+│   └── 4-Threat-Modeling.md
+│
+├── 02-Installation/
+│   ├── 0-README.md
+│   ├── 1-Requirements.md
+│   ├── 2-Download-Tails.md
+│   ├── 3-Verify-Tails.md
+│   ├── 4-Install-on-USB.md
+│   └── 5-Boot-from-USB.md
+│
+├── 03-First-Steps/
+│   ├── 0-README.md
+│   ├── 1-Welcome-Screen.md
+│   ├── 2-Connect-to-Tor.md
+│   ├── 3-Tor-Browser.md
+│   ├── 4-Files-and-Folders.md
+│   └── 5-Shutdown.md
+│
+├── 04-Persistent-Storage/
+│   ├── 0-README.md
+│   ├── 1-What-is-Persistent-Storage.md
+│   ├── 2-Create-Persistent-Storage.md
+│   └── 3-Encrypted-Data.md
+│
+├── 05-Privacy-Research/
+│   ├── 0-README.md
+│   ├── 1-Privacy-Basics.md
+│   ├── 2-Search-Engines.md
+│   ├── 3-Website-Tracking.md
+│   ├── 4-Browser-Fingerprinting.md
+│   ├── 5-Cookies-and-Sessions.md
+│   ├── 6-Downloads-and-Metadata.md
+│   └── 7-Safe-Research-Practices.md
+│
+├── 06-Practical-Workflows/
+│   ├── 0-README.md
+│   ├── Lab-01-Anonymous-Web-Browsing.md
+│   ├── Lab-02-Privacy-Research-Session.md
+│   ├── Lab-03-Secure-File-Handling.md
+│   ├── Lab-04-Temporary-Work-Session.md
+│   └── Lab-05-Session-Cleanup.md
+│
+├── 07-Security-Limitations/
+│   ├── 0-README.md
+│   ├── 1-What-Tails-does-not-protect.md
+│   ├── 2-Common-Mistakes.md
+│   └── 3-Operational-Security.md
+│
+└── assets/
+    ├── banner.png
+    ├── boot-screen.png
+    ├── tails-desktop.png
+    └── tor-browser.png
 ```
 
-| Level | Focus |
+## Practical Workflows
+
+The practical section contains five documented workflows:
+
+| Lab | Topic |
 |---|---|
-| 01 — Foundation | Core concepts: live OS, USB boot, privacy vs. anonymity vs. security |
-| 02 — Installation | Downloading, verifying, and installing Tails to USB |
-| 03 — Daily Use | Booting, the desktop environment, network setup, shutdown |
-| 04 — Privacy | Tor, tracking, fingerprinting, metadata, digital footprints |
-| 05 — Practical Labs | Hands-on exercises reinforcing each concept |
-| 06 — OPSEC & Limitations | Operational security habits and honest limitations of the tool |
+| Lab 01 | Privacy-conscious web browsing |
+| Lab 02 | Privacy research session |
+| Lab 03 | Secure file handling |
+| Lab 04 | Temporary work session |
+| Lab 05 | Session cleanup |
 
----
+Each workflow focuses on practical decisions, responsible usage, and understanding the limitations of the tools involved.
 
-## What is Tails?
+## How to Use This Repository
 
-**Tails** ("The Amnesic Incognito Live System") is a Linux-based, live operating system designed around privacy-preserving computing. Key characteristics include:
+The recommended learning path is:
 
-- **Linux foundation** — built on Debian, using free and open-source software
-- **Live operating system** — runs directly from removable media (typically a USB drive) without a traditional installation on the computer's internal storage
-- **USB-based operation** — the host computer boots from the USB instead of its normal internal OS
-- **Privacy-oriented design** — applications and defaults are chosen to reduce tracking and data leakage
-- **Tor integration** — internet connections are, by default, routed through the Tor network
-- **Ephemeral sessions** — unless Persistent Storage is configured, a session's data is generally not written back to the host or the Tails USB after shutdown
-- **Persistent Storage** — an optional, encrypted feature that allows selected data and settings to be retained across sessions
+1. Start with the introduction to understand Tails and its design.
+2. Follow the installation section using the official Tails documentation.
+3. Explore the desktop environment and establish a Tor connection.
+4. Learn how Persistent Storage works and when to use it.
+5. Study the privacy research topics.
+6. Complete the practical workflows.
+7. Review the security limitations and operational security principles.
 
-For authoritative and current details, always refer to the [official Tails documentation](https://tails.net/).
+The repository is designed to be followed progressively, but individual sections can also be used as standalone references.
 
----
+## Important Security Notes
 
-## How Tails Works
+This repository is an educational resource, not an official Tails project or a guarantee of anonymity.
 
-```text
-                    ┌──────────────────┐
-                    │     Computer     │
-                    └────────┬─────────┘
-                             │
-                             │ USB Boot
-                             ▼
-                    ┌──────────────────┐
-                    │     Tails OS     │
-                    └────────┬─────────┘
-                             │
-              ┌──────────────┼──────────────┐
-              │              │              │
-              ▼              ▼              ▼
-          Tor Browser   Privacy Tools   Secure Apps
-              │
-              ▼
-             Tor
-              │
-              ▼
-          Internet
-```
+Keep the following principles in mind:
 
-> This is a conceptual representation for learning purposes, not a complete network or system architecture diagram.
+- Tails does not eliminate every privacy or security risk.
+- Tor does not hide information that you voluntarily disclose.
+- Logging into personal accounts can associate activity with your identity.
+- Downloaded files must be treated as untrusted until appropriately assessed.
+- Persistent Storage retains selected information between sessions.
+- Deleting files does not guarantee complete forensic erasure.
+- Hardware, software vulnerabilities, network conditions, and user behavior can affect security.
 
----
-
-## Privacy Concepts
-
-### Privacy ≠ Anonymity ≠ Security
-
-| Concept | Meaning |
-|---|---|
-| **Privacy** | Control over personal information and who can access it |
-| **Anonymity** | Reducing the ability to associate an activity with a specific identity |
-| **Security** | Protection against unauthorized access, tampering, or attacks |
-| **OPSEC** | Managing information and behavior over time to reduce exposure |
-
-Understanding these distinctions matters because a tool that supports one of these properties does not automatically guarantee the others. Tails is designed to support privacy and anonymity-oriented workflows, but it does not make these outcomes automatic.
-
-### Threat Modeling
-
-> Before using a privacy tool, understand what you are trying to protect, from whom, and what could expose you.
-
-```text
-Asset
-  ↓
-Threat
-  ↓
-Adversary
-  ↓
-Attack Surface
-  ↓
-Controls
-  ↓
-Residual Risk
-```
-
-Safe, legitimate examples of applying this thinking include:
-
-- Protecting personal browsing privacy on a shared or public computer
-- Reducing exposure to third-party tracking
-- Conducting privacy-conscious academic or journalistic research
-- Protecting sensitive personal documents from casual access
-
-This repository does not provide guidance for evading law enforcement or conducting illegal activity, and threat modeling here is framed strictly around lawful, defensive use cases.
-
----
-
-## Installation
-
-Tails installation procedures can change between releases, so this repository provides a high-level roadmap rather than exact commands. Always follow the **current official instructions**.
-
-```text
-1. Prepare USB
-2. Download Tails
-3. Verify the download
-4. Install Tails
-5. Configure BIOS/UEFI if necessary
-6. Boot from USB
-7. Start Tails
-8. Connect to Tor
-9. Verify basic functionality
-```
-
-Official installation documentation: **https://tails.net/install/**
-
-### Supported Host Platforms
-
-| Host | Purpose |
-|---|---|
-| Windows | Prepare a Tails USB |
-| Linux | Prepare a Tails USB |
-| macOS | Preparation supported depending on current Tails documentation |
-
-> Refer to the current official Tails documentation, since supported platforms and procedures may change between releases.
-
-### Verification
-
-Verifying a downloaded OS image before use is a core security practice, not an optional step.
-
-```text
-Download
-   ↓
-Verify authenticity/integrity
-   ↓
-Install
-   ↓
-Boot
-```
-
-Official verification documentation: **https://tails.net/install/download/**
-
-### First Boot
-
-After a successful boot, a learner should become familiar with:
-
-- The Welcome Screen
-- Network configuration options
-- Connecting to Tor
-- The desktop environment and pre-installed applications
-- The correct shutdown process
-- Persistent Storage options, if configured
-
----
-
-## Practical Labs
-
-| Lab | Topic | Difficulty |
-|---|---|---|
-| 01 | Install Tails on USB | ⭐ |
-| 02 | Boot Tails from USB | ⭐ |
-| 03 | Explore the Tails desktop | ⭐ |
-| 04 | Connect to Tor | ⭐⭐ |
-| 05 | Use Tor Browser | ⭐⭐ |
-| 06 | Create Persistent Storage | ⭐⭐ |
-| 07 | Investigate browser tracking | ⭐⭐⭐ |
-| 08 | Study metadata | ⭐⭐⭐ |
-| 09 | Build a basic privacy threat model | ⭐⭐⭐ |
-| 10 | Privacy-focused research workflow | ⭐⭐⭐ |
-| 11 | OPSEC fundamentals | ⭐⭐⭐⭐ |
-| 12 | Analyze Tails limitations | ⭐⭐⭐⭐ |
-
-Each lab is designed to become a standalone Markdown document under `06-Labs/`.
-
----
-
-## Persistent Storage
-
-### Without Persistent Storage
-
-```text
-Start Tails
-    ↓
-Use session
-    ↓
-Shutdown
-    ↓
-Session data is generally not retained
-```
-
-### With Persistent Storage
-
-```text
-Start Tails
-    ↓
-Unlock encrypted storage
-    ↓
-Access selected persistent data
-    ↓
-Work
-    ↓
-Shutdown
-```
-
-Persistent Storage is encrypted and allows selected data and configuration to survive across sessions. It is not an all-or-nothing feature — what is persisted depends on what the user explicitly configures, and it introduces its own security considerations that should be understood before use.
-
----
-
-## Tor & Network Privacy
-
-```text
-Application
-     ↓
-Tails
-     ↓
-Tor Network
-     ↓
-Internet
-```
-
-Tor routes network traffic through multiple relays, which is designed to reduce direct exposure of a user's network location to any single point in the connection path. However:
-
-> Tor does not, by itself, make a user completely anonymous. Anonymity depends on correct configuration, application behavior, personal actions, and the specific threat model involved.
-
-Topics covered in this section of the learning path:
-
-- Tor basics and relay routing
-- Tor Browser defaults and behavior
-- Onion services
-- Browser fingerprinting
-- Tracking and cookies
-- JavaScript considerations
-- Network metadata
-
-All examples in this repository are legal, defensive, and educational in nature.
-
----
-
-## Security & Operational Security
-
-> [!WARNING]
-> Tails does not make a user automatically anonymous or secure.
-> Your behavior, applications, accounts, files, hardware, and threat model
-> still matter.
-
-Factors that can undermine privacy and anonymity even when using Tails:
-
-- User behavior that reveals identity (e.g., personal writing style, routines)
-- Logging into personal accounts, which can associate a session with an identity
-- Phishing
-- Malware
-- Social engineering
-- Hardware compromise (outside Tails' normal protection model)
-- Poor OPSEC habits
-- Applications with different privacy characteristics from one another
-- Metadata embedded in files
-- Over-reliance on Tor as a complete security solution
-- Security considerations introduced by using Persistent Storage
-
-### Common Mistakes
-
-```text
-❌ Assuming Tails = complete anonymity
-❌ Logging into personal accounts while expecting anonymity
-❌ Ignoring download verification
-❌ Installing unknown software
-❌ Opening suspicious files
-❌ Ignoring browser fingerprinting
-❌ Sharing identifying information
-❌ Ignoring the threat model
-❌ Treating Tor as a complete security solution
-```
-
----
-
-## Limitations
-
-Tails is a privacy tool, not a guarantee. It reduces certain categories of exposure but does not eliminate all risk, and it cannot compensate for weak OPSEC, compromised hardware, or careless use of accounts and applications. Learners are encouraged to treat every claim about privacy tools — including the claims in this repository — with a critical, evidence-based mindset, and to verify current behavior against [official Tails documentation](https://tails.net/).
-
----
-
-## Learn, Don't Just Follow Commands
-
-The goal of this repository is not to have learners blindly copy commands. Each topic is meant to be understood through a consistent cycle:
-
-```text
-WHAT
- ↓
-WHY
- ↓
-HOW
- ↓
-LIMITATIONS
- ↓
-PRACTICE
- ↓
-VERIFY
-```
-
----
-
-## Safety & Responsible Use
-
-This repository is intended for:
-
-- Education
-- Privacy research
-- Cybersecurity learning
-- Legitimate security testing
-- Defensive research
-- Personal privacy
-- Academic work
-
-It explicitly discourages and is **not** intended for:
-
-- Unauthorized access to systems or accounts
-- Credential theft
-- Malware deployment
-- Fraud
-- Harassment
-- Illegal surveillance
-- Attacks against systems without authorization
-
----
-
-## Requirements
-
-### Hardware
-
-- A USB flash drive with sufficient capacity according to the **current official Tails requirements**
-- A computer capable of booting from USB
-- An internet connection
-
-### Recommended Knowledge
-
-- Basic Linux knowledge
-- Basic networking knowledge
-- General understanding of how browsers work
-- Basic cybersecurity concepts
-
-> USB capacity and hardware requirements are intentionally not hardcoded here, since they can change between Tails releases. Always check the current official requirements.
-
----
+Always consult the official Tails documentation before performing installation, configuration, or security-sensitive operations.
 
 ## Official Resources
 
-Always prefer official, current sources over third-party blogs, especially for installation and security-relevant instructions.
+- [Tails Official Website](https://tails.net/)
+- [Tails Installation Guide](https://tails.net/install/)
+- [Tails Documentation](https://tails.net/doc/)
+- [Tails Security Warnings](https://tails.net/doc/about/warnings/)
+- [Tails Persistent Storage Documentation](https://tails.net/doc/persistent_storage/)
+- [Tor Project](https://www.torproject.org/)
+- [Tor Support](https://support.torproject.org/)
 
-- **Tails official website:** https://tails.net/
-- **Tails documentation:** https://tails.net/doc/
-- **Tails installation documentation:** https://tails.net/install/
-- **Tails download verification:** https://tails.net/install/download/
-- **Tor Project:** https://www.torproject.org/
+## Disclaimer
 
----
+This repository is maintained for educational and research purposes.
 
-## Contributing
+It is an independent learning project and is not affiliated with, endorsed by, or maintained by the Tails project or the Tor Project.
 
-Contributions are welcome.
-
-You can contribute by:
-
-- Fixing documentation errors
-- Improving explanations
-- Adding diagrams
-- Creating educational labs
-- Improving accessibility
-- Updating outdated instructions
-- Reporting incorrect information
-
-Contributors are encouraged to verify any technical claim against the current [official Tails documentation](https://tails.net/) before submitting changes. See `CONTRIBUTING.md` for details.
-
----
+The documentation does not replace official installation instructions, security advisories, or professional security guidance.
 
 ## License
 
-## License
-
-This project is licensed under the MIT License.
-
-See the [LICENSE](LICENSE) file for details.
-
-> This repository is an independent educational project and is not an official Tails project. Tails itself has its own licensing, which is not affected by this repository's license.
-
----
-
-> [!NOTE]
-> Tails Privacy Lab is an independent educational project.
-> It is not affiliated with or endorsed by the Tails project.
+This project is distributed under the MIT License. See [LICENSE](LICENSE) for details.

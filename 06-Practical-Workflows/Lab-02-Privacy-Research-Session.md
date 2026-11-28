@@ -1,231 +1,191 @@
-# Privacy Research Session
 
-> A structured workflow for conducting privacy-conscious web research with Tails.
+# Lab 02 — Privacy Research Session
 
----
+## 1. Lab Overview
 
-## Objective
+This lab focuses on conducting a structured online research session using Tails and Tor Browser.
 
-This workflow teaches how to:
+You will explore public information, evaluate website sources, and apply privacy-conscious browsing practices.
 
-- Define a research objective
-- Start a controlled Tails session
-- Research through Tor Browser
-- Evaluate sources
-- Minimize information disclosure
-- Handle downloaded information carefully
-- End the session properly
+The objective is to understand how to research online while limiting unnecessary exposure of personal information.
 
----
+### Objectives
 
-## Before Starting
+By completing this lab, you should be able to:
 
-```text
-[ ] Research objective is clearly defined
-[ ] Only necessary information will be collected
-[ ] Personal accounts are not required
-[ ] Tails USB is ready
-[ ] Tor connection is available
-[ ] No unnecessary external devices are connected
-```
+- Prepare a temporary research environment.
+- Use Tor Browser to access public information.
+- Identify reliable online sources.
+- Understand common website tracking techniques.
+- Avoid unnecessary disclosure of personal information.
+- Record research observations without storing sensitive data.
 
-> Good privacy practice starts before opening the browser.
+### Requirements
 
----
+- A USB drive containing Tails.
+- A computer capable of booting from USB.
+- An Internet connection.
+- Tor Browser.
+- A research topic that does not require personal accounts or sensitive information.
 
-## Research Workflow
+## 2. Prepare the Research Environment
 
-```text
-Define Objective
-       ↓
-Start Tails
-       ↓
-Connect to Tor
-       ↓
-Open Tor Browser
-       ↓
-Search
-       ↓
-Evaluate Sources
-       ↓
-Collect Necessary Information
-       ↓
-Handle Files Carefully
-       ↓
-Review Session
-       ↓
-Shutdown Tails
-```
+1. Insert the Tails USB drive.
+2. Restart the computer.
+3. Boot from the USB drive.
+4. Complete the Welcome Screen.
+5. Connect to the Tor network.
+6. Open Tor Browser.
 
----
+For detailed instructions:
 
-## Step 1 — Define the Objective
+- [Boot from USB](../02-Installation/5-Boot-from-USB.md)
+- [Welcome Screen](../03-First-Steps/1-Welcome-Screen.md)
+- [Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
 
-Know exactly what information is needed before searching.
+## 3. Define a Research Topic
 
-```text
-Research Question
-      ↓
-Required Information
-      ↓
-Search Strategy
-```
+Choose a public topic that does not require personal information.
 
-For example, researching a public technology topic requires no personal or sensitive information at all.
+Examples:
 
----
+- Linux security fundamentals.
+- Network protocols.
+- Cybersecurity awareness.
+- Open-source software.
+- Online privacy technologies.
 
-## Step 2 — Start Tails
+Define what you want to learn before opening multiple websites.
 
-Boot Tails from the trusted USB and wait for the desktop to load.
+This helps keep the research focused and avoids unnecessary browsing.
 
-[Boot from USB](../02-Installation/5-Boot-from-USB.md)
+## 4. Search for Information
 
----
+Open Tor Browser and use a search engine to find relevant information.
 
-## Step 3 — Connect to Tor
+During the search:
 
-Establish the Tor connection before beginning the research session.
+1. Enter your research topic.
+2. Review the search results.
+3. Identify relevant sources.
+4. Prefer official documentation and reputable organizations.
+5. Avoid suspicious websites and misleading download links.
 
-[Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
+Remember that using Tor does not hide the search query itself from the search engine.
 
----
+For additional information:
 
-## Step 4 — Conduct the Research
+- [Search Engines](../05-Privacy-Research/2-Search-Engines.md)
 
-```text
-Search
- ↓
-Open Source
- ↓
-Read
- ↓
-Compare
- ↓
-Record Relevant Information
-```
+## 5. Evaluate Website Sources
 
-Recommended practices:
+Before relying on information, examine the source.
 
-- Use precise search queries.
-- Avoid unnecessary personal information.
-- Prefer original sources.
-- Check publication dates.
-- Compare multiple sources.
-- Be cautious with suspicious websites.
-- Do not log into personal accounts unless genuinely required.
+Consider the following questions:
 
----
+- Who published the information?
+- Is the website an official source?
+- Is the content technically accurate?
+- Is the information recent enough for your research?
+- Does the website provide references?
+- Does it request unnecessary personal information?
 
-## Step 5 — Evaluate Sources
+Do not assume that a website is trustworthy simply because it loads through Tor.
 
-```text
-SOURCE
-  ↓
-Who published it?
-  ↓
-When was it published?
-  ↓
-What evidence supports it?
-  ↓
-Can another reliable source confirm it?
-```
+## 6. Observe Privacy and Tracking
 
-Being accessible through Tor does not automatically make a website trustworthy.
+While visiting websites, consider what information may be exposed.
 
----
+Review the concepts studied in the previous chapters:
 
-## Step 6 — Handle Research Data
+- Cookies.
+- Browser fingerprinting.
+- IP address tracking.
+- Third-party scripts.
+- Website sessions.
 
-> Save only the information and files necessary for the research task.
+Tor Browser includes protections against several tracking techniques, but these protections do not eliminate every form of tracking.
 
-```text
-Research Data
-     ↓
-Is it necessary?
-   ↙       ↘
- Yes        No
- ↓           ↓
-Keep       Don't retain
-```
+For additional information:
 
-If files are downloaded:
+- [Website Tracking](../05-Privacy-Research/3-Website-Tracking.md)
+- [Browser Fingerprinting](../05-Privacy-Research/4-Browser-Fingerprinting.md)
+- [Cookies and Sessions](../05-Privacy-Research/5-Cookies-and-Sessions.md)
 
-- Verify the source.
-- Treat them as untrusted.
-- Be aware of metadata.
-- Avoid unnecessary files.
-- Store sensitive data carefully.
+## 7. Record Research Findings
 
-[Downloads and Metadata](../05-Privacy-Research/6-Downloads-and-Metadata.md)
+Create a short record of the information you discovered.
 
----
+Example:
 
-## Step 7 — Finish the Session
+| Research Item | Observation |
+|---|---|
+| Research topic | Linux security fundamentals |
+| Sources consulted | Official documentation |
+| Information collected | General technical concepts |
+| Personal accounts used | No |
+| Sensitive information shared | No |
+| Files downloaded | None |
 
-```text
-Research Complete
-       ↓
-Review Collected Data
-       ↓
-Remove Unnecessary Data
-       ↓
-Close Browser
-       ↓
-Shutdown Tails
-```
+Avoid including personal identifiers, account details, or sensitive information in your research notes.
 
-Avoid keeping unnecessary information after the task is complete.
+If you need to retain your notes, understand where they are stored and whether they should be placed in Persistent Storage.
 
-[Shutdown](../03-First-Steps/5-Shutdown.md)
+## 8. Research Security Checklist
 
----
+### Before Research
 
-## Complete Session Checklist
+- [ ] Start Tails from the USB drive.
+- [ ] Connect to the Tor network.
+- [ ] Define a clear research objective.
+- [ ] Choose a non-sensitive topic.
 
-```text
-### Before
-[ ] Objective defined
-[ ] Information requirements identified
-[ ] Privacy risks considered
+### During Research
 
-### During
-[ ] Tor connected
-[ ] Tor Browser used
-[ ] Personal information minimized
-[ ] Sources verified
-[ ] Downloads handled carefully
+- [ ] Use Tor Browser.
+- [ ] Prefer reliable sources.
+- [ ] Avoid personal accounts.
+- [ ] Avoid sharing personal information.
+- [ ] Do not open suspicious downloads.
+- [ ] Evaluate the information before using it.
 
-### After
-[ ] Unnecessary data removed
-[ ] Browser closed
-[ ] Tails shutdown
-```
+### After Research
 
----
+- [ ] Review the collected information.
+- [ ] Remove unnecessary temporary files.
+- [ ] Store required notes appropriately.
+- [ ] Close applications.
+- [ ] Shut down Tails properly.
 
-## Important Reminder
+## 9. Lab Observations
 
-> [!WARNING]
-> This workflow provides a structured approach to privacy-conscious research,
-> but it does not guarantee complete anonymity or security. Accounts,
-> information voluntarily provided, websites, files, and user behavior can
-> still affect the privacy outcome.
+Answer the following questions:
 
----
+1. What research topic did you choose?
+2. Which sources provided the most reliable information?
+3. Did any website request personal information?
+4. What tracking techniques could websites use during your session?
+5. Why does using Tor not guarantee complete anonymity?
+6. Which privacy practices did you apply during the research?
 
-## Quick Knowledge Check
+## 10. Lab Conclusion
 
-1. Why should the research objective be defined before browsing?
-2. Why should multiple sources be compared?
-3. Why should unnecessary personal information be avoided?
-4. Why should downloaded files be treated carefully?
-5. Why should unnecessary research data be removed?
+In this lab, you conducted a structured research session using Tails and Tor Browser.
 
----
+You practiced identifying reliable sources, limiting personal information disclosure, and recognizing common website tracking techniques.
 
-## Navigation
+The exercise demonstrates that privacy-conscious research requires both technical protections and responsible browsing behavior.
 
-[← Anonymous Web Browsing](./Lab-01-Anonymous-Web-Browsing.md)
+## 11. References
 
-[Next → Secure File Handling](./Lab-03-Secure-File-Handling.md)
+- [Tails Official Website](https://tails.net/)
+- [Tor Project](https://www.torproject.org/)
+- [Electronic Frontier Foundation](https://www.eff.org/)
+- [Tails Documentation](https://tails.net/doc/)
+
+## 12. Navigation
+
+- [← Previous: Lab 01 — Privacy-Conscious Web Browsing](./Lab-01-Privacy-Conscious-Web-Browsing.md)
+- [Back to Practical Workflows](./0-README.md)
+- [Next → Lab 03: Secure File Handling](./Lab-03-Secure-File-Handling.md)
+- [Back to Main README](../README.md)

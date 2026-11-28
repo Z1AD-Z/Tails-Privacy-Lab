@@ -1,155 +1,209 @@
+
 # Downloads and Metadata
 
-Downloading a file is not simply about obtaining its visible content. Files can also contain metadata that describes how, when, or by whom they were created or modified.
+## 1. Introduction
 
----
+Downloading files is a common activity during online research. However, files can contain information that users may not notice.
 
-## What Is Metadata?
+This information is called metadata.
 
-> Metadata is information about a file or piece of content rather than the main content itself.
+Metadata describes characteristics of a file, such as its creation date, author, software used, or modification history.
 
-| File Type | Possible Metadata |
-|---|---|
-| Image | Camera model, date, GPS location |
-| PDF | Author, creation date, software |
-| Document | Author, revision information |
-| Audio | Artist, album, software |
-| Video | Recording device, timestamps, encoding information |
+Understanding metadata is important when handling files in privacy-conscious environments.
 
-> The metadata available depends on the file format and the software that created or modified the file.
+## 2. What Is Metadata?
 
----
+Metadata is information about a file rather than the main content itself.
 
-## Why Metadata Matters
+Depending on the file format, metadata may include:
 
-Metadata can sometimes reveal:
+- File name.
+- File type.
+- File size.
+- Creation date.
+- Modification date.
+- Author name.
+- Software used to create the file.
+- GPS coordinates.
+- Camera information.
 
-- Location
-- Dates and times
-- Software used
-- Device information
-- Author information
-- Document history
-- Relationships between files
+Not every file contains all these fields.
 
-```text
-File
- ↓
-Visible Content
- +
-Metadata
- ↓
-Additional Information
- ↓
-Potential Privacy Exposure
+## 3. Examples of Metadata
+
+### 3.1 Image Metadata
+
+Images may contain EXIF metadata.
+
+Depending on the camera and settings, EXIF information can include:
+
+- Camera manufacturer and model.
+- Date and time the image was captured.
+- Camera settings.
+- GPS coordinates.
+- Image dimensions.
+
+Sharing an image without reviewing its metadata may unintentionally expose information about where or when it was created.
+
+### 3.2 Document Metadata
+
+Office documents and PDFs may contain information such as:
+
+- Author name.
+- Organization.
+- Creation date.
+- Modification date.
+- Software used.
+- Document properties.
+
+Some documents may also contain comments, revision history, or hidden content.
+
+### 3.3 Archive Metadata
+
+Compressed archives can contain information about their contents.
+
+For example, archive entries may include:
+
+- File names.
+- Directory structures.
+- File sizes.
+- Timestamps.
+
+An archive may therefore reveal more information than expected through its contents and structure.
+
+## 4. Privacy Risks Associated with Downloads
+
+Downloading files can introduce several risks.
+
+### 4.1 Metadata Exposure
+
+A file may reveal personal or organizational information through its metadata.
+
+### 4.2 Malicious Files
+
+Files obtained from untrusted sources may contain malicious content or exploit vulnerabilities in applications used to open them.
+
+### 4.3 External Identifiers
+
+Some downloaded documents may contain external links, embedded resources, or tracking elements.
+
+Opening such files in certain applications may trigger network requests.
+
+### 4.4 Accidental Information Disclosure
+
+A file may contain more information than its visible content suggests.
+
+For example, a document may include comments, previous edits, or hidden information.
+
+## 5. Safe Downloading Practices in Tails
+
+When downloading files during a privacy-conscious session:
+
+- Prefer official and trusted sources.
+- Verify file integrity when checksums or digital signatures are provided.
+- Avoid opening unexpected or suspicious files.
+- Use appropriate applications to inspect files.
+- Avoid uploading private documents to unknown online services.
+- Review metadata before sharing files.
+- Keep sensitive files in encrypted Persistent Storage when they must be retained.
+- Remove unnecessary downloaded files before shutting down.
+
+Tails provides a temporary working environment, but it does not automatically make every downloaded file safe.
+
+## 6. Inspecting File Metadata
+
+Metadata inspection depends on the file format and available tools.
+
+On Linux, the `file` command can identify a file's type:
+
+```bash
+file document.pdf
 ```
 
----
+To inspect basic file information:
 
-## Downloads and Privacy
-
-A downloaded file can contain information unrelated to your network connection.
-
-```text
-Website
-   ↓
-Download File
-   ↓
-File saved in Tails
-   ↓
-File contains metadata
-   ↓
-Metadata may reveal information
+```bash
+ls -lh document.pdf
 ```
 
-Using Tor does not automatically remove metadata from files downloaded from websites.
+For images, if ExifTool is available, use:
 
----
-
-## Tails and Downloaded Files
-
-Tails can provide a privacy-oriented environment for handling files, but:
-
-- Tails does not automatically make every downloaded file safe.
-- Tails does not automatically remove all metadata.
-- A file can contain sensitive information.
-- Opening a file can involve applications or network connections.
-
-> [!WARNING]
-> Do not assume that a file downloaded through Tor is anonymous.
-> The file itself may contain information that can identify its origin,
-> creator, device, or other details.
-
----
-
-## Common File Risks
-
-| Risk | Example |
-|---|---|
-| Metadata | GPS coordinates in an image |
-| Personal information | Author name in a document |
-| Hidden content | Comments or revision information |
-| Malicious content | A harmful or untrusted file |
-| External connections | An application loading remote resources |
-
----
-
-## Safe Download Practices
-
-```text
-[ ] Download only files you actually need
-[ ] Treat unknown files as untrusted
-[ ] Check the source of the file
-[ ] Avoid opening suspicious files
-[ ] Understand that metadata may exist
-[ ] Store sensitive files carefully
-[ ] Delete files that are no longer needed
+```bash
+exiftool image.jpg
 ```
 
-File deletion is not the same as guaranteed secure erasure.
+This may display information such as camera details, timestamps, and GPS coordinates when present.
 
----
+For PDF documents, metadata can be inspected with tools such as:
 
-## Metadata and Research
-
-Metadata can also be useful for legitimate research, such as:
-
-- Understanding when a document was created
-- Identifying the software used to create a file
-- Checking whether two files share common properties
-- Evaluating the provenance of a document
-
-Metadata should be treated as evidence to evaluate, not automatically as proof of authenticity.
-
----
-
-## Privacy Mental Model
-
-```text
-Download
-   ↓
-File
-   ├── Visible Content
-   ├── Metadata
-   └── Possible Embedded Information
-            ↓
-      Privacy Considerations
+```bash
+pdfinfo document.pdf
 ```
 
----
+Tool availability may vary depending on the Tails version and installed applications.
 
-## Quick Knowledge Check
+## 7. Understanding File Hashes
 
-1. What is metadata?
-2. What types of information can image metadata contain?
-3. Does Tor automatically remove file metadata?
-4. Why should downloaded files be treated as untrusted?
-5. Why should metadata not automatically be considered proof of authenticity?
+A cryptographic hash is a fixed-length value calculated from file contents.
 
----
+It can help verify whether a downloaded file matches a trusted reference.
 
-## Navigation
+For example, Linux provides `sha256sum`:
 
-[← Cookies & Sessions](./5-Cookies-and-Sessions.md)
+```bash
+sha256sum tails.img
+```
 
-[Next → Safe Research Practices](./7-Safe-Research-Practices.md)
+The resulting SHA-256 hash can be compared with a value published by the official source.
+
+A matching hash indicates that the file contents match the reference value, assuming the reference itself is authentic.
+
+A hash alone does not prove that a file is safe or trustworthy.
+
+## 8. Practical Exercise
+
+### Exercise: Inspect File Metadata
+
+1. Start Tails.
+2. Connect to the Tor network.
+3. Download a sample image from a trusted source.
+4. Open a terminal.
+5. Identify the file type:
+
+```bash
+file image.jpg
+```
+
+6. Inspect its basic file information:
+
+```bash
+ls -lh image.jpg
+```
+
+7. If ExifTool is available, inspect its metadata:
+
+```bash
+exiftool image.jpg
+```
+
+8. Identify any information that could reveal details about the file's origin or creation.
+9. If you do not need the downloaded file, remove it before shutting down.
+
+Use a sample image rather than a personal photograph.
+
+## 9. Key Takeaways
+
+- Metadata describes information about a file.
+- Images may contain EXIF information, including GPS coordinates.
+- Documents may contain author details and revision information.
+- Downloaded files can contain malicious content.
+- File hashes help verify integrity but do not guarantee safety.
+- Inspect metadata before sharing sensitive files.
+- Tails provides privacy protections, but safe file handling remains the user's responsibility.
+
+## 10. Navigation
+
+- [← Previous: Cookies and Sessions](./5-Cookies-and-Sessions.md)
+- [Next → Safe Research Practices](./7-Safe-Research-Practices.md)
+- [Back to Privacy Research](./0-README.md)
+- [Back to Main README](../README.md)

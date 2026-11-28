@@ -1,117 +1,175 @@
+
 # Encrypted Data
 
-Persistent Storage protects the data you choose to keep by storing it inside an encrypted area of the Tails USB.
+## 1. Introduction
 
----
+Encryption is an important part of data protection in Tails.
 
-## Why Encryption Matters
+Persistent Storage uses encryption to protect selected files and settings saved on the Tails USB stick.
 
-```text
-Persistent Data
-      ↓
-Encrypted Storage
-      ↓
-Passphrase Required
-      ↓
-Authorized Access
-```
+This means that someone who obtains the USB stick should not be able to read the contents of Persistent Storage without successfully unlocking it.
 
-Without encryption, anyone with access to the USB drive could potentially read whatever data had been made persistent. Encryption ensures that the contents of Persistent Storage cannot be read without the correct passphrase.
+However, encryption does not guarantee complete protection against every attack.
 
----
+Understanding how encryption works and when it protects your data is essential for secure storage.
 
-## The Basic Model
+## 2. What Is Encryption?
+
+Encryption is the process of transforming readable information (plaintext) into an unreadable form (ciphertext) using a cryptographic algorithm and a key.
+
+The original information can be recovered through decryption using the appropriate key.
+
+### Simplified Example
 
 ```text
-Tails USB
-   │
-   ├── Tails System (not encrypted the same way)
-   │
-   └── Persistent Storage
-           │
-           └── Encrypted
-                   │
-                   └── Readable only with the correct passphrase
+Original Data
+     |
+     v
+Encryption Process
+     |
+     v
+Encrypted Data
+     |
+     v
+Storage
 ```
 
-The encrypted area is separate from the rest of the Tails system. Access to it requires the passphrase set when Persistent Storage was created, as covered in [Create Persistent Storage](./2-Create-Persistent-Storage.md).
+To access the original information:
 
----
+```text
+Encrypted Data
+     |
+     v
+Decryption Process
+     |
+     v
+Original Data
+```
 
-## What the Passphrase Protects
+Without the required key, properly encrypted data should be computationally infeasible to recover.
 
-| Situation | Encryption's role |
+## 3. How Persistent Storage Uses Encryption
+
+Persistent Storage is encrypted using LUKS, a Linux disk-encryption format.
+
+LUKS protects the contents of the Persistent Storage partition when it is locked.
+
+When you create Persistent Storage:
+
+1. You choose a passphrase.
+2. Tails creates the encrypted storage area.
+3. The passphrase is used to unlock access to the encrypted storage.
+4. The encrypted data remains protected when Persistent Storage is locked.
+
+When you unlock Persistent Storage, Tails makes its contents available to the running session.
+
+## 4. The Role of the Passphrase
+
+Your passphrase is used to unlock Persistent Storage.
+
+Its strength is important because a weak passphrase can make unauthorized access easier.
+
+### Good Passphrase Practices
+
+- Use a long passphrase.
+- Choose several random words.
+- Avoid predictable personal information.
+- Never reuse an important account password.
+- Do not share your passphrase.
+- Store recovery information securely if necessary.
+
+A strong passphrase helps protect against attempts to guess or crack it.
+
+**Important:** If you forget your passphrase, Tails cannot simply reset it and recover your existing encrypted data.
+
+## 5. Locked vs Unlocked Storage
+
+One of the most important security distinctions is whether Persistent Storage is locked or unlocked.
+
+| State | Security Characteristics |
 |---|---|
-| USB is lost or stolen | Data remains unreadable without the passphrase |
-| USB is examined without authorization | Data remains unreadable without the passphrase |
-| Passphrase is known to an attacker | Encryption no longer protects the data |
+| Locked | The contents remain encrypted and are not normally accessible without unlocking. |
+| Unlocked | The contents are available to the running Tails session and can be accessed by authorized processes. |
 
----
+Encryption at rest protects stored information when Persistent Storage is locked.
 
-## Encryption vs Anonymity
+It does not provide the same protection while the storage is unlocked and in use.
 
-Encryption and anonymity solve different problems. Encryption protects the *contents* of Persistent Storage from being read without authorization. It says nothing about whether your activity while using Tails can be linked to your identity — that depends on network routing, account use, and behavior, not on how the USB stores data at rest.
+For example, malware or an attacker who compromises your running session may be able to access files that are currently available.
 
----
+## 6. What Encryption Does Not Protect Against
 
-## What Encryption Does Not Do
+Encryption is powerful, but it has limitations.
 
-Encryption protects the data at rest on the USB. It does not:
+### Weak Passphrases
 
-- Protect data while Tails is unlocked and running.
-- Protect against a weak or compromised passphrase.
-- Protect files after they have been copied elsewhere unencrypted.
-- Make every application or file inside a session automatically safe.
-- Provide anonymity for your online activity.
+A predictable or short passphrase can make unauthorized access easier.
 
----
+### Compromised Systems
 
-## Losing the Passphrase
+If the computer is compromised while Persistent Storage is unlocked, an attacker may access available information.
 
-```text
-Correct Passphrase
-        ↓
-Access to Persistent Storage
+### Physical Access
 
-Lost or Forgotten Passphrase
-        ↓
-Persistent Storage cannot be accessed
-```
+Someone with physical access to your computer may attempt to compromise the device or interfere with your session.
 
-There is no general way to recover Persistent Storage data without the passphrase. This is a direct consequence of how the encryption is designed to work: the same protection that keeps others out also keeps you out if the passphrase is lost.
+### Information Shared Online
 
----
+Encryption does not protect information that you voluntarily send to websites, applications, or other people.
 
-## Store Only What Is Necessary
+### Backups and External Storage
 
-Because Persistent Storage retains data across sessions, it is worth periodically reviewing what has been stored and removing anything that is no longer needed. Encryption protects the data that exists — it does not reduce the risk that comes simply from having more sensitive data stored in one place.
+Files copied outside Persistent Storage may not receive the same encryption protection.
 
----
+For example, copying a sensitive document to an unencrypted USB drive can expose that document even if your Tails Persistent Storage remains encrypted.
 
-## Important Reminder
+## 7. Practical Exercise
 
-> [!WARNING]
-> Encryption protects Persistent Storage only if the passphrase remains
-> strong and confidential. Encryption cannot compensate for a weak or
-> exposed passphrase, and it does not make Persistent Storage a complete
-> security solution on its own.
+### Exercise: Observe Encrypted Storage Behavior
 
----
+1. Start Tails.
+2. Create Persistent Storage if you have not already done so.
+3. Save a test document in the Persistent folder.
+4. Shut down Tails.
+5. Restart Tails.
+6. Before unlocking Persistent Storage, observe that its contents are not available through the normal Tails interface.
+7. Enter your passphrase to unlock it.
+8. Open the Persistent folder.
+9. Verify that your test document is accessible.
 
-## Quick Knowledge Check
+This exercise demonstrates the difference between locked and unlocked Persistent Storage.
 
-1. What does encryption protect within Persistent Storage?
-2. What role does the passphrase play in that protection?
-3. Does encryption protect data once Tails is unlocked and running?
-4. What happens if the Persistent Storage passphrase is lost?
-5. Why is encryption not the same as anonymity?
+Do not attempt to modify encrypted partitions manually for this exercise.
 
----
+## 8. Security Recommendations
 
-## Navigation
+- Use a strong and unique passphrase.
+- Keep Persistent Storage locked when you do not need it.
+- Avoid leaving an unlocked session unattended.
+- Shut down Tails when you finish working.
+- Do not store sensitive files on unencrypted external drives.
+- Keep secure backups of important information.
+- Understand that encryption protects stored data, not every aspect of your activity.
 
-[← Create Persistent Storage](./2-Create-Persistent-Storage.md)
+## 9. Key Takeaways
 
-[← Persistent Storage](./0-README.md)
+- Encryption transforms readable information into protected ciphertext.
+- Tails Persistent Storage uses LUKS encryption.
+- A passphrase is required to unlock Persistent Storage.
+- Locked storage protects its contents at rest.
+- Unlocked storage is accessible to the running session.
+- Encryption cannot protect information against every form of compromise.
+- Secure file handling and good operational security remain essential.
 
-[Next Chapter → Privacy Research](../05-Privacy-Research/1-Privacy-Basics.md)
+## 10. Official Documentation
+
+- [Tails: Persistent Storage](https://tails.net/doc/persistent_storage/)
+- [Tails: Creating Persistent Storage](https://tails.net/doc/persistent_storage/create/)
+- [Cryptsetup / LUKS Documentation](https://gitlab.com/cryptsetup/cryptsetup)
+
+## 11. Navigation
+
+- [← Previous: Create Persistent Storage](./2-Create-Persistent-Storage.md)
+- [Next → Privacy Research](../05-Privacy-Research/0-README.md)
+- [Back to Persistent Storage](./0-README.md)
+- [Back to Main README](../README.md)

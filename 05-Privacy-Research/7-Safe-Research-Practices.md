@@ -1,216 +1,198 @@
+
 # Safe Research Practices
 
-Privacy tools are only one part of a safe research workflow. Good practices also depend on what information the researcher searches for, opens, downloads, stores, and shares.
+## 1. Introduction
 
----
+Privacy-conscious research requires more than using a privacy-focused operating system or browser.
 
-## Before You Start
+Users must also understand how their actions, downloaded files, online accounts, and browsing habits can expose information.
 
-```text
-[ ] Define the research objective
-[ ] Decide what information is actually needed
-[ ] Consider the privacy risks
-[ ] Start Tails from the trusted USB
-[ ] Establish the Tor connection
-[ ] Use the included Tor Browser
-```
+Tails and Tor Browser provide useful privacy protections, but they cannot eliminate every risk.
 
-Planning reduces unnecessary exposure.
+This chapter presents practical recommendations for conducting safer online research.
 
----
+## 2. Define Your Research Objective
 
-## Minimize Information
+Before starting a research session, identify what you need to investigate.
 
-> Collect and reveal only the information necessary for the research task.
+For example:
 
-- Avoid unnecessary personal information in search queries.
-- Do not provide personal details to websites without a reason.
-- Avoid unnecessary account logins.
-- Download only files that are actually needed.
+- Researching a technical topic.
+- Reading public documentation.
+- Comparing information from different sources.
+- Downloading publicly available documents.
+- Studying online privacy and security.
 
-```text
-Need information?
-      ↓
-What is necessary?
-      ↓
-Search only what is needed
-      ↓
-Minimize additional exposure
-```
+Having a clear objective helps avoid unnecessary browsing and reduces exposure to unrelated websites.
 
----
+## 3. Use Trusted Sources
 
-## Separate Identities
+Not every website or download source is trustworthy.
 
-> Different identities or purposes should not be unnecessarily connected through accounts, usernames, personal information, or shared data.
+Prefer:
 
-```text
-Personal Identity
-       │
-       ├── Personal Account
-       │
-       └── Personal Information
+- Official documentation.
+- Recognized educational institutions.
+- Reputable security organizations.
+- Established technical communities.
+- Official software repositories.
 
+Be cautious with:
 
-Research Activity
-       │
-       ├── Research Account (if legitimately required)
-       │
-       └── Research Information
-```
+- Unknown download websites.
+- Suspicious shortened links.
+- Unexpected file attachments.
+- Websites requesting unnecessary personal information.
+- Pages displaying misleading download buttons.
 
-The exact separation strategy depends on your threat model.
+When possible, verify downloaded files using trusted checksums or digital signatures.
 
----
+## 4. Protect Your Identity
 
-## Browse Carefully
+Your online behavior can reveal information about your identity, even when using privacy tools.
 
-```text
-[ ] Use Tor Browser
-[ ] Check website addresses
-[ ] Prefer HTTPS
-[ ] Avoid suspicious links
-[ ] Avoid unnecessary browser customization
-[ ] Do not install unnecessary extensions
-[ ] Do not enter unnecessary personal information
-```
+For privacy-conscious research:
 
-HTTPS protects the connection between the browser and website but does not make the user anonymous.
+- Avoid signing into personal accounts.
+- Do not reuse personal usernames.
+- Avoid sharing personal information.
+- Do not disclose your location unnecessarily.
+- Avoid linking research activity to personal social media accounts.
+- Be careful when interacting with websites that request registration.
 
----
+Remember that Tor can hide your original IP address from destination websites, but it does not make information you voluntarily provide anonymous.
 
-## Treat Downloads as Untrusted
+## 5. Use Tor Browser Carefully
 
-> Files obtained during research should be treated as potentially untrusted until their source and purpose are understood.
+Tor Browser is an important component of Tails.
 
-```text
-Find File
-   ↓
-Verify Source
-   ↓
-Download Only If Necessary
-   ↓
-Treat as Untrusted
-   ↓
-Handle Carefully
-```
+Follow these recommendations:
 
-Files can contain metadata or potentially harmful content, as covered in [Downloads & Metadata](./6-Downloads-and-Metadata.md).
+- Keep Tor Browser updated through Tails updates.
+- Keep its default privacy configuration.
+- Avoid installing unnecessary extensions.
+- Do not download or open unexpected files.
+- Avoid changing advanced settings without understanding the consequences.
+- Use HTTPS whenever possible.
+- Close Tor Browser when your research session is complete.
 
----
+Do not assume that every website behaves identically when accessed through Tor.
 
-## Evaluate Information
+Some websites may block Tor connections or request additional verification.
 
-Privacy research also requires information verification.
+## 6. Handle Downloads Carefully
 
-**Source → Date → Context → Evidence**
+Downloaded files can contain sensitive metadata or malicious content.
 
-- Check the original source.
-- Check publication dates.
-- Compare multiple sources.
-- Distinguish fact from opinion.
-- Avoid assuming search rankings indicate truth.
+Before opening a file:
 
----
+1. Consider whether the source is trustworthy.
+2. Check the file type.
+3. Verify its integrity when possible.
+4. Avoid opening suspicious documents.
+5. Use appropriate applications.
+6. Review metadata before sharing the file.
 
-## Do Not Rely on One Privacy Tool
+For additional information, see:
 
-> [!WARNING]
-> Tails and Tor provide important privacy protections, but no single tool
-> can protect against every privacy, security, or operational mistake.
+- [Downloads and Metadata](./6-Downloads-and-Metadata.md)
 
-```text
-Tool
- +
-Configuration
- +
-Browser
- +
-Network
- +
-User Behavior
- +
-Threat Model
- ↓
-Overall Privacy
-```
+## 7. Manage Your Data
 
----
+Tails is designed to provide an amnesic environment by default.
 
-## After Research
+However, users must understand where their information is stored.
 
-```text
-Finish Research
-      ↓
-Save only necessary data
-      ↓
-Review downloaded files
-      ↓
-Close applications
-      ↓
-Safely eject external storage
-      ↓
-Shutdown Tails
-```
+Good practices include:
 
-Unnecessary persistent data should not be retained without a reason.
+- Save only necessary files.
+- Use Persistent Storage when long-term retention is required.
+- Keep sensitive information in appropriate encrypted storage.
+- Avoid storing unnecessary personal documents.
+- Remove temporary downloads when they are no longer needed.
+- Shut down Tails when the session is complete.
 
----
+Remember that files saved outside Tails, such as on an external storage device, are not automatically erased when Tails shuts down.
 
-## Research Checklist
+For more information:
 
-```text
-### Before
-[ ] Define objective
-[ ] Consider threat model
-[ ] Minimize information
+- [Persistent Storage](../04-Persistent-Storage/0-README.md)
+- [Encrypted Data](../04-Persistent-Storage/3-Encrypted-Data.md)
 
-### During
-[ ] Use Tails + Tor Browser
-[ ] Avoid unnecessary accounts
-[ ] Verify sources
-[ ] Treat downloads carefully
-[ ] Avoid unnecessary information disclosure
+## 8. Understand Your Threat Model
 
-### After
-[ ] Review collected files
-[ ] Remove unnecessary data
-[ ] Safely eject external storage
-[ ] Shutdown Tails
-```
+Before choosing privacy measures, consider:
 
----
+- What information are you trying to protect?
+- Who might be interested in obtaining it?
+- What resources or capabilities might they have?
+- What could happen if the information is exposed?
+- Which protections are appropriate for your situation?
 
-## Quick Knowledge Check
+For example, protecting browsing activity from a local network observer is different from protecting personal identity when voluntarily logging into an account.
 
-1. Why should research objectives be defined before browsing?
-2. What does information minimization mean?
-3. Why should downloaded files be treated as untrusted?
-4. Why should sources be independently verified?
-5. Why is user behavior important even when using Tails and Tor?
+There is no universal privacy configuration that protects against every threat.
 
----
+For a deeper explanation:
 
-##  Chapter Complete
+- [Threat Modeling](../01-Introduction/4-Threat-Modeling.md)
 
-You should now understand:
+## 9. Practical Research Checklist
 
-- Basic privacy principles
-- Search-engine privacy
-- Website tracking
-- Browser fingerprinting
-- Cookies and sessions
-- File metadata
-- Safe privacy-conscious research practices
+Use this checklist before, during, and after a research session.
 
-The next chapter will move from privacy concepts into practical Tails usage and workflows.
+### Before Research
 
----
+- [ ] Start Tails from the USB drive.
+- [ ] Connect to the Tor network.
+- [ ] Define the research objective.
+- [ ] Identify trusted sources.
+- [ ] Decide whether files need to be retained.
 
-## Navigation
+### During Research
 
-[← Downloads & Metadata](./6-Downloads-and-Metadata.md)
+- [ ] Use Tor Browser.
+- [ ] Avoid personal accounts.
+- [ ] Avoid sharing identifying information.
+- [ ] Verify download sources.
+- [ ] Handle files carefully.
+- [ ] Keep the default browser privacy settings.
 
-[← Privacy Research](./0-README.md)
+### After Research
 
-[Next Chapter → Practical Workflows](../06-Practical-Workflows/0-README.md)
+- [ ] Close unnecessary browser tabs.
+- [ ] Remove temporary downloads that are no longer needed.
+- [ ] Store required files appropriately.
+- [ ] Close applications.
+- [ ] Shut down Tails properly.
+
+## 10. Important Limitations
+
+Even when following these practices:
+
+- Tor does not guarantee complete anonymity.
+- Websites can still identify users through information they voluntarily provide.
+- Malicious files may still exploit software vulnerabilities.
+- Network traffic can still reveal that Tor is being used.
+- Persistent Storage retains information intentionally saved by the user.
+- Actions performed outside Tails are not protected by Tails.
+
+Privacy is a combination of technical protections and responsible user behavior.
+
+## 11. Key Takeaways
+
+- Define your research objective before browsing.
+- Prefer trusted websites and official download sources.
+- Avoid linking research activity to personal accounts.
+- Keep Tor Browser's default privacy configuration.
+- Inspect downloaded files and their metadata.
+- Understand how Persistent Storage works.
+- Shut down Tails when your session is complete.
+- Choose privacy measures based on a realistic threat model.
+
+## 12. Navigation
+
+- [← Previous: Downloads and Metadata](./6-Downloads-and-Metadata.md)
+- [Back to Privacy Research](./0-README.md)
+- [Next Section → Practical Workflows](../06-Practical-Workflows/0-README.md)
+- [Back to Main README](../README.md)

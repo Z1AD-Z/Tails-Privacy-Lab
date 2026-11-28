@@ -1,107 +1,86 @@
-# 03 — First Steps
 
-> Learn the essential steps to begin using Tails after booting from USB.
+# 03 - First Steps
 
----
+After successfully booting Tails, the next step is to understand the desktop environment and learn how to use its main features.
 
-## Chapter Objective
+This section covers the initial startup experience, Tor connectivity, Tor Browser, file management, and the correct shutdown procedure.
 
-This chapter covers the basic workflow after Tails starts, from the initial screen through to a safe shutdown:
+## Learning Objectives
+
+By the end of this section, you should be able to:
+
+- Understand the Tails Welcome Screen.
+- Complete the initial startup configuration.
+- Establish a connection to the Tor network.
+- Use Tor Browser for privacy-conscious web browsing.
+- Understand basic file and folder management.
+- Shut down Tails correctly.
+
+## Getting Started
+
+A typical Tails session follows this general sequence:
 
 ```text
-Boot Tails
-    ↓
+Boot from USB
+      |
+      v
 Welcome Screen
-    ↓
-Connect to Network
-    ↓
+      |
+      v
+Initial Configuration
+      |
+      v
 Connect to Tor
-    ↓
-Explore Tails Desktop
-    ↓
-Use Tor Browser
-    ↓
-Manage Files
-    ↓
-Shutdown Safely
+      |
+      v
+Access the Desktop
+      |
+      v
+Use Tails Applications
+      |
+      v
+Shut Down
 ```
 
----
+## Chapters
 
-## Chapter Modules
-
-| Module | Topic | Purpose |
+| Chapter | Topic | Description |
 |---|---|---|
-| 01 | Welcome Screen | Understand the initial Tails interface |
-| 02 | Connect to Tor | Establish the Tor connection |
-| 03 | Tor Browser | Learn the privacy-focused browser |
-| 04 | Files and Folders | Understand basic file management |
-| 05 | Shutdown | End the Tails session correctly |
+| 01 | [Welcome Screen](./1-Welcome-Screen.md) | Introduction to the startup screen and initial settings |
+| 02 | [Connect to Tor](./2-Connect-to-Tor.md) | Understanding and establishing Tor connectivity |
+| 03 | [Tor Browser](./3-Tor-Browser.md) | Exploring the browser included with Tails |
+| 04 | [Files and Folders](./4-Files-and-Folders.md) | Understanding file management and storage locations |
+| 05 | [Shutdown](./5-Shutdown.md) | Ending a Tails session correctly |
 
-[Welcome Screen →](./1-Welcome-Screen.md)
-[Connect to Tor →](./2-Connect-to-Tor.md)
-[Tor Browser →](./3-Tor-Browser.md)
-[Files and Folders →](./4-Files-and-Folders.md)
-[Shutdown →](./5-Shutdown.md)
+## Recommended Learning Order
 
----
+1. Explore the Welcome Screen and available configuration options.
+2. Establish a connection to the Tor network.
+3. Learn how to use Tor Browser.
+4. Explore the file manager and available storage locations.
+5. Practice shutting down Tails correctly.
 
-## First Session Workflow
+## Important Notes
 
-```text
-┌──────────────────┐
-│   Tails Boots    │
-└────────┬─────────┘
-         ↓
-┌──────────────────┐
-│ Welcome Screen   │
-└────────┬─────────┘
-         ↓
-┌──────────────────┐
-│ Network / Tor    │
-└────────┬─────────┘
-         ↓
-┌──────────────────┐
-│ Tails Desktop    │
-└────────┬─────────┘
-         ↓
-┌──────────────────┐
-│ Tor Browser      │
-└────────┬─────────┘
-         ↓
-┌──────────────────┐
-│ Safe Shutdown    │
-└──────────────────┘
-```
+- Review the startup settings before beginning a session.
+- Establish Tor connectivity before performing network-based activities.
+- Use the standard Tor Browser configuration unless you have a specific reason to change it.
+- Understand where downloaded and created files are stored.
+- Do not assume that deleting files guarantees complete forensic erasure.
+- Use the normal shutdown procedure rather than disconnecting the USB while Tails is running.
 
----
+For additional information, consult the [official Tails documentation](https://tails.net/doc/).
 
-## Important Principle
+## Expected Result
 
-> [!WARNING]
-> Do not assume that successfully booting Tails means that every privacy
-> protection is automatically configured for every situation. Understand
-> the connection status, applications, and your own behavior.
+After completing this section, you should be comfortable navigating the Tails desktop, establishing Tor connectivity, using its main applications, and ending a session correctly.
 
----
+The next section explains how Persistent Storage works and how selected information can be retained between sessions.
 
-## What You Will Learn
+## Navigation
 
-```text
-[ ] Understand the Tails Welcome Screen
-[ ] Connect Tails to the network
-[ ] Understand the Tor connection
-[ ] Open and use Tor Browser
-[ ] Manage basic files
-[ ] Understand what happens during shutdown
-```
+[Previous: Installation](../02-Installation/0-README.md)
 
----
+[Back to Main Repository](../README.md)
 
-## What Comes Next
-
-Start with the Welcome Screen to understand the environment before connecting to the network.
-
-[Next → Welcome Screen](./1-Welcome-Screen.md)
-
-[← Installation](../02-Installation/0-README.md)
+[Next: Persistent Storage](../04-Persistent-Storage/0-README.md)

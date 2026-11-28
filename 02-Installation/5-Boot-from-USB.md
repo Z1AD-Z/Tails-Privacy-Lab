@@ -1,157 +1,140 @@
-# Boot Tails from USB
 
-> After creating the Tails USB, the next step is to restart the computer and boot from the USB instead of the normal operating system.
+# Boot Tails from a USB Stick
 
----
+## 1. Introduction
 
-## Before You Start
+After installing Tails on your USB stick, the next step is to start your computer from that USB drive.
 
-```text
-Download
-   ↓
-Verify
-   ↓
-Install on USB
-   ↓
-Boot from USB
-   ↓
-Tails starts
-```
+This process is called **booting from USB**. Instead of loading Windows from the internal drive, your computer starts the Tails operating system from the USB stick.
 
-```text
-[ ] Tails USB was created successfully
-[ ] The Tails download was verified
-[ ] Important USB data was backed up
-[ ] USB is connected to the computer
-[ ] Computer is ready to restart
-```
+The exact procedure depends on your computer manufacturer and firmware configuration.
 
----
+## 2. Prepare Your Computer
 
-## Boot Menu
+Before starting:
 
-Most computers provide a temporary boot menu that lets you select the USB device for a single startup, without permanently changing the normal boot configuration.
+- Make sure Tails has been installed correctly on your USB stick.
+- Save your work and close open applications.
+- Keep your computer connected to power if possible.
+- If Windows is currently running, shut it down before connecting the Tails USB stick.
 
-```text
-Computer starts
-      ↓
-Boot Menu key
-      ↓
-Select USB device
-      ↓
-Tails starts
-```
+For additional caution, Tails recommends connecting the USB stick while Windows is shutting down rather than while Windows is already running. This reduces a theoretical risk of malware on the Windows system interfering with the USB stick.
 
-Common boot-menu keys include:
+## 3. Boot from USB on Windows
 
-```text
-F12
-F9
-F8
-Esc
-```
+On Windows 8 or later, you can use the Advanced Startup menu.
 
-The exact key depends on the computer manufacturer and model. If you're unsure which key to press, check your manufacturer's documentation.
+1. Connect your Tails USB stick while Windows is shutting down.
+2. Open the Windows Start menu.
+3. Hold down the **Shift** key.
+4. While holding Shift, select **Power → Restart**.
+5. Wait for the Windows recovery menu.
+6. Select **Use a device**.
+7. Choose your USB drive, often listed as **USB HDD**.
 
-![Tails Boot Screen](../assets/boot-screen.png)
----
+Your computer should restart and attempt to boot from the selected USB device.
 
-## Windows / UEFI Systems
+If the USB option is unavailable, use the computer's Boot Menu instead.
 
-Most modern computers use UEFI firmware. The general process is the same regardless of manufacturer:
+## 4. Access the Boot Menu
 
-- Restart the computer.
-- Open the temporary boot menu.
-- Select the USB device containing Tails.
-- Confirm the selection.
-- Wait for Tails to start.
+The Boot Menu lets you choose which device your computer should start from.
 
-Do not disable Secure Boot unless the current official Tails documentation specifically instructs you to.
+To access it:
 
----
+1. Shut down your computer.
+2. Connect the Tails USB stick.
+3. Turn on the computer.
+4. Immediately press the Boot Menu key repeatedly.
+5. When the menu appears, select your USB device.
+6. Press **Enter**.
 
-## Selecting the USB
+The Boot Menu key varies depending on the manufacturer and model.
 
-The USB may appear in the boot menu under its manufacturer's name, a generic device name, or a UEFI USB entry:
+Common keys include:
 
-```text
-Boot Menu
-────────────────────────
-Windows Boot Manager
-UEFI: USB Storage Device
-Internal SSD
-Network Boot
-────────────────────────
-```
+| Manufacturer | Common Boot Menu Key |
+|---|---|
+| Acer | F12, F9, F2, Esc |
+| ASUS | Esc |
+| Dell | F12 |
+| Fujitsu | F12, Esc |
+| HP | F9 |
+| Huawei | F12 |
+| Intel | F10 |
+| Lenovo | F12 or Novo button |
+| MSI | F11 |
+| Samsung | Esc, F12, F2 |
+| Sony | F11, Esc, F10 |
+| Toshiba | F12 |
 
-Select the entry corresponding to your Tails USB.
+These keys are common examples, not universal rules. Check your computer manufacturer's documentation if the menu does not appear.
 
----
+## 5. Start Tails
 
-## Tails Starts
+After selecting the USB device:
 
-```text
-USB
- ↓
-Tails Boot
- ↓
-Tails Welcome Screen
- ↓
-Tails Desktop
-```
+1. Wait for the Tails bootloader screen.
+2. Tails should start automatically after a short countdown.
+3. Wait while the operating system loads.
+4. The Welcome Screen should appear.
 
-Startup may take a moment. This is expected.
+The first boot may take a little longer depending on your computer and USB device.
 
----
+## 6. Troubleshooting
 
-## If the Computer Boots Windows Instead
+If Tails does not start, check the following.
 
-1. Restart the computer.
-2. Open the temporary boot menu again.
-3. Confirm the correct USB device is selected.
-4. Try another USB port if necessary.
-5. Check the current official Tails troubleshooting documentation.
+### USB Stick Does Not Appear
 
----
+Possible solutions:
 
-## If the USB Does Not Appear
+- Wait a few minutes and check the Boot Menu again.
+- Try another USB port.
+- Avoid using a USB hub; connect the stick directly to the computer.
+- Verify that Tails was installed correctly.
+- Try another compatible USB stick.
+- Check whether your computer supports booting from USB.
 
-```text
-[ ] USB is connected correctly
-[ ] USB was created successfully
-[ ] Tails image was verified
-[ ] Try another USB port
-[ ] Check the computer's boot menu
-[ ] Check current Tails hardware/boot documentation
-```
+### The Computer Starts Windows Instead
 
----
+Possible solutions:
 
-## Important Security Reminder
+- Open the Boot Menu again.
+- Make sure you select the USB device rather than the internal drive.
+- Try another Boot Menu key if necessary.
+- Check your computer's firmware settings and manufacturer documentation.
 
-> [!WARNING]
-> Always verify that you are booting the Tails USB you intentionally created.
-> Do not use an unknown or untrusted USB device for sensitive activity.
+### Tails Does Not Load Correctly
 
----
+If the Tails bootloader appears but the system does not start correctly:
 
-##  Installation Complete
+- Restart the computer and try again.
+- Check that the downloaded Tails image was verified before installation.
+- Reinstall Tails if the USB installation may be corrupted.
+- Try another USB port or USB stick.
 
-At this point you should have:
+### Try Troubleshooting Mode
 
-- Downloaded Tails from the official source
-- Verified the Tails download
-- Created a bootable Tails USB
-- Successfully booted Tails from USB
+If Tails starts but encounters hardware compatibility problems, the bootloader may offer a **Troubleshooting Mode** option.
 
-The next chapter focuses on the first steps inside Tails.
+This mode disables some Linux kernel features that can cause problems on certain hardware. It may help with compatibility issues, but it is not a general solution for every boot problem.
 
----
+## 7. Important Notes
 
-## Navigation
+- Booting Tails from USB does not automatically make every activity anonymous.
+- Tails cannot protect you from every hardware, firmware, or network-level threat.
+- Do not assume that selecting a USB device guarantees that Tails has started; wait for the Tails Welcome Screen.
+- Always use the official Tails installation and troubleshooting documentation.
 
-[← Install on USB](./4-Install-on-USB.md)
+## 8. Official Documentation
 
-[← Installation](./0-README.md)
+- [Tails: Install from Windows](https://tails.net/install/windows/)
+- [Tails: Starting Tails on a PC](https://tails.net/doc/first_steps/start/pc/)
 
-[Next Chapter → First Steps](../03-First-Steps/0-README.md)
+## 9. Navigation
+
+- [← Previous: Install Tails on a USB Stick](./4-Install-on-USB.md)
+- [Next → Welcome Screen](../03-First-Steps/1-Welcome-Screen.md)
+- [Back to Installation](./0-README.md)
+- [Back to Main README](../README.md)

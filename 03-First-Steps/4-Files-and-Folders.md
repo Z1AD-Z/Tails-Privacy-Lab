@@ -1,129 +1,144 @@
+
 # Files and Folders
 
-Tails provides a normal desktop file-management environment, but its storage behavior differs from a conventional installed operating system.
+## 1. Introduction
 
----
+Tails provides a graphical desktop environment that allows users to manage files and folders, access applications, and perform everyday tasks.
 
-## File Manager
+Files are managed through the file manager, which provides access to available storage devices and directories.
 
-Tails includes a graphical file manager for:
+Understanding how Tails handles files is important because its amnesic design affects what happens to data after shutdown.
 
-- Browsing folders
-- Opening files
-- Creating folders
-- Copying and moving files
-- Managing removable storage
+## 2. Tails Desktop Environment
 
----
+After starting Tails, you arrive at the desktop environment.
 
-## Temporary Session Data
+![Tails Desktop](../assets/tails-desktop.png)
 
-```text
-Tails starts
-    ↓
-Create / use files
-    ↓
-Tails session
-    ↓
-Shutdown
-    ↓
-Session ends
-```
+The desktop provides access to:
 
-Tails is designed to minimize persistence by default: files created during a normal session are generally not intended to remain afterward. This does not mean that no data can ever remain on hardware or external devices under any circumstances — it describes Tails' default design intent, not an absolute guarantee.
+- The Applications menu.
+- System settings and network controls.
+- The file manager.
+- Open application windows.
+- Removable storage devices.
 
----
+The exact appearance may vary depending on the Tails version.
 
-## Persistent Storage
+## 3. Open the File Manager
 
-```text
-Temporary Session
-       │
-       ├── Normal session data
-       │
-       └── Session ends
+To open the file manager:
 
-Persistent Storage
-       │
-       └── Selected data can remain
-             between sessions
-```
+1. Open the Applications menu.
+2. Navigate to the file manager, or select the Files shortcut if available.
+3. Wait for the file manager window to appear.
 
-Tails provides an optional encrypted Persistent Storage feature for selected files and settings. Configuration is covered later in this repository.
+The file manager allows you to browse directories, create folders, copy files, move files, rename files, and delete files.
 
-[Learn more → Persistent Storage](../04-Persistent-Storage/0-README.md)
+## 4. Understanding the File System
 
----
+Tails uses a Linux file system hierarchy.
 
-## External USB Drives
+Some important directories include:
 
-You can connect additional USB storage devices to Tails.
+| Directory | Purpose |
+|---|---|
+| `/home/amnesia/` | Home directory of the default Tails user. |
+| `/home/amnesia/Desktop/` | Desktop directory. |
+| `/home/amnesia/Downloads/` | Default download location. |
+| `/home/amnesia/Documents/` | Documents directory. |
+| `/tmp/` | Temporary files directory. |
 
-- Files on external drives are not automatically protected simply because Tails is running.
-- Important data should be encrypted when appropriate.
-- Always safely eject external storage before removing it.
+The availability and contents of directories may vary depending on the running session and enabled features.
 
----
+## 5. Temporary Files and Amnesic Behavior
 
-## Downloads
+One of the main characteristics of Tails is its amnesic design.
 
-> Files downloaded during a Tails session should be treated carefully, especially when they contain sensitive information.
+By default, data stored in the working session is not intended to persist after shutdown.
 
-Downloaded files can contain metadata or other identifying information.
+For example:
 
----
+- Files created in the default working environment are normally lost after shutdown.
+- Browser history and session data are not intended to be retained between sessions.
+- Changes made outside Persistent Storage are generally not preserved.
 
-## Simple Mental Model
+This helps reduce the amount of information left behind after using Tails.
 
-```text
-                     Tails
-                       │
-          ┌────────────┴────────────┐
-          ↓                         ↓
-   Temporary Session        Persistent Storage
-          │                         │
-   Ends with session          Selected data
-          │                    survives sessions
-          ↓                         ↓
-      Shutdown                 Next session
-```
+**Important:** Do not assume that every file on every connected storage device is temporary. Files saved to external drives or Persistent Storage can remain available after shutdown.
 
-This is a simplified model.
+## 6. Working with External USB Drives
 
----
+Tails can access external storage devices, such as USB flash drives and external hard disks.
 
-## Important Reminder
+A typical workflow is:
 
-> [!WARNING]
-> Running an application or opening a file inside Tails does not automatically
-> make that file safe. Treat downloaded files and external storage carefully.
+1. Connect the external storage device.
+2. Open the file manager.
+3. Locate the connected device in the sidebar.
+4. Open it to browse its contents.
+5. Copy or move the required files.
+6. Safely eject the device before disconnecting it.
 
----
+### Security Recommendations
 
-## Quick Checklist
+- Connect only storage devices you trust.
+- Avoid opening unknown or suspicious files.
+- Scan files with appropriate security tools when possible.
+- Do not leave sensitive information on unencrypted removable storage.
+- Safely eject storage devices before removing them.
 
-```text
-[ ] Know how to open the file manager
-[ ] Understand temporary session data
-[ ] Understand Persistent Storage
-[ ] Know that external USB storage is separate
-[ ] Safely eject removable storage
-[ ] Treat downloaded files carefully
-```
+## 7. Persistent Storage
 
----
+If you need to keep files between Tails sessions, you can use Persistent Storage.
 
-## Quick Knowledge Check
+Persistent Storage is an encrypted area on the Tails USB stick that can retain selected data across shutdowns.
 
-1. What happens to normal session data when Tails shuts down?
-2. What is Persistent Storage?
-3. Is an external USB drive automatically protected by Tails?
-4. Why should downloaded files be treated carefully?
+Depending on the features you enable, it can store:
 
----
+- Personal files.
+- Documents.
+- Browser bookmarks.
+- Certain application settings.
+- Other supported persistent data.
 
-## Navigation
+Persistent Storage is optional. Its contents are available after you unlock it with your passphrase.
 
-[← Tor Browser](./3-Tor-Browser.md)
+For more information:
 
-[Next → Shutdown](./5-Shutdown.md)
+- [What Is Persistent Storage?](../04-Persistent-Storage/1-What-is-Persistent-Storage.md)
+- [Create Persistent Storage](../04-Persistent-Storage/2-Create-Persistent-Storage.md)
+
+## 8. Practical Exercise
+
+Perform the following exercise to understand how Tails handles temporary files.
+
+### Exercise: Create a Temporary File
+
+1. Start Tails.
+2. Open the file manager.
+3. Navigate to the Documents directory.
+4. Create a new folder named `Tails-Practice`.
+5. Inside it, create a text file named `session-test.txt`.
+6. Write a short test message.
+7. Shut down Tails.
+8. Restart Tails and check whether the folder still exists.
+
+The purpose of this exercise is to observe the difference between temporary session data and persistent storage.
+
+Do not use important personal files for this exercise.
+
+## 9. Key Takeaways
+
+- Tails provides a graphical file manager for everyday file operations.
+- Files stored in the default working environment are generally not preserved after shutdown.
+- External storage devices can retain data independently of Tails.
+- Persistent Storage allows selected data to survive between sessions.
+- Sensitive files should be stored securely and handled carefully.
+
+## 10. Navigation
+
+- [← Previous: Tor Browser](./3-Tor-Browser.md)
+- [Next → Shutdown](./5-Shutdown.md)
+- [Back to First Steps](./0-README.md)
+- [Back to Main README](../README.md)

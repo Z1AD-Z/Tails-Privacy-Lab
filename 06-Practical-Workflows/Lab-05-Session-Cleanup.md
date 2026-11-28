@@ -1,213 +1,220 @@
-# Session Cleanup
 
-> A simple workflow for safely finishing a Tails session.
+# Lab 05 — Session Cleanup
 
-Cleanup means reviewing what was created, downloaded, or stored during the session before shutting down.
+## 1. Lab Overview
 
----
+This lab focuses on properly ending a Tails session and understanding what happens to temporary data when the system shuts down.
 
-## Objective
+Tails is designed to minimize the information retained after a session. However, users must understand the difference between temporary working storage, Persistent Storage, and external storage devices.
 
-The goal is to:
+The objective is to practice responsible session cleanup without assuming that every file or connected storage device is automatically erased.
 
-- Review session activity
-- Identify necessary files
-- Remove unnecessary data
-- Review Persistent Storage
-- Close applications
-- Safely shut down Tails
+### Objectives
 
-Cleanup does not guarantee complete forensic erasure.
+By completing this lab, you should be able to:
 
----
+- Review files created during a Tails session.
+- Identify temporary and persistent data.
+- Remove unnecessary temporary files.
+- Understand the limitations of file deletion.
+- Shut down Tails properly.
+- Understand what information may remain after shutdown.
 
-## Cleanup Workflow
+### Requirements
 
-```text
-Finish Task
-    ↓
-Review Files
-    ↓
-Identify Necessary Data
-    ↓
-Remove Unnecessary Data
-    ↓
-Review Persistent Storage
-    ↓
-Close Applications
-    ↓
-Shutdown Tails
-```
+- A USB drive containing Tails.
+- A computer capable of booting from USB.
+- An Internet connection.
+- Basic familiarity with the Tails desktop and file manager.
 
----
+## 2. Start a Tails Session
 
-## Step 1 — Finish the Task
+1. Insert the Tails USB drive.
+2. Restart the computer.
+3. Boot from the USB drive.
+4. Complete the Welcome Screen.
+5. Connect to the Tor network.
 
-> Before cleaning up, make sure the intended research or work is complete.
+For detailed instructions:
 
-```text
-[ ] Is the task finished?
-[ ] Do I need any files later?
-[ ] Did I download anything?
-[ ] Did I create any documents or screenshots?
-```
+- [Boot from USB](../02-Installation/5-Boot-from-USB.md)
+- [Welcome Screen](../03-First-Steps/1-Welcome-Screen.md)
+- [Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
 
----
+## 3. Review Session Activity
 
-## Step 2 — Review Files
+During the session, you may have:
 
-```text
-Files
- ├── Needed
- │    └── Keep appropriately
- │
- └── Not Needed
-      └── Remove
-```
+- Opened websites using Tor Browser.
+- Downloaded files.
+- Created temporary documents.
+- Opened applications.
+- Stored information in Persistent Storage.
 
-Common examples: downloads, documents, screenshots, temporary files, and exported research notes.
+Before shutting down, review the information created during the session.
 
-[Secure File Handling](./Secure-File-Handling.md)
+Identify which files are temporary and which files need to be retained.
 
----
+## 4. Identify Storage Locations
 
-## Step 3 — Review Persistent Storage
+Understanding storage locations is essential before performing cleanup.
 
-> If Persistent Storage was enabled, review what was intentionally saved there.
-
-```text
-Persistent Storage
-       ↓
-Do I still need this data?
-     ↙       ↘
-   Yes        No
-    ↓          ↓
- Keep        Remove
-```
-
-Persistent Storage is specifically designed to retain selected information between Tails sessions.
-
-[Persistent Storage](../04-Persistent-Storage/README.md)
-
----
-
-## Step 4 — Remove Unnecessary Data
-
-> Remove files and information that are no longer needed.
-
-```text
-[ ] Unnecessary downloads
-[ ] Temporary documents
-[ ] Unneeded screenshots
-[ ] Duplicate files
-[ ] Unnecessary research notes
-```
-
-> Deleting a file should not be interpreted as a guarantee of secure or forensic erasure.
-
----
-
-## Step 5 — Close Applications
-
-```text
-Tor Browser
-     ↓
-Other Applications
-     ↓
-Close Applications
-     ↓
-Review Desktop
-```
-
-Closing applications helps ensure the session is finished before shutdown.
-
----
-
-## Step 6 — Shutdown Tails
-
-> Use the normal Tails shutdown procedure rather than simply removing the USB while the system is running.
-
-[Shutdown](../03-First-Steps/Shutdown.md)
-
-```text
-Shutdown
-   ↓
-Wait for Tails to completely power off
-   ↓
-Remove USB when appropriate
-```
-
----
-
-## Final Cleanup Checklist
-
-```text
-### Session Cleanup
-
-[ ] Task completed
-[ ] Downloads reviewed
-[ ] Created files reviewed
-[ ] Unnecessary files removed
-[ ] Persistent Storage reviewed
-[ ] Necessary files retained
-[ ] Applications closed
-[ ] Tails shutdown normally
-[ ] USB removed after shutdown
-```
-
----
-
-## Common Mistakes
-
-| Mistake | Why It Matters |
+| Storage Location | Behavior After Shutdown |
 |---|---|
-| Forgetting downloaded files | Unnecessary information may remain |
-| Saving everything to Persistent Storage | Increases retained data |
-| Removing the USB while running | Can interrupt the system |
-| Assuming deletion guarantees erasure | Deletion is not the same as guaranteed forensic removal |
-| Forgetting personal information in files | Files may contain identifying content |
+| Temporary working storage | Normally discarded |
+| Persistent Storage | Retained and encrypted |
+| External USB storage | Files may remain |
+| Internal computer disk | Existing data is not automatically erased |
 
----
+Do not confuse Tails' amnesic behavior with guaranteed erasure of every connected storage device.
 
-## Important Reminder
+For additional information:
 
-> [!WARNING]
-> Tails is designed to reduce traces on the computer, but no cleanup workflow
-> should be treated as a guarantee of complete data destruction or anonymity.
-> External systems, websites, accounts, hardware, and intentionally retained
-> data are outside the scope of a simple session cleanup.
+- [What Is Persistent Storage?](../04-Persistent-Storage/1-What-is-Persistent-Storage.md)
+- [Encrypted Data](../04-Persistent-Storage/3-Encrypted-Data.md)
 
----
+## 5. Remove Unnecessary Temporary Files
 
-## Quick Knowledge Check
+If you downloaded files that are no longer required:
 
-1. Why should downloaded files be reviewed before shutdown?
-2. Why should Persistent Storage be reviewed?
-3. Why should applications be closed before shutdown?
-4. Why should the USB not simply be removed while Tails is running?
-5. Does deleting a file guarantee complete forensic erasure?
+1. Open the file manager.
+2. Navigate to the directory containing the downloads.
+3. Identify unnecessary files.
+4. Close applications using those files.
+5. Delete the files.
+6. Empty the trash if necessary.
 
----
+Be careful not to delete information that you intentionally need to retain.
 
-##  Chapter Complete
+Deleting a file does not guarantee forensic erasure from every storage device.
 
-You should now be able to:
+## 6. Review Persistent Storage
 
-- Start a privacy-conscious Tails workflow
-- Conduct basic web research
-- Handle downloaded files carefully
-- Use temporary work sessions
-- Review and clean up a Tails session
-- Properly shut down Tails
+If Persistent Storage is enabled:
 
-You are now ready to move from basic workflows toward more advanced Tails concepts and practical exercises.
+1. Identify files intentionally saved there.
+2. Check whether they need to be retained.
+3. Remove information that is no longer necessary.
+4. Close applications that are using Persistent Storage.
+5. Lock or close Persistent Storage according to the available interface before shutting down.
 
----
+Persistent Storage is designed to retain selected information between sessions.
 
-## Navigation
+It is encrypted, but its contents are accessible while it is unlocked.
 
-[← Temporary Work Session](./Temporary-Work-Session.md)
+For additional information:
 
-[← Practical Workflows](./README.md)
+- [Create Persistent Storage](../04-Persistent-Storage/2-Create-Persistent-Storage.md)
 
-[Next Chapter → Advanced Concepts](../07-Advanced-Concepts/README.md)
+## 7. Close Applications
+
+Before shutting down:
+
+- Close Tor Browser.
+- Close the file manager.
+- Close text editors.
+- Close terminal windows.
+- Close other applications you opened.
+
+This helps ensure that applications finish their current operations before the system shuts down.
+
+## 8. Shut Down Tails
+
+When cleanup is complete:
+
+1. Open the system menu.
+2. Select the shutdown option.
+3. Wait for the shutdown process to finish.
+4. Remove the USB drive when it is safe to do so.
+
+For detailed instructions:
+
+- [Shutdown](../03-First-Steps/5-Shutdown.md)
+
+A complete shutdown ends the temporary Tails session.
+
+## 9. Understand What Remains
+
+After shutdown, the following distinctions are important:
+
+- Temporary working data is normally discarded.
+- Data intentionally saved in Persistent Storage remains.
+- Files saved to external USB drives may remain.
+- Existing data on the computer's internal disk is not automatically erased.
+- Information already shared with websites or other services cannot be retrieved simply by shutting down Tails.
+
+Tails helps reduce local traces, but it cannot undo information already disclosed externally.
+
+## 10. Practical Checklist
+
+### Before Cleanup
+
+- [ ] Review downloaded files.
+- [ ] Identify temporary documents.
+- [ ] Identify files stored in Persistent Storage.
+- [ ] Check whether external storage devices contain saved files.
+
+### During Cleanup
+
+- [ ] Remove unnecessary temporary files.
+- [ ] Review Persistent Storage contents.
+- [ ] Close applications.
+- [ ] Avoid deleting files that must be retained.
+
+### Before Shutdown
+
+- [ ] Confirm that required information is saved.
+- [ ] Close Tor Browser.
+- [ ] Close other applications.
+- [ ] Lock or close Persistent Storage when applicable.
+- [ ] Shut down Tails properly.
+
+### After Shutdown
+
+- [ ] Wait for the shutdown process to complete.
+- [ ] Remove the USB drive safely.
+- [ ] Remember that external and persistent data may remain.
+
+## 11. Lab Observations
+
+Record your results:
+
+| Observation | Result |
+|---|---|
+| Temporary files reviewed | |
+| Unnecessary files deleted | |
+| Persistent Storage checked | |
+| Applications closed | |
+| Tails shut down successfully | |
+| External storage checked | |
+
+Answer the following questions:
+
+1. What happens to temporary working data after Tails shuts down?
+2. Why does Persistent Storage retain information?
+3. Are files saved to external USB drives automatically deleted?
+4. Does deleting a file guarantee forensic erasure?
+5. Can shutting down Tails remove information already shared with a website?
+6. Why is it important to distinguish temporary and persistent storage?
+
+## 12. Lab Conclusion
+
+In this lab, you practiced reviewing and cleaning up a Tails session.
+
+You learned how to distinguish temporary data from information intentionally retained in Persistent Storage or saved to external devices.
+
+You also understood that shutting down Tails ends the temporary session but does not erase every form of stored or externally disclosed information.
+
+## 13. References
+
+- [Tails Official Website](https://tails.net/)
+- [Tails Documentation](https://tails.net/doc/)
+- [Persistent Storage](../04-Persistent-Storage/0-README.md)
+- [Shutdown](../03-First-Steps/5-Shutdown.md)
+
+## 14. Navigation
+
+- [← Previous: Lab 04 — Temporary Work Session](./Lab-04-Temporary-Work-Session.md)
+- [Back to Practical Workflows](./0-README.md)
+- [Next Section → Security Limitations](../07-Security-Limitations/0-README.md)
+- [Back to Main README](../README.md)

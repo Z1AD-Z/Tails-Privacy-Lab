@@ -1,126 +1,176 @@
+
 # What Is Persistent Storage?
 
-Tails normally operates as a live system; Persistent Storage allows selected data to remain available between sessions.
+## 1. Introduction
 
----
+Tails is designed to forget most of the activity performed during a session.
 
-## The Basic Concept
+By default, files and settings created in the temporary working environment are not preserved after shutdown.
+
+However, some users need to keep specific information between sessions.
+
+For this purpose, Tails provides **Persistent Storage**, an encrypted storage area on the Tails USB stick that allows selected files and configurations to survive shutdowns.
+
+## 2. What Is Persistent Storage?
+
+Persistent Storage is an encrypted area created on the same USB stick as Tails.
+
+It allows you to retain selected data between different Tails sessions.
+
+Examples include:
+
+- Personal documents.
+- Browser bookmarks.
+- Wi-Fi passwords.
+- Additional software configurations.
+- Certain application settings.
+
+The available features depend on which Persistent Storage options you enable.
+
+## 3. How Does It Work?
+
+Persistent Storage uses encryption to protect stored information.
+
+When you create it, you choose a passphrase that is required to unlock it.
+
+The general process is:
 
 ```text
-Tails Session
-     ↓
-Persistent Storage
-     ↓
-Selected Data
-     ↓
-Available in Future Sessions
+Create Persistent Storage
+          |
+          v
+Choose a Passphrase
+          |
+          v
+Encrypted Storage Is Created
+          |
+          v
+Shut Down Tails
+          |
+          v
+Data Remains Encrypted
+          |
+          v
+Start Tails Again
+          |
+          v
+Enter Passphrase
+          |
+          v
+Persistent Storage Is Unlocked
+          |
+          v
+Access Your Saved Data
 ```
 
-Persistent Storage does **not** make the entire Tails system persistent.
+When Persistent Storage is locked, its contents are protected by encryption.
 
----
+After unlocking it, Tails makes the data associated with your enabled features available during the session.
 
-## What Is It?
+## 4. Temporary Storage vs Persistent Storage
 
-> Persistent Storage is an encrypted storage area on the Tails USB that can store selected supported data and settings between Tails sessions.
+Understanding the difference between temporary and persistent data is essential.
 
-- It is optional.
-- It is stored on the Tails USB.
-- It is encrypted.
-- Only supported categories can be persisted.
-- The user chooses what persistence features to enable.
-
----
-
-## Temporary vs Persistent Data
-
-| | Temporary Session | Persistent Storage |
+| Characteristic | Temporary Working Environment | Persistent Storage |
 |---|---|---|
-| Survives shutdown | Generally no | Selected data: yes |
-| Stored between sessions | No | Yes |
-| Optional | No | Yes |
-| Main purpose | Temporary work | Keep selected data/settings |
-| Location | Tails session environment | Encrypted persistent area |
+| Purpose | Work during the current session | Keep selected data between sessions |
+| Encryption | Depends on the storage mechanism | Encrypted Persistent Storage |
+| Survives shutdown | Normally no | Yes |
+| Requires a passphrase to access | Not generally | Yes |
+| Typical content | Temporary files and session data | Documents, bookmarks, selected settings |
 
-> Exact persistence behavior depends on the feature being used and the current Tails release.
+**Important:** Persistent Storage does not automatically save everything you do in Tails. Only data associated with the features you enable is preserved.
 
----
+## 5. Persistent Storage Features
 
-## What Can Be Stored?
+Tails allows you to choose which types of information should be preserved.
 
-Tails supports persistence for specific categories, not arbitrary system data. Examples include:
+Depending on the current Tails version, available features can include:
 
-- Personal files
-- Certain application data
-- Some configuration settings
+| Feature | Purpose |
+|---|---|
+| Personal Data | Store personal files and documents. |
+| Welcome Screen | Remember selected Welcome Screen settings. |
+| Tor Browser Bookmarks | Preserve browser bookmarks. |
+| Wi-Fi | Remember Wi-Fi network passwords. |
+| Additional Software | Install selected additional software automatically. |
+| Thunderbird | Preserve supported email application data and settings. |
+| GnuPG | Preserve OpenPGP keys and configuration. |
+| SSH Client | Preserve SSH keys and configuration. |
 
-> Available persistence features can change between Tails releases. Check the current official Tails documentation before using Persistent Storage.
+The available options can change between Tails versions.
 
----
+You should enable only the features you actually need.
 
-## What Persistent Storage Does NOT Mean
+## 6. Security and Limitations
 
-Persistent Storage does **not** mean:
+Persistent Storage improves convenience, but it also introduces additional security considerations.
 
-- Everything in Tails is saved.
-- Everything on the USB is automatically persistent.
-- Every application supports persistence.
-- Persistent data is automatically safe from every threat.
-- Tails becomes a normal permanently installed operating system.
+### Encryption
 
----
+Persistent Storage is encrypted to protect its contents when locked.
 
-## The Role of Encryption
+However, encryption does not protect data against every threat.
 
-```text
-Tails USB
-│
-├── Tails System
-│
-└── Persistent Storage
-       │
-       └── Encrypted
-             │
-             └── Selected persistent data
-```
+For example, if someone obtains your passphrase, they may be able to unlock your storage.
 
-The persistent area is protected by encryption and a passphrase, but the passphrase and physical control of the USB remain important. This concept is covered in more depth in [Encrypted Data](./3-Encrypted-Data.md).
+### Passphrase Protection
 
----
+Your passphrase is the main protection for accessing Persistent Storage.
 
-## Privacy Trade-Off
+Follow these recommendations:
 
-```text
-More Persistence
-      ↕
-More Convenience
-      ↕
-More Data Remaining
-```
+- Choose a long and difficult-to-guess passphrase.
+- Avoid using personal information.
+- Never share your passphrase.
+- Do not store it in an easily accessible location.
+- Keep a secure backup of important information.
 
-> Persistent Storage provides convenience because selected information survives between sessions, but this also means there is persistent information that could become a security or privacy concern if the USB or passphrase is compromised.
+If you forget your passphrase, recovering the encrypted data may not be possible.
 
----
+### Persistent Storage Is Not Hidden
 
-## Important Warning
+Persistent Storage is encrypted, but it is not hidden.
 
-> [!WARNING]
-> Persistent Storage is not automatically appropriate for every use case.
-> Only persist data and settings that you actually need.
+Someone who has physical access to your USB stick may be able to determine that Persistent Storage exists.
 
----
+Encryption protects its contents; it does not guarantee that its existence cannot be discovered.
 
-## Quick Knowledge Check
+### Data Can Be Exposed While Unlocked
 
-1. What is Persistent Storage?
-2. How is it different from a normal Tails session?
-3. Does Persistent Storage save everything?
-4. What privacy trade-off does persistence introduce?
+Once Persistent Storage is unlocked, its enabled data becomes available to the running Tails session.
 
----
+Encryption at rest does not protect information against every threat while it is being accessed.
 
-## Navigation
+For this reason, protect your running session and shut down Tails when you finish.
 
-[← Persistent Storage](./0-README.md)
+## 7. When Should You Use Persistent Storage?
 
-[Next → Create Persistent Storage](./2-Create-Persistent-Storage.md)
+Persistent Storage is useful when you regularly use Tails and need to retain specific information.
+
+For example:
+
+- Keeping research documents between sessions.
+- Preserving browser bookmarks.
+- Saving Wi-Fi credentials.
+- Keeping supported application configurations.
+- Maintaining selected security-related keys.
+
+If your objective is to perform a completely temporary session without retaining information, you may prefer not to use Persistent Storage.
+
+## 8. Key Takeaways
+
+- Persistent Storage is an encrypted area on the Tails USB stick.
+- It allows selected files and settings to survive shutdowns.
+- Access requires a passphrase.
+- You choose which Persistent Storage features to enable.
+- Persistent Storage is encrypted but not hidden.
+- Its contents are more exposed while unlocked.
+- Forgetting the passphrase can make stored data unrecoverable.
+
+## 9. Navigation
+
+- [← Previous: First Steps](../03-First-Steps/5-Shutdown.md)
+- [Next → Create Persistent Storage](./2-Create-Persistent-Storage.md)
+- [Back to Persistent Storage](./0-README.md)
+- [Back to Main README](../README.md)

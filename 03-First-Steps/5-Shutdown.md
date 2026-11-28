@@ -1,110 +1,108 @@
+
 # Shutdown Tails
 
-Properly shutting down Tails ends the current session and is an important part of using a Live operating system.
+## 1. Introduction
 
----
+Tails is designed to leave as little information as possible on the computer after a session.
 
-## Before Shutdown
+When Tails shuts down, it removes data stored in its temporary working environment. This is an important part of its amnesic design.
 
-```text
-[ ] Save anything that needs to be kept
-[ ] Close applications
-[ ] Finish downloads or transfers
-[ ] Safely eject external storage
-[ ] Check Persistent Storage if it is being used
-```
+However, data saved to Persistent Storage or external storage devices can remain available after shutdown.
 
-Data intended to survive the session should be stored using the appropriate persistent storage mechanism before shutting down.
+Understanding the shutdown process helps prevent accidental data exposure.
 
----
+## 2. How to Shut Down Tails
 
-## Shutdown Workflow
+To shut down Tails:
 
-```text
-Finish your work
-       ↓
-Save required data
-       ↓
-Close applications
-       ↓
-Safely eject external devices
-       ↓
-Shut down Tails
-       ↓
-Computer powers off / restarts
-       ↓
-Tails session ends
-```
+1. Save any files you need to keep.
+2. Close open applications.
+3. Safely eject external storage devices when possible.
+4. Open the system menu in the top-right corner of the desktop.
+5. Select **Power Off / Log Out**.
+6. Choose **Power Off**.
+7. Wait until the computer has completely shut down.
 
-The exact shutdown interface may vary between Tails releases. Follow what the current desktop shows rather than a fixed set of steps.
+Avoid disconnecting the USB stick while Tails is still running.
 
----
+## 3. What Happens During Shutdown?
 
-## What Happens to the Session?
+Tails uses an amnesic design to reduce the amount of information left behind after a session.
 
-> Tails is designed to minimize persistence of normal session data. When the session ends, data that was not intentionally stored for persistence is generally not available in the next Tails session.
+During shutdown:
 
-This does not mean that everything is deleted, that no traces remain, that the computer is completely clean, or that shutdown guarantees anonymity. Persistent Storage and external devices are separate considerations, covered below.
+- Temporary working data is discarded.
+- Running applications are closed.
+- Session-related information stored in temporary memory is no longer available.
+- The encrypted Persistent Storage remains on the USB stick.
+- Files saved to external storage devices remain on those devices.
 
----
+The exact behavior depends on where the data was stored and which features were used.
 
-## Persistent Storage
+## 4. Temporary Data vs Persistent Data
 
-| Data | After Shutdown |
+It is important to distinguish between temporary session data and data intentionally saved for future sessions.
+
+| Data Location | What Happens After Shutdown? |
 |---|---|
-| Normal session data | Generally not available in the next session |
-| Data intentionally saved in Persistent Storage | Can remain available |
-| Data stored on external USB drives | Remains on that device |
+| Default temporary working environment | Normally discarded. |
+| Persistent Storage | Retained in encrypted form on the USB stick. |
+| External USB drive | Remains on the external device. |
+| Internal computer drive | Existing files are not automatically erased by shutting down Tails. |
 
-Persistent Storage is covered in detail in the next chapter.
+**Important:** Tails does not automatically erase every file on every storage device connected to the computer.
 
-[Learn more → Persistent Storage](../04-Persistent-Storage/0-README.md)
+## 5. Why Proper Shutdown Matters
 
----
+A proper shutdown helps ensure that the Tails session ends correctly.
 
-## Important Security Reminder
+It also reduces the risk of:
 
-> [!WARNING]
-> Shutting down Tails does not guarantee that no information exists elsewhere.
-> External devices, network activity, hardware, applications, and user actions
-> can all involve information outside the Tails session itself.
+- Losing files that are still being written.
+- Interrupting storage operations.
+- Corrupting data on removable devices.
+- Leaving the computer running with an active session.
 
----
+Always wait for the shutdown process to finish before removing the Tails USB stick.
 
-## If You Need to Start Tails Again
+## 6. Practical Exercise
 
-```text
-Shutdown
-   ↓
-Insert Tails USB
-   ↓
-Boot from USB
-   ↓
-Start a new Tails session
-```
+### Exercise: Observe Amnesic Behavior
 
-[Boot from USB →](../02-Installation/5-Boot-from-USB.md)
+1. Start Tails.
+2. Open the file manager.
+3. Create a temporary file in the Documents directory.
+4. Write a short test message.
+5. Shut down Tails normally.
+6. Restart Tails.
+7. Check whether the temporary file is still present.
 
----
+The expected result is that the file created in the default temporary working environment is not preserved.
 
-##  First Steps Complete
+For comparison, you can repeat the exercise using a folder configured for Persistent Storage.
 
-You should now understand:
+Do not use important personal information during this exercise.
 
-- The Tails Welcome Screen
-- How Tails connects to Tor
-- How to use Tor Browser
-- How files and folders work
-- How to safely end a Tails session
+## 7. Security Recommendations
 
-The next chapter explores Persistent Storage and how selected data can safely persist between Tails sessions.
+- Save important files only in appropriate persistent or external storage.
+- Use encrypted storage for sensitive information.
+- Safely eject external drives before disconnecting them.
+- Wait until the shutdown process is complete.
+- Do not assume that shutdown erases files saved outside Tails' temporary working environment.
+- Protect your Persistent Storage passphrase.
 
----
+## 8. Key Takeaways
 
-## Navigation
+- Tails is designed to minimize traces left behind after a session.
+- Temporary working data is normally discarded during shutdown.
+- Persistent Storage retains selected data between sessions.
+- External storage devices retain their contents independently of Tails.
+- Proper shutdown helps prevent data loss and storage corruption.
 
-[← Files and Folders](./4-Files-and-Folders.md)
+## 9. Navigation
 
-[← First Steps](./0-README.md)
-
-[Next Chapter → Persistent Storage](../04-Persistent-Storage/0-README.md)
+- [← Previous: Files and Folders](./4-Files-and-Folders.md)
+- [Next → Persistent Storage](../04-Persistent-Storage/0-README.md)
+- [Back to First Steps](./0-README.md)
+- [Back to Main README](../README.md)

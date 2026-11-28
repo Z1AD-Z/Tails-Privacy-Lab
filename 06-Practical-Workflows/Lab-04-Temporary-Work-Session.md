@@ -1,196 +1,221 @@
-# Temporary Work Session
 
-> A practical workflow for completing a task without unnecessarily retaining session data.
+# Lab 04 — Temporary Work Session
 
-A temporary session does not guarantee complete data removal or anonymity.
+## 1. Lab Overview
 
----
+This lab demonstrates how to use Tails for a temporary computing session without intentionally retaining personal activity between sessions.
 
-## Objective
+Tails is designed to run from a USB drive and provide an amnesic working environment by default.
 
-This workflow teaches how to:
+You will start Tails, perform basic tasks, manage temporary files, and shut down the system.
 
-- Define a single task
-- Start a fresh Tails session
-- Use only the applications required
-- Avoid unnecessary persistence
-- Handle temporary files carefully
-- Finish and shut down the session correctly
+### Objectives
 
----
+By completing this lab, you should be able to:
 
-## When to Use This Workflow
+- Start a temporary Tails session.
+- Understand the amnesic nature of Tails.
+- Connect to the Tor network.
+- Perform basic tasks without using Persistent Storage.
+- Distinguish temporary files from persistent data.
+- Shut down Tails properly.
 
-- Reading public documentation
-- Temporary web research
-- Testing a privacy-focused browsing workflow
-- Working with non-sensitive temporary files
-- Accessing information without needing a long-term workspace
+### Requirements
 
----
+- A USB drive containing Tails.
+- A computer capable of booting from USB.
+- An Internet connection.
+- A basic task to perform during the session.
 
-## Before Starting
+## 2. Start Tails
 
-```text
-[ ] Task is clearly defined
-[ ] Only necessary applications are needed
-[ ] Persistent Storage is not required
-[ ] Required files are already available or can be obtained safely
-[ ] External devices are minimized
+1. Insert the Tails USB drive.
+2. Restart the computer.
+3. Open the boot menu.
+4. Select the USB drive.
+5. Wait for Tails to start.
+6. Complete the Welcome Screen.
+
+For detailed instructions:
+
+- [Boot from USB](../02-Installation/5-Boot-from-USB.md)
+- [Welcome Screen](../03-First-Steps/1-Welcome-Screen.md)
+
+## 3. Connect to the Tor Network
+
+After Tails starts:
+
+1. Follow the connection instructions.
+2. Connect to the Tor network.
+3. Wait until the connection is established.
+4. Open Tor Browser.
+
+For additional information:
+
+- [Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
+
+## 4. Perform Temporary Tasks
+
+During this session, perform a few basic activities.
+
+Examples:
+
+- Read public documentation.
+- Browse educational websites.
+- Review technical information.
+- Create a temporary text file.
+- Download a harmless sample file.
+
+Avoid using personal accounts or entering sensitive information.
+
+The purpose is to understand how Tails handles temporary activity.
+
+## 5. Understand Temporary Storage
+
+Tails uses temporary working storage for normal session activity.
+
+By default, information stored in temporary working areas is not retained after a complete shutdown.
+
+However, not every storage location behaves the same way.
+
+| Storage Location | Expected Behavior |
+|---|---|
+| Temporary working memory | Cleared when the session ends |
+| Persistent Storage | Retained intentionally and encrypted |
+| External USB drives | May retain files saved to them |
+| Internal computer disks | Existing data is not automatically erased |
+
+Do not assume that every connected storage device is automatically cleaned when Tails shuts down.
+
+For additional information:
+
+- [What Is Persistent Storage?](../04-Persistent-Storage/1-What-is-Persistent-Storage.md)
+
+## 6. Create a Temporary File
+
+Open a text editor and create a simple test file.
+
+For example:
+
+```text id="p2q4hv"
+Temporary Tails Session
+
+This file was created during a temporary session.
+It does not contain personal or sensitive information.
 ```
 
-```text
-Task
- ↓
-Required Resources
- ↓
-Temporary Session
-```
+Save the file in a temporary location, such as the default working area.
 
----
+Do not save it in Persistent Storage or on an external drive if you want to test temporary session behavior.
 
-## Start the Session
+## 7. Review Your Session
 
-```text
-Boot Tails
-   ↓
-Reach Desktop
-   ↓
-Connect to Tor
-   ↓
-Confirm Required Applications
-```
+Before shutting down:
 
-Start from the trusted Tails USB and establish the Tor connection before performing network-based tasks.
+1. Close unnecessary browser tabs.
+2. Close the applications you opened.
+3. Check whether the test file is stored outside Persistent Storage.
+4. Identify any files you intentionally saved to external devices.
+5. Make sure you do not need to retain any temporary information.
 
-[Boot from USB](../02-Installation/5-Boot-from-USB.md)
+Remember that temporary session behavior does not automatically erase data deliberately saved to persistent or external storage.
 
-[Connect to Tor](../03-First-Steps/2-Connect-to-Tor.md)
+## 8. Shut Down Tails
 
----
+When your work is complete:
 
-## Perform Only the Required Task
+1. Open the system menu.
+2. Select the shutdown option.
+3. Wait for Tails to finish shutting down.
+4. Remove the USB drive when it is safe to do so.
 
-> Keep the session limited to its intended purpose.
+A complete shutdown ends the temporary session.
 
-```text
-Defined Task
-    ↓
-Required Applications
-    ↓
-Required Websites / Files
-    ↓
-Complete Task
-```
+For detailed instructions:
 
-- Avoid unnecessary websites.
-- Avoid unnecessary downloads.
-- Avoid personal accounts unless required.
-- Do not install unnecessary software or browser extensions.
-- Do not store information that is not needed.
+- [Shutdown](../03-First-Steps/5-Shutdown.md)
 
----
+## 9. Start a New Session
 
-## Temporary Data
+After shutting down:
 
-Temporary files can still exist during a session, such as downloads, documents, browser data, screenshots, and temporary application files.
+1. Boot Tails again from the USB drive.
+2. Complete the Welcome Screen.
+3. Open the file manager.
+4. Check whether the temporary test file is still available.
 
-```text
-Temporary Data
-      ↓
-Is it required?
-   ↙        ↘
- Yes         No
- ↓            ↓
-Use/keep    Remove
-```
+The file should not be retained if it was saved only in temporary working storage.
 
-> Do not assume that deleting a file guarantees complete forensic erasure.
+This demonstrates the amnesic behavior of Tails.
 
----
+## 10. Practical Checklist
 
-## Persistent Storage Decision
+### Before the Session
 
-```text
-Do I need this data later?
-          ↓
-       ┌──┴──┐
-      No     Yes
-      ↓       ↓
-Temporary   Consider
-Session     Persistent
-            Storage
-```
+- [ ] Boot Tails from USB.
+- [ ] Complete the Welcome Screen.
+- [ ] Connect to the Tor network.
+- [ ] Define the temporary task.
 
-Persistent Storage should only be used when there is a legitimate reason to retain data between sessions.
+### During the Session
 
-[What is Persistent Storage?](../04-Persistent-Storage/2-What-is-Persistent-Storage.md)
+- [ ] Use temporary working storage.
+- [ ] Avoid personal accounts.
+- [ ] Avoid saving unnecessary sensitive information.
+- [ ] Understand where downloaded files are stored.
 
----
+### Before Shutdown
 
-## End the Session
+- [ ] Close applications.
+- [ ] Review temporary files.
+- [ ] Check for files saved to external storage.
+- [ ] Confirm that no required data will be lost.
+- [ ] Shut down Tails properly.
 
-```text
-Task Complete
-      ↓
-Review Files
-      ↓
-Remove Unnecessary Data
-      ↓
-Close Applications
-      ↓
-Shutdown Tails
-```
+### After Restart
 
-[Shutdown](../03-First-Steps/5-Shutdown.md)
+- [ ] Start a new Tails session.
+- [ ] Check the temporary test file.
+- [ ] Confirm that temporary data was not retained.
 
----
+## 11. Lab Observations
 
-## Complete Checklist
+Record your observations:
 
-```text
-### Before
-[ ] Task defined
-[ ] Required resources identified
-[ ] Persistence requirement considered
+| Observation | Result |
+|---|---|
+| Tails started successfully | |
+| Tor connection established | |
+| Temporary file created | |
+| Temporary file location | |
+| Tails shut down successfully | |
+| Temporary file available after restart | |
 
-### During
-[ ] Only required applications used
-[ ] Personal information minimized
-[ ] Unnecessary downloads avoided
-[ ] Temporary files monitored
+Answer the following questions:
 
-### After
-[ ] Unnecessary files removed
-[ ] Persistent Storage reviewed
-[ ] Applications closed
-[ ] Tails shutdown
-```
+1. What does it mean when Tails is described as amnesic?
+2. Why is Persistent Storage optional?
+3. Are files saved to external USB drives automatically erased?
+4. Does shutting down Tails erase existing data from the computer's internal disk?
+5. Why should you check where files are saved before shutting down?
 
----
+## 12. Lab Conclusion
 
-## Important Reminder
+In this lab, you used Tails for a temporary computing session.
 
-> [!WARNING]
-> A temporary Tails session reduces unnecessary persistence, but it is not a
-> guarantee that no information can ever remain or be recovered. Privacy and
-> security depend on the complete environment, configuration, hardware, network,
-> applications, and user behavior.
+You learned how temporary working storage differs from Persistent Storage and external storage.
 
----
+You also observed how a complete shutdown ends the temporary session and why users must understand where their files are saved.
 
-## Quick Knowledge Check
+## 13. References
 
-1. What is the purpose of a temporary work session?
-2. Why should the task be defined before starting?
-3. Why should unnecessary applications and downloads be avoided?
-4. When might Persistent Storage be appropriate?
-5. Does a temporary session guarantee complete data erasure?
+- [Tails Official Website](https://tails.net/)
+- [Tails Documentation](https://tails.net/doc/)
+- [Persistent Storage](../04-Persistent-Storage/0-README.md)
 
----
+## 14. Navigation
 
-## Navigation
-
-[← Secure File Handling](./Lab-03-Secure-File-Handling.md)
-
-[Next → Session Cleanup](./Lab-05-Session-Cleanup.md)
+- [← Previous: Lab 03 — Secure File Handling](./Lab-03-Secure-File-Handling.md)
+- [Back to Practical Workflows](./0-README.md)
+- [Next → Lab 05: Session Cleanup](./Lab-05-Session-Cleanup.md)
+- [Back to Main README](../README.md)

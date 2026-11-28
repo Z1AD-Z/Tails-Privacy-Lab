@@ -1,132 +1,103 @@
-# 04 — Persistent Storage
 
-> Learn how Tails can securely preserve selected files, settings, and data between sessions.
+# 04 - Persistent Storage
 
----
+Tails is designed to minimize the amount of information retained on the computer between sessions.
 
-## Chapter Objective
+However, some information may need to remain available after shutting down. Persistent Storage provides an encrypted storage area on the Tails USB stick for selected files and settings.
 
-```text
-Normal Tails Session
-        ↓
-Session ends
-        ↓
-Temporary data is lost
+This section explores its purpose, configuration, and security considerations.
 
-Persistent Storage
-        ↓
-Selected data is stored
-        ↓
-Available in future Tails sessions
-```
+## Learning Objectives
 
-Persistent Storage is **optional** and should only be enabled when you actually need data or settings to survive between sessions.
+By the end of this section, you should be able to:
 
----
+- Explain the purpose of Persistent Storage.
+- Understand the difference between temporary and persistent data.
+- Understand how Persistent Storage is protected by encryption.
+- Create and configure Persistent Storage.
+- Identify the types of information that can be retained.
+- Understand the importance of protecting the Persistent Storage passphrase.
 
-## What Is Persistent Storage?
+## Understanding Data Persistence
 
-> Persistent Storage is an encrypted storage area on the Tails USB that allows selected data and settings to survive when Tails is shut down.
+A normal Tails session and Persistent Storage have different purposes:
 
-- It is optional.
-- It is encrypted.
-- Only selected, supported data is persisted.
-- It does not make everything inside Tails persistent.
+| Storage Type | Purpose |
+|---|---|
+| Temporary session data | Information used during the current session |
+| Persistent Storage | Selected information retained between sessions |
 
----
-
-## Chapter Workflow
+The following diagram illustrates the general concept:
 
 ```text
-Understand Persistent Storage
-          ↓
-Create Persistent Storage
-          ↓
-Understand Encrypted Data
-          ↓
-Use Persistent Storage
+Tails Session
+     |
+     v
+Create or Download Data
+     |
+     v
+Is Persistence Needed?
+     |
+  +--+--+
+  |     |
+ No    Yes
+  |     |
+  v     v
+Keep    Save to
+Temporarily Persistent Storage
+  |     |
+  v     v
+Shutdown Retained Data
 ```
 
----
+## Chapters
 
-## Chapter Modules
-
-| Module | Topic | Purpose |
+| Chapter | Topic | Description |
 |---|---|---|
-| 01 | What Is Persistent Storage? | Understand the concept |
-| 02 | Create Persistent Storage | Learn how to create it |
-| 03 | Encrypted Data | Understand how encryption protects persistent data |
+| 01 | [What Is Persistent Storage?](./1-What-is-Persistent-Storage.md) | Understanding its purpose and how it works |
+| 02 | [Create Persistent Storage](./2-Create-Persistent-Storage.md) | Creating and configuring the encrypted storage area |
+| 03 | [Encrypted Data](./3-Encrypted-Data.md) | Understanding encryption, data protection, and security considerations |
 
-[What Is Persistent Storage →](./1-What-is-Persistent-Storage.md)
+## Recommended Learning Order
 
-[Create Persistent Storage →](./2-Create-Persistent-Storage.md)
-
-[Encrypted Data →](./3-Encrypted-Data.md)
-
----
-
-## What Can Be Persistent?
-
-Tails supports persistence for specific categories of data and settings, depending on the current version. This is not an exhaustive list, since supported features can change between releases. Examples may include:
-
-- Personal files
-- Certain application settings
-- Network configuration
-- Additional supported data
-
-Check the current official Tails documentation for the exact supported features.
-
----
+1. Understand why Persistent Storage exists.
+2. Learn how temporary and persistent data differ.
+3. Follow the official procedure to create Persistent Storage.
+4. Explore the available configuration options.
+5. Understand how encryption protects retained information.
+6. Review the risks associated with storing sensitive data.
 
 ## Security Considerations
 
-> [!WARNING]
-> Persistent Storage changes the privacy properties of a Tails USB.
-> Data intentionally stored there can remain available between sessions.
-> Protect the USB and its passphrase carefully.
+Persistent Storage is useful, but retaining information introduces additional responsibilities.
 
-- Persistence increases convenience.
-- Persistence also creates data that remains on the device.
-- Losing control of the USB can create additional risk.
-- A strong passphrase is important.
-- Persistence does not make every application or file safe.
+- Store only information that you actually need between sessions.
+- Choose a strong and unique passphrase.
+- Never share your Persistent Storage passphrase.
+- Protect the physical USB stick from unauthorized access.
+- Understand that encryption protects locked storage, not information while it is accessible during an unlocked session.
+- Review stored information regularly.
+- Keep backups of important information when appropriate.
 
----
+Persistent Storage does not make every file or application automatically secure. Its protection depends on the encryption mechanism, the strength and confidentiality of the passphrase, and the security of the device.
 
-## Persistence vs Temporary Session
+## Official Documentation
 
-| Feature | Temporary Session | Persistent Storage |
-|---|---|---|
-| Survives shutdown | No | Selected data: Yes |
-| Stored between sessions | No | Yes |
-| Optional | N/A | Yes |
-| Encrypted | Session-dependent | Encrypted persistent area |
-| Main benefit | Minimize persistence | Keep selected data/settings |
+For current instructions and supported configuration options, consult:
 
----
+- [Persistent Storage Documentation](https://tails.net/doc/persistent_storage/)
+- [Tails Security Warnings](https://tails.net/doc/about/warnings/)
 
-##  Official Documentation
+## Expected Result
 
-**https://tails.net/**
+After completing this section, you should understand how Persistent Storage works, when it is appropriate to use it, and how to make informed decisions about retaining sensitive information.
 
-The exact interface and labels may change between Tails releases. Consult the current official Tails documentation if your interface differs.
-
----
-
-##  Chapter Goal
-
-By the end of this chapter, you should be able to:
-
-- Explain what Persistent Storage is
-- Understand why it is optional
-- Create Persistent Storage
-- Understand how encryption protects persistent data
-- Understand the limitations of persistence
-
----
+The next section explores online privacy concepts and the techniques websites use to collect information about visitors.
 
 ## Navigation
 
-[← First Steps](../03-First-Steps/0-README.md)
+[Previous: First Steps](../03-First-Steps/0-README.md)
 
-[Next → What Is Persistent Storage](./1-What-is-Persistent-Storage.md)
+[Back to Main Repository](../README.md)
+
+[Next: Privacy Research](../05-Privacy-Research/0-README.md)
