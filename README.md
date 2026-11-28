@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Tails Privacy Lab Banner" width="100%">
+</p>
 
 # Tails Privacy Lab
 
